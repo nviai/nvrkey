@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/engine",
+    "crates/app",
+    "crates/settings",
+    "crates/macos",
+    "crates/windows",
+    "crates/linux",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+nvrkey-engine = { path = "crates/engine" }
+nvrkey-app = { path = "crates/app" }
+nvrkey-settings = { path = "crates/settings" }

@@ -1,0 +1,24 @@
+[package]
+name = "nvrkey-linux"
+description = "NVRKey for Linux: an IBus input method engine around nvrkey-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ibus-engine-nvrkey"
+path = "src/main.rs"
+
+[dependencies]
+nvrkey-app.workspace = true
+nvrkey-engine.workspace = true
+nvrkey-settings.workspace = true
+
+# Pure Rust D-Bus (no libdbus or GLib to link), so the crate also type-checks from other hosts.
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = { version = "5", default-features = false, features = ["async-io", "blocking-api"] }
+zvariant = "5"
+
+[dev-dependencies]
+# The IBus serialization (`ibus_types.rs`) is tested on every host.
+zvariant = "5"

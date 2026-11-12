@@ -1,0 +1,9 @@
+[package]
+name = "nvrkey-app"
+description = "NVRKey's platform-independent app logic (ported from OpenKey's app): what to send for each key, hotkeys, settings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+nvrkey-engine.workspace = true

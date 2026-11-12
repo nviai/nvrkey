@@ -1,0 +1,1004 @@
+# Words longer than the engine's 32-key buffer, then backspaces back across it.
+# settings: input type (T Telex, V VNI, 1/2 Simple Telex) and code table (0 Unicode, 1 TCVN3, 2 VNI Windows, 3 Unicode compound, 4 CP 1258);
+# flags free mark, spell check, modern orthography, quick Telex, restore, macros, auto caps macros, capitalize first letter,
+# zfwj, quick start consonant, quick end consonant; the macros used, as a bit set.
+T1 01001010000 000 | [c]jjuzczgxzyhzsijdznosnsqzo]qjhndqcrnenzq[cos]jwdqx]gdadujog]fge⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫ → "¬c]jjuzczgxzyhzsijdznosnsqzo" #191299ac
+T0 01111110010 000 | qwyaajx[iwedd[awtjegztxorcxwt]nwzoxnhtqjozjqr]jeehtash[j]xduwcffxuyeut]xwejrtiy[q]awqntrefhui⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫  → "qưyẫ[iưedd[awtjegztxorcxwt]nwzoxnhtqjozjqr]jeehta " #f0e478b9
+10 01100010001 000 | iqgiejoryueznaxjs[ojrufq[[ojg]iz]eh⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫i⌫⌫⌫⌫s⌫⌫⌫⌫s⌫y⌫⌫⌫⌫⌫⌫  → "iqgiejoryu " #b269676c
+T0 11011100000 000 | fwnqoh]axoiytzjawdtfiigftxa]nu]u ⌫⌫⌫⌫⌫t⌫z⌫⌫⌫q⌫y⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫n⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫g⌫⌫⌫⌫⌫o⌫⌫⌫i  → "fwi " #c6c02a5c
+T0 01111010000 000 | sxteagjxfcws[szadgoiyaywtgnhcehyjdte[t ⌫⌫r⌫⌫⌫⌫d⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫c⌫d → "sxtd" #fcf05034
+V0 11001101000 000 | gftuhjjnheygaztdegeiy]fgfcnorxffcw]ztdehxyjrdtdj]wottwdygyg[daa]zxitsoo ⌫z⌫⌫⌫q⌫c⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫w⌫ → "gftuhjjnheygaztdegeiy]fgfcnorxffcw]ztdehx" #a892c11f
+10 00000110110 000 | wzqy]afwjnhqoyegaerq[dtr]dyicfwdez[ccrunfrifu[ixisc]jeoi[hyac[ft[siha[xsx]h]nzfojys⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫j⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫r⌫⌫g⌫t⌫⌫⌫⌫⌫a⌫s → "s" #8b5f0c25
+20 00111110000 000 | yinoqhwegwnxqzeoidnhnixujenshqs]xyqiiriyqno ⌫u⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫u⌫⌫⌫o⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫s⌫⌫u⌫⌫y⌫c⌫  → "yinoqhwe " #b298d33d
+12 00110001000 000 | anjwo]jjounii]yqjrcujhwrcrycycgwxiswtdqwiwqwqdrfw]qtjxwradnjaf]rsu[[yxejcnd[soesojwuzzct ⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫x⌫⌫⌫⌫⌫⌫s  → "aëno]jjounii]yqjrcuïhwrcrycycgwxíwtdqwiwqwqdrfw]s " #5734660c
+10 00011000000 000 | ]g[wioh[qjwiyioootztwycoyfsiwdyfcodjtesjh[]rfwdoaj[qhoswnzzhquzgutjjyduxhagw[jxh ⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫d⌫h⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫ → "]g[wioh[qjwiyiootztwycoýiwdỳcodjtẹh[]rfwdoạ[qhơn" #b721d7d4
+20 11111001011 000 | egnjsce]gcyhjdyuqcnewhcorh]f[hz]ogounnhwnif]f]rddughhh ⌫⌫⌫⌫n  → "egnjsce]gcyhjdyuqcnewhcorh]f[hz]ôgunghwnif]f]rđugn " #8ba41bf8
+10 11100101001 000 | dwosxiag]tcwazai]ygjto]fyc[cqniwjys[nacx[guhutoxc⌫⌫⌫⌫e → "dwosxiag]tcwazai]ygjto]fyc[cqniwjys[nacx[guhue" #68494e17
+20 01001000001 000 | oya]zyjthddayqierizx]quhhrerj[]xshhe[id]zy[xiq]txjiqircohggdchwjhoddetdr]y[wreahzrwwa[qgqieyhahqt ⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫e⌫⌫n⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫y  → "oya]zyjthđayqierizx]quhhrerj[]xshhe[id]zy[xiq]txjiqircohggdchwjhoddety " #e5988398
+V3 11001001011 000 | wnohdwqnztesoorax[qigtasyzrahrxygyrg]nxujiuxzze[u[aucorfzoht⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫q⌫⌫ → "wnohdwqnztesoorax[qigtasyzrahrxygyrg]nxujiuxz" #40858c7a
+10 01001100000 000 | ccxiqyxau]]xgxoojwctwofrdsdgwgzhnz[sewztieciutwhxnjzxh]o]jdsdfugwjgd⌫⌫⌫⌫⌫⌫⌫q⌫]⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫  → "ccxiqyxau]]xgxoojwctwofrdsdgwgzhnz[sewztieciutwhxnjz " #69680b7b
+10 01001010000 000 | eidyho]fucotftxojntzqwraucjt]axday ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫u⌫⌫⌫⌫⌫ → "eid" #a61038f8
+10 01011010000 000 | ioqdqe]jsqrtiycsff[zxiao[qws[ujrdacueayeshq[zrrafi]ood ⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫a⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫o⌫⌫⌫⌫⌫⌫⌫i⌫ → "ioqdqe]jsqrti" #e6210136
+10 01010000100 000 | wwnwdwfnqzutqs[gtfyaxuyqarjsu[wqntnuqnhi]s[y]wdyrfxcnotzezyxhtfagdn]]anynof]nywaxodriz⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫j⌫⌫⌫⌫⌫⌫⌫u⌫o⌫h⌫⌫⌫n⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z  → "wwnwdwfnqzutqs[z " #caf112af
+T4 01100010011 000 | wyhq[ythincfdruedqhdqhquo[tgassa ⌫⌫⌫  → "ýyhq[ythincfdruedqhdqhquo[tgas " #80eccb67
+T0 00111000001 000 | [wzewzsxtcgqfihs[atnhwy]cys[]uysuz]ghor[ozzii]c]g]diaqiaftdgod]ihwqsyy]njj⌫⌫⌫e  → "owzewzsxtcgqfihs[atnhwy]cys[]uysuz]ghor[ozzii]c]g]diaqìatdgod]ihwqsyy]e " #5bcf7ebc
+20 11111100010 000 | qewyajuhergwqqrhnswztiuafwjeeaz[eeutgoeietgqnggortu⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫x⌫s⌫⌫  → "qewyajuhergwqurhnswzti " #83c61441
+20 01001100001 000 | zqs]wxjhaoair]xwzydnj]nff[syz[ftrrdcesouufzetusgohiieuearrnrsuejrrnqefxiqxiqajf]] ⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫i → "zqs]ựhaoair]xưzydnj]nff[syz[ftrrdcesoui" #8b33b1a0
+24 00101100000 000 | hxehugqdxrizgywwujh[huidzd]rgafh]c][oc[jfx[xauwyzgegqzuqw]nt]uxyyqwewni]fxt]sn]euhri]hzuygih ⌫o⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫t⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "hxehugqdxrizgywwuòh[huidzd]rgaÌh]c][oc[jfx[xauwyzgegq " #afa370ba
+20 01001010100 000 | hhacdjyxygxtrjsaxgwyuuhdytaurcstuhuwgigd[yxuuwytzwzr]ngizjwn ⌫⌫⌫i⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "hhacdjyxygxtrjsaxgwyuuhdytaurcstuhu " #94007130
+10 01101111100 000 | gacrcdsdhqcnajoowwosisrotxtcfg[najrwc[eztrgqw[daenc][jzctqzqqroghfd⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫g  → "gacrcdsdhqcnajoowwosisrotxtcfg[nẳc[eztrg " #228748e0
+10 11001000100 000 | d[enzddzniffexgunnqwziqhghrqahq]jzj[fttxzgixqh]wifqazuce ⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫c⌫[⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "d[e " #3e2c1be3
+20 01101010000 000 | ddy[qiitcsw]cj]cuoawfndtazcqooxtci⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫ → "đy[qiit" #bbbf3966
+21 01110100010 000 | aqis]e[nisod]weiz[sqqycsxdysqawtfdtsts]oyzs]iharcnfj[ehxddrutcdfwnje ⌫⌫h⌫i⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫t⌫⌫ → "aqis]e[nÝod" #9fab8bb7
+21 11000000100 000 | qoafwfa]fzixoioiywx[fyqnjrwxccitwdxxozcfxwdzgqfz]]tzyiwxaafnwjssjtsa[s]sdzdexienw[jfuruyruereh ⌫⌫⌫⌫⌫⌫y⌫⌫t⌫⌫⌫t⌫f⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫o⌫⌫⌫d⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qoÇ]fzixoioiywx[fyqnjrwxccitwdx " #f1b71568
+V2 01000010000 000 | zj]nijsfijafejwegjwdoiocuhrw[cgtcceqyrwygtyxfun[iccuzgeeusgcetgcywf]iiyxqfjawdu[xoexthfg[ef ⌫⌫⌫⌫⌫d⌫⌫⌫⌫o⌫x⌫⌫⌫⌫⌫x⌫[⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫a⌫⌫⌫⌫]⌫⌫⌫⌫⌫o⌫⌫i⌫q⌫h⌫⌫⌫⌫⌫  → "zj]nijsfijafejwegjwdoiocuhrw[cgtcceqyrwygtyxfun[iccu " #a5c756c4
+20 01001100100 000 | eoof]ggtwty]zozhzcnsnn[si[qzhyteh[ruazqaaugtjc]ga[qj]thx[gq⌫⌫g⌫⌫⌫⌫e⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫h⌫⌫⌫⌫⌫⌫ → "eồ]ggtwty]zozhzcnsnn[si[qzhyteh[ruazq" #f7ec5a7b
+20 11001000000 000 | fjoowrrfr]]xxrhhj]cdhwrajaerwni]e[ezghtw[[[[]zwwddzwstwqijahqgqwcoxio]que⌫r⌫⌫⌫⌫⌫  → "fjoowrrfr]]xxrhhj]cdhwrajaerwni]e[ezghtw[[[[]zwwđzwstwqijahqgqwcoxi " #b0f347f2
+14 00111110010 000 | uoojux]guewfiorhxdjuuigwxffwdtqehryawsegcixd[ecqcyfucxhshigxnrcrnufznqhjn⌫⌫f⌫⌫⌫⌫⌫o⌫⌫⌫j⌫⌫⌫t⌫⌫⌫t⌫⌫⌫⌫f⌫⌫⌫h⌫⌫ → "uôÞu]guewfiÒohxdjuuigwxffwdtqehryawsegcixd[ecqcyÌuc" #14c19630
+V0 01101110011 000 | xiqdxgz[haxyacaf[fwhn[gtdzcffdsgxntygxw]yccxn[ottcjc]s[f]dfcjrqdjchdant]jinjqgtasyqjqs ⌫⌫⌫⌫c⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫[⌫⌫⌫⌫⌫⌫a⌫⌫⌫w⌫q⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫  → "xiqdxgz[haxyacaf[fwhn[gtdzcffdsgxntygxw " #c0745ea2
+T0 01011010000 000 | syxrjageonqcehdz]]eu]nrajahdwtxwxzaxugqueac[aqezy]oajcujur[egiqyqrtu]chcxiy]nnx[yihfcqreo⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫q⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫  → " " #c684cac7
+T0 01101011000 000 | igyitswqd]nfetfg]ggadefdrxnfgfgczuu[]adi ⌫⌫⌫⌫⌫i⌫d⌫⌫⌫x⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫[⌫⌫⌫  → "igyitswqd]nfetfg]ggade " #c9a6c975
+10 01001001000 000 | scwqxewcxrrqtzudfac]]tthzyttjiywogazwfy⌫z⌫⌫⌫⌫c⌫]⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫h → "scwqxewcxrrqtzudfac]]h" #83755fb3
+20 01101110110 000 | czacgeidgwnjhwhwiwsff[jxitcg[]rzuutxecf[daziiuayrcdgs[qiicdhfhfonfzwjnajahichidu]esowx ⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫e⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫y⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫t⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫f⌫ → "czacgeidgwnjhwhwiwsff" #f8171e4a
+10 01000100000 000 | [znry]dxcftwhrqourd]]d]xaffj[yifngetjit[e]xazeauy[jwfw⌫⌫z⌫⌫r⌫r⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫d⌫]⌫⌫n⌫⌫⌫⌫⌫⌫⌫  → "[z " #8220da2f
+V2 01001011010 000 | ha[wo]eeqeeszyntsn[asqdiyyiwsfrzauais]ycdncarzgchnsdoqctwo]eznzgxw[rdwsuwhgzxysnzqtsscoadxasdtw ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫i⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫u → "ha[wo]eeqeeszyntsn[asqdiyyiwsfrzauau" #a6fa361d
+V0 01001100100 000 | gwwhodfya[[rt]cuidgoujug[aeasw]jnooetntwnajoisouggoseeozjzrtiawo]swh⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫x⌫ → "gw" #c3b7821c
+V0 01011000000 000 | h[cfxgzhdnnh[zeyrtfyujhwuixdutqgh[g]cihurftyhnyxcwgcax[hzchs]]tazz]qcjjsjngtneq]⌫⌫⌫⌫⌫⌫s⌫⌫q⌫⌫⌫⌫t⌫⌫c⌫⌫⌫⌫⌫e⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫y⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫a⌫⌫⌫⌫⌫ → "h[cfxgzhdngh[zeyrt" #a1910b11
+V0 01001101000 000 | hudgfoo]gts[ctrge]qgqji[nujshnyycdxfurozysrxfjin ⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫s⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫ → "hudgfoo]gts[ctrge]" #8b3a0bc6
+20 01111011111 000 | r]]rycq]ccdhqxiafwjqxzhezrdiofuifddrwfghfyqznd[idixurjufsycdsxtogfzqtf[iox[u⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫  → "r]]rycq]chdhqxiafwjqxzhezrdiofu " #6089dcb7
+T1 11101100001 000 | xhydhxdzotnfdj[if[i]d[jnwdetdzs⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫n⌫⌫⌫⌫⌫o⌫⌫  → "xhydhxdzotnfdj[if " #43ae715d
+T0 11001110001 000 | orjqzqfwa][ed[quhwdifjdihaogqjcudgudgjo]ez]gdiqnfxctdr]txycqoerr]gtqgyihowceu⌫⌫⌫⌫e⌫⌫j⌫⌫⌫⌫w⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫u → "ọqzqfwa][ed[quhwdifjdihaogqjcudgudgjo]ez]gu" #a82cd106
+T2 00101100011 000 | yr[edwqo]xrcqouyoj]ndgrynohecon[i ⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w  → "yû[edwqo]xrcqw " #1cf5b6d1
+20 11101100101 000 | utoscgnuaiigzfijarafzg]t[gseydu]ooofeyyuraddyiwtigdnxrnyxj[eeeriyrryfwtqffuijngiq[hjgjyghnte[d ⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫e⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "utoscgnuaiigzfijarafzg]t[gseydu]ooeỳy" #ae6a6081
+T0 11101001001 000 | fn]tzsiuqxjnqagrwndqsyr]yf[gicwrhj⌫⌫⌫⌫⌫a⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫ → "fn]tzsi" #66bf62d0
+20 00101010000 000 | hjouust]nic[zyodyno]dgjyrsgosqoyqjaaxx]xzzznutechn]axyqg]qtnrshiqzyjcajoqigdohwhcdwnsj]c[aafwtag[ia ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫e⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫u⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫w⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫ → "hjoúut]nic[zyodyno]dgjýgóqoyqjâx]xzz" #6791432a
+V0 01101110000 000 | djuyezhffgarwtyfnyjdshyxjdrzueuy[e[o]nenqdf]ushjqhqu⌫⌫⌫r⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫x⌫⌫⌫⌫e⌫d⌫i⌫⌫⌫⌫⌫⌫ → "djuyezhffgarwt" #2083a52f
+21 01000110100 000 | c][[wstcrzfjjqnougnss]arahddhrwxzfj]qudw⌫s⌫⌫n⌫⌫⌫⌫⌫⌫⌫z⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫  → "c][[øtcr " #ddc1e38d
+T0 01000001111 000 | xujzxyqf][wnrchje]uyhsna]nfyoehzefsefzcyawz]agtaxixduoxuxws]i[xxf ⌫⌫⌫⌫⌫n⌫⌫⌫⌫u⌫c⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫u  → "xuỹqf]ownrchje]uyhsna]nfyoehzefsefzcyawu " #ff27185b
+T0 01000011000 000 | yqhwrhcdoh[gutcictnweqtgytfyrshzsohaot[[qatxf]qwyzhdcy[qcyeszhhwhsscrunfgjfcnrawhehcjwqgw[fcq]wg⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "yqhwrhcdoh[gutcictnweqtgytfyrshzsohaot[[qatxf]qwyzhdcy[qcyeszhhwhsscrunfgjfcnrawhe" #134344dd
+T0 01001010100 000 | feofinzy[zq]q]yzqjsnfawtgcxucuuniyuqoqycnaciof[wdiohdd⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫x⌫⌫⌫⌫j⌫⌫⌫⌫⌫  → "feoiny[zq] " #39c0121b
+T1 01111100000 000 | ocasnjdxroi]ttiehfzrjojyjfhdeq[qjzfyxanf]tyqtgjd[se[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ocasnjdxroi]thiehfzrjojyjfhdeq[qj" #74584918
+20 11001000001 000 | dxjhonxohxhunfygafoguefdno[guqsatfdwgunx]hxtn[ynwww]yuh[srqfdtzruusou]gosofdyf[]⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫d⌫⌫⌫j⌫a⌫f⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫h⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫ → "dxjhonxohxhunf" #7e20dabe
+T0 01101010000 000 | gsigw[s]fjzq[cxrgdaixtcy]wtajarcd[qweoryeuzyt][x[hdznfyr[uncyniydc]jjnd ⌫j⌫e⌫⌫]⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫  → "gsigw[s]fjzq[cxrgdaixtcy]wtajarcd[qweory " #18d9ce94
+T0 01110010000 000 | dgwwxfo[nedhidsjanhexe[[sywxqztxn[zawi[uoxgxqowdnghtiqsywhyedchq[]wrg[han]cdena ⌫⌫s⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫[⌫⌫d⌫⌫⌫⌫  → "dgwwxfo[nedhidsjanhexe[[sywx " #ce503bae
+V0 01101101000 000 | iwigiwcqgdugyi[oardxerddydcdgjssu[[odzzzrgohssyssehniys]]eoxxzqjtj]drhwhxtydd[on]⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫i⌫⌫⌫⌫q⌫⌫⌫⌫⌫i⌫j⌫⌫⌫⌫⌫⌫x⌫⌫⌫]⌫r⌫g⌫⌫⌫r⌫⌫⌫⌫⌫ → "iwigiwcqgdugyi[oard" #98ece9af
+10 00101100000 000 | hfrefexnshhrretjeuceg]rxffrojyhrqcdojiochwewrcney⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫n⌫⌫⌫f⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫z  → "z " #4d20daa8
+20 11011011100 000 | ajfygt]oqqqixzrejaxsajhcqnhtisewascfdtgeth⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫  → "àygt]oqu " #409ee7a5
+10 01101000111 000 | dyfjycuxwq]toqjyfyhgdsnuxeznfresrxqgwywzyqnnw]orxiwyhqq⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫s⌫⌫s⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫s⌫⌫ → "dy" #a48796b8
+23 01111011000 000 | eoiog]n[tjchgwqfettothwzxawfx]xzwyjsxjhdtuntetujeqe]g[uxxyjujjhewx][hwnn[qyzocez[wxdizs[ictjxgizqe⌫⌫⌫f⌫⌫⌫⌫]⌫⌫y⌫e⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫o⌫y⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫x⌫t⌫⌫i⌫t⌫⌫⌫⌫⌫⌫⌫a⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a  → "eôig]n[tjchga " #271c0e90
+T0 11011000110 000 | eygtaaoxwwugrayyx[z]zfinr]irsyeasqzn[q]txiijudwyay]igwcw]h[nohcciof]qsu[ygrsjssy[ew ⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫o⌫⌫]⌫⌫⌫⌫⌫⌫y⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "eygtaaoxwwugrayyx[z]zfinr]i" #8f07c012
+13 01001100001 000 | ]yjthiqurudquq]snnzjiohnd[cdjswzeiiswottroyj]rwdyd ⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫n⌫q⌫⌫⌫⌫⌫⌫⌫ → "]y\u{323}thiqurudquq]sn" #dc6976ed
+22 01011100000 000 | ay]orj[sdfgucoeiuq]huxznawcdncnngnroa]oxyausarido[zfwza[ttzdf]egfuosffh[iuzgejyqainaxzuwyfnhr ⌫⌫⌫⌫⌫h⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫e⌫u⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫  → "ay]oï[sdfg " #d6468821
+V0 01001000000 000 | rqzg[]tzdowexgrhcw]]uthyadwsuz]zxfdunwwgnxrqrynhd]nnayyxniuqegdaio[ee ⌫g⌫⌫⌫⌫⌫⌫c⌫z⌫⌫⌫⌫⌫u⌫a⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫  → "rqzg[]tzdowexgrhcw]]uthyadwsuz]zxfdunwwgnxrqryn " #b290410f
+12 01101010001 000 | aorxryshcagggrjgoxxzoixewdjiujfngyno ⌫⌫⌫i⌫⌫a⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ryshcagggrjgoxxzo " #12f404ad
+10 01101101111 000 | g][jjd]y[ndhreanofyfzda]gjuhryduxdcdcwyys[cs[jyetitdfryogqh[wgrwzqwesj⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫i⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫e⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫t⌫⌫⌫⌫⌫⌫ → "g][jjd]y[ndhreanofyfzda]" #4c6ff299
+20 01111111100 000 | yu[]rcxjsw]wnanaoicowczrrjyxtsheiydsjwqh]jhw[nrsuqnoc[wwa ⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫s → "yu[]rcxjsw]ưnanaoicowczrrjyxtsheiydsjwqh]jhw[ns" #b60210e5
+20 01101000000 000 | fuhwxawtawwcauqxorfdtzdjz[wroyfyezcrijdaagjfxeefhxqiroytxu[zhtafigsyrn]cyagntuwetc⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫h⌫e⌫⌫⌫⌫⌫  → "fuhwxawtawwcauqxorfdtzdjz[ " #86e5a1b2
+20 11111010100 000 | iafqugyxtnfstzz]]qotshdcnqia]essgiqdzi[xnhttgi[[nj⌫⌫⌫⌫⌫[⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫[⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ìaqugyxtnfstzz" #0ca96391
+10 00001010000 000 | hejsu[qroquyhojrr[]zfrshwhrwwaxitoqo[ohetogxaqr[ujqxtsxoxgiwgstqhnwdnydcis[dyfowthqdzn ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫g⌫u⌫i⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫x⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫y⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫[⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫c⌫t⌫o⌫⌫j⌫h⌫⌫⌫  → "hé " #866b6cae
+T0 11001100100 000 | gyajhodtqrrfwisaoear]zrxfhn]dy[itysqxj]uawngtx]xtdeznhuzg]gsogc[nygu⌫⌫⌫⌫o⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫s⌫⌫⌫ → "gỵahodtqrrfwisaoear]zrxfhn]d" #f0795925
+T0 01001011100 000 | jhqin][[hcxooqanyfyfit[fgygayhgocf ⌫⌫c⌫⌫⌫⌫⌫⌫]⌫⌫n⌫⌫⌫i⌫⌫⌫⌫⌫⌫o⌫⌫⌫  → "jhqin][[hcxooqanyf " #148fc1bf
+10 01001010001 000 | ztnyrzjxrfnwhx[rquwzguhnu[zxyfueucuiaqzdcwacafiuc][curzhqwt⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫c⌫⌫ → "ztnyrzjxrfnwhx[rquwzguhnu[zxyfue" #7b0a836c
+T0 11001000000 000 | gstzcgrqgwzh[[[wuurtrda]dycdghnhuh]qsxnjayg]aawrddrwihjodgntsiqsaqaqfdriescwdnrqwncgqrxd ⌫⌫⌫⌫⌫⌫⌫q⌫⌫s⌫⌫⌫⌫g⌫s⌫⌫⌫u⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫y⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫c⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫n⌫[⌫⌫⌫ → "gstzcgrqgw" #31096e5e
+T0 01011100010 000 | sajzdntcrieuajnwcxnxxadxz[zhaytjjiirqrywya[z[txoehugt[uxoxn]sxoj]w[rintfqawqa[rfeifng ⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫f⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫  → "sadntcrieuajnwcxnxxadxz[zhaytjjiirqrywya[z[txoehugt[uxox " #220ca676
+V0 01101111110 000 | dwtgdigxutninrtdfcxqacrqnxyx[syuooqu]iyzdtqjwnfzfrdisozornsxoyjxahy ⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫r⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫q  → "dwtgdigxutninrtdfcxqacrqnxyx[syuooqu]iyzdtqjwnfzfq " #3a62a7fc
+T0 01101100000 000 | yuiceqqiwdqq[gwyuzczwjziooqqzrjegfo]fdzenwrnwjcixhdud ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫q⌫  → "yuiceqqi " #e6eff0b8
+V1 01100110110 000 | eqtcuqxujhxtj]dzxwaraxcrijenwnddatxiq ⌫⌫⌫⌫⌫⌫ → "eqtcuqxujhxtj]dzxwaraxcrijenwndd" #39ac4e96
+21 01001101011 000 | zzfuywgaiaixscuxihgqe[ox]jusctgjtcroro ⌫h⌫⌫x⌫⌫n⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫h⌫⌫d⌫⌫⌫[⌫⌫⌫i⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫] → "zz]" #1425ee1c
+V0 01011010000 000 | ygq]qywfxrxeyaj]aqggxzs[csynfyzejayttgzadh]ynd]yhn]if]ouz]gegcttceafqojdxidd[edj]wxd]zda ⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫i⌫⌫⌫t⌫⌫n⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫  → "ygq]qywfxrxeyaj]aqgixzs[csynfyzejayt " #95622689
+20 11001000010 000 | ccshjz]rwtc[joza[ez[oeuhdonduio]ictirrc]ohhdgdraiagwqfcjyorzc⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ccshjz]rưtc[joza[ez[oeuhdonduio]ictirrc]ohhdgdr" #45a41864
+20 10101011000 000 | xecuihfhu]jghjyfnqz]nwi[jtx[fdxxssifwztses   → "xecuihfhu]jghjynq]nưi[jtx[fdxxssiwtsé  " #3a36d99a
+V2 01001010100 000 | dys]tosytdueuri[yftfew]eefhtdetter[h][[ejcaqu]qgqwcdcqezozhsywzdxerttrtnyznifdqqceo⌫⌫⌫[⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫s → "dys]tosytdueuri[yftfew]eefhtdetter[h][[ejcaqu]qgqwcdcqezozhsywzdxerttrts" #6c787794
+20 01101000101 000 | gedhirsrtt]iczcxtf[oiiuwjsotwwcr[]eroacihghai[]csfyuquaxhr]oshncjfitg[fhty[nw⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫z⌫ → "gedhirsrtt]iczcxtf[oiiuwjsotwwcr[]eỏacihghai[]csfyuquaxhr]óhn" #e1999217
+T4 01001110100 000 | ujghesojntirjffofoeehonet[huuixxhdy ⌫h⌫⌫⌫d⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫  → " " #9ddc487d
+V0 01010101110 000 | ciathx]arzaqaufegdaaeanstsxyj]suq]o⌫⌫⌫⌫⌫⌫w⌫⌫  → "ciathx]arzaqaufegdaaeanstsxy " #61e4d72e
+T0 11101100001 000 | [nirh[hcxwczn]jutdwisyaqyronzxnzict]drcs]dse]jntxgcwdoai ⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫n⌫⌫⌫⌫⌫⌫ → "ơnirh[hcxwczn]jutdwisyaqyronzxnzict]drcs]ds" #916260e7
+13 01101010001 000 | sxhertczhfcoea[c]rwutczjzddcjrrgd]wdrtsoi ⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "sxhertczhfcoea[ " #7900ed23
+T0 01001001000 000 | js[ancxn]xrfdfqegrftej][x[iryrzzjd[z[⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "js[ancxn]xrfdfqe" #37857d0d
+10 00001100100 000 | n]nda]nw][dzfrdyewqouusthijehf]xhessxisgfo][cs[djzsniu]dqnuotafzwruwwzxhaitxjfhay ⌫⌫g⌫w  → "n]nda]nw][dzfrdyewqoúuthịehf]xhesxisgfo][cs[djzsniu]dqnuotafzwruwwzxhaitxjfhaw " #3c69f06d
+V1 01000100011 000 | qxfeg[hhzr]ufxq]uwdreerrfdnuw]s]sditaf⌫  → "qxfeg[hhzr]ufxq]uwdreerrfdnuw]s]sdita " #8f7cf019
+11 10111000100 000 | cayu]ioozo]sfwqafzhura]dxuxcttgtocwoiitodnf][]sqhxg ⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫o⌫g⌫⌫⌫q⌫⌫]⌫c⌫⌫a⌫⌫⌫⌫⌫⌫h⌫n → "cayu]i«zo]sfwqahña]dxn" #38b0c6fe
+T0 01101010000 000 | xc[rqryqyyncufyaza]hhgt[fnfxiiru[a]zgdhdhxdtqyuffsycuwxaewzzwjqsa]wfcqhwewsgcu⌫⌫⌫⌫⌫[⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫  → "xc[rqryqyyncufyaza]hhgt[fnfxiiru[a]zgdhdhxdtqyuffsycuwxaew " #23c16229
+10 01000100011 000 | nxaei[gdjztdffynjsscx[owetwf[drdywytqi]inirwew ⌫  → "nxaei[gdjztdffynjsscx[ơetwf[drdywytqi]inirwew " #d0402879
+10 00001010000 000 | euftuegqardwjcxxnhqwiuhteaarctnsesznxeyit]grio]zqfq[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫  → " " #7c286cb3
+V0 00011010111 000 | ducigxssiscwwh]gjeg]hqsqrdr[fgjugowrqucxcha[rriafc]hdtqwydnzodjzufsahnewwhtwcnfy]ufaoteeig[sgaejjo⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫d⌫⌫  → "ducigxssiscwwh]gjeg]hqsqrdr[fgjugowrqucxcha[rriafc]hd " #9a855b0a
+V0 01011100001 000 | fuittwoeysngurcawzhwnqxzz[[ongcryxughcxjjuezosqizsfsyjc][tg[tycouozfqdacu]cszxg[ ⌫⌫f⌫⌫⌫⌫⌫⌫⌫r⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "fuithwoeysngurcawzhwnqxzz[[ongcryxughcxjjuezosqizsfsy" #43a46bda
+11 01110100110 000 | ccxhiqtfqhdyuhshnogxdqxahnscfjeotucay[hhnrrnwyxnhtiytdxxdetqriuxzywudi[[jqenh[[xqxqrjga]xjcwh ⌫⌫  → "chxhiqtfqhdyuhshnogxdqxahnscfjeotucay[hhnrrnwyxnhtiytdxxdetqriuxzywudi[[jqenh[[xqxqrjga]xjcw " #6a01776c
+20 11011110000 000 | fhocerredusdxaowcgcriurtzjgxjeeutgrtsnyiaedqjqdaxtfduxswyweenzuwaurzstxnnddactryinzgy⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫z⌫⌫⌫⌫i⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫r⌫⌫ → "fhocerredusdxaowcgcriurtzjgxjeeutgrtsnyiaed" #23177933
+10 01111000000 000 | crtcqegritfwxohnzeest]untsefouwie]rqor[wjtihrgihirro[gfszgjix ⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫w⌫w⌫⌫y⌫⌫⌫]⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫e⌫g⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫s⌫⌫⌫⌫⌫⌫⌫  → "crtc " #7f701e74
+T2 01101000010 000 | fjrhcnsnhtadxfegyzgewtewddc[irsgxaasngt⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫q⌫⌫o⌫⌫⌫⌫ → "fjrhcnsnhtadxfegyzgewtew" #1f14192b
+T0 01011110000 000 | oyndttigqehea[tucrxxcigi]ajarogoxg]aeyeo]rsdwer[fohitdgchecsg[tqgdfghan]jiqxoczjjwzyyo]zj ⌫⌫a⌫i⌫⌫x⌫⌫⌫⌫⌫q⌫h⌫⌫⌫⌫⌫⌫⌫d⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "oyndthigqehea[tucrxxcigi]ajarogoxg]aeyeo]rsdwer[fohitdgche " #0f30682e
+T0 11111110000 000 | wuyxiunqoauntq[ysfoqahuaqsya]xncyuwxuijxzey ⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫n⌫u⌫⌫d⌫]⌫⌫⌫⌫⌫⌫x⌫⌫j⌫⌫⌫x⌫⌫d⌫ → "ưũyiunqoauntq[" #c499dc1d
+T0 01000010000 000 | wnneoj]hf[xjooxoyuxw]hudzthrozzxqzhjtsdh ⌫⌫o⌫⌫⌫⌫e⌫⌫⌫⌫c⌫⌫  → "ưnneoj]hf[xjooxoyuxw]hudzthrozzx " #10753b74
+10 00001110001 000 | aj[gujdhddi]jaqshfydjafo]]nasai[ssnq[trgeija]]gechysaqrexfdtnnh[wag]ceqxyzszstzozudfaasq⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫j⌫⌫⌫⌫⌫⌫x⌫⌫⌫x⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫y⌫⌫n⌫⌫e⌫⌫⌫⌫⌫q⌫  → "ạ[gụdhđi]jaqsh " #b6fa9b49
+V0 11111110010 000 | eahfdqyr[jozfyytzngx[sxwzzjsuxzdoxuhragatsdcfqqojnaajqw]fynsfiyazxgiricgaa]n]uzsdz ⌫i⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫t⌫⌫g⌫n⌫⌫⌫⌫⌫⌫⌫g⌫⌫q⌫⌫q → "eahfdqyr[jq" #abbcf929
+20 01101000000 000 | a[f[w]uzxnaneiqhstgsrsgy[nuycdr]fytgartdunyz[fnqijrw[[uxfrcaqtfi]afrogartuczz[dogogcujrhaxu ⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫o⌫⌫⌫⌫ → "a[f[ư]uzxnaneiqhstgsrsgy[nuycdr]fytgartdunyz[fnqijrw[" #60a57b2e
+V0 01011000101 000 | ruigw[ggtxarsnzufq]ixhgggnqtwe[inuhejejidgcjifdd[r[a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫e⌫w  → "ruigw[gitxarsnzufq]ixhgignqtwe[inuw " #9ee76613
+10 01110000000 000 | hjrtgshseetjszrt]c[ii]wzusgjahgqucs⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g  → "hjrtgshseetjszrt]c[ii]wzg " #8e229918
+V0 01001000100 000 | uittqqru]ndfsj[wssuzgwfxria]gye]o]ggqjeihxofq]diswdyohyszfyzoejnuhfziadgoih]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫u⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫ → "uittqqru]ndfsj[wssuzgwfxria]gye" #7bccd1e1
+V0 01100000100 000 | oehidqdtzyyaofdytitsiioaq[o]zodhnw[chxsaa]rnwytgszxcryr ⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫t⌫⌫⌫⌫ → "oehidqdtzyyaofdytitsiioa" #e1efc7f3
+V0 01101100101 000 | azeedhqchsjj[a[[cn][fouxageo[yognhq⌫⌫x⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫z⌫⌫⌫]⌫⌫⌫⌫⌫ → "azeedhqchsjj[a[" #f60c3380
+23 01001100100 000 | uahucyxjydssw[eanraqwxgnhfwjxotgsyh[ydw]gjeowfcafnszcqyqqhxnca ⌫⌫⌫⌫⌫[⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫  → "uahucyxjydssw[eâ\u{309}nqwxgnhfwjxotgsyh[ydw]gjeow " #3577fd1c
+V4 00001000000 000 | chngdorwqyxhseqcfxzenro[]jnxjxx][wna⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫t⌫⌫q⌫⌫x⌫⌫⌫ → "chngdorwqyx" #67adb0bf
+11 01011010000 000 | ashyazhgwgixas]xni[nhzroes]ah[]dnyojsig]jdetjhr ⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫[⌫⌫⌫⌫e⌫⌫⌫⌫ → "¸hyazhgwgixas]xni[nhzroes]a" #a1d480ca
+V4 00101101000 000 | ]xiyxsyrhacgouqiuuwtwnfcx[gc]aqdit[]ndan]]dftyf]dghahxn[hssjrxoachejiicx]urodrtyranxi]x[jaxjofzjr⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫n⌫s⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫h⌫⌫⌫⌫j⌫⌫n⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫g⌫i⌫⌫o⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q  → "]xiyxsyrhacgouqq " #ede9435d
+21 01101110011 000 | qraajrwnxtyrhdaishnigioof]q]soars⌫]⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫ → "qraajrwnxt" #7efd9af8
+T0 01110011010 000 | ayqrgas[rxhddof[ce]sttzjqecqtiucqggxyhoqndjwfjoj[nedwwyau ⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫u⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫i⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫ → "ayq" #183373a8
+T0 00101100100 000 | xuuwdgcoujz]ozfuqecuqjnf[aorfcjiygznefswixtzdtejoasru[ayr[eoiarytxiosqthtofhhyq]ytareugidhj⌫a⌫⌫⌫d⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫r⌫⌫f⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "xưudgcou]ozfuqecuqjnf[ạociyg" #aec63f09
+T0 01011010000 000 | wyqjinrgfxazgqxixruazc]czxtuaczcjitazw]d[iztejnz]uoorx⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫x⌫⌫⌫⌫⌫q⌫⌫⌫  → "ư " #404b0b9d
+V3 00101000001 000 | uz[wesnj[njnxaxyasczdsoy[ejrjnoysxrnhxgjyhtx]nhytserwcji[ejiitdfiijz⌫⌫⌫⌫⌫e⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫o⌫⌫⌫  → "uz[wesnj[njnxaxyasczdsoy[ejrjnoysxrnhxgjyhtx]nhyts " #b5976f3e
+V0 01001000001 000 | c]hzt[u[ntwh]ftr[eod[gxsixchuouxwerjohdxsggfxacadtqawi]rciqagott ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "c]hzt[u[ntwh]ftr " #c12257ca
+T2 01000110000 000 | ytyddu[qsdxdijuchwctf]n[iqjue[sdtiidojcqqnucwdiir]ggnys[ci]fisfqsdd]waxaxgxcsaxhhwfwtq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ytyddu[qsdxdijuchwctf]n[iqjue[sdtiidojcqqnucwdiir]ggnys[ci]fisfqsñ]wax" #1b522830
+10 00111010000 000 | etqwiaiahf]essczyi[zzsz]sdj]hhsgef[[wzqeeuysne ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫ → "" #b87b89af
+14 01101001010 000 | rnasuwzxrg]quyxscywntudtwgziyo[cqwfshoystj[hg ⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "rnasuwzxrg]quyìcywntudtwgziyo[cqwfsh " #1f53db60
+10 00101000000 000 | fytowunuazga[sucr[uqjcgjcwwnjww[t]ygefarqynfchenzzzetzgfzzqgdzh[qtsqx ⌫⌫⌫⌫⌫⌫⌫⌫ → "fytơunuazga[sucr[uqjcgjcwwnjww[t]ygeảqynfchenzzzetzgfzzqgdz" #fdfae2c5
+T3 01101011101 000 | irnjrr[hxcrzqgwtuinyjz[[wjggtgsutuxhiist]ctctaehcqtgnnggnn⌫⌫r⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫t⌫h⌫ → "inr[hxcrzqgwtuinyjz[[wjggtgsutu" #e2b8d119
+11 01010010000 000 | tggzhej]rxdccrgruiq[csjuzzfqjairfn]yzwzjjguweonyhqashxewuzxnc]hiyignqoffqwzzcf ⌫⌫⌫⌫o⌫z⌫⌫⌫o⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫ → "tgizhej]rxdchrgruiq[csjuzzfqjairfn]yzwz" #6c594843
+V0 00101100001 000 | otrgciqzgnfhhcifawzzjhc]o]erzyunod] ⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫r⌫⌫⌫z⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫n⌫⌫]⌫⌫⌫[⌫q → "otrgq" #c82131f5
+20 01100111100 000 | sfs]wftgtyhinsuweasewj[gnqee[xxuruuehynffjyuqh]xgzseinguwd]xyy[[tronyjhxrsiufhzffynwhz]a[r[ry ⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫n⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫  → "sfs]ừtgtyhinsuweasewj[gnqee[xxuruuehynffjyu " #ce656931
+V0 01101100001 000 | zeoxaa]uxd]ecdnzueycagfcsyuqxwg[drs]ahjruztqyzfqnaftj[raqwrc]xxrtqgwixesaxcyjqw][qgny]oux[qztquh ⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫s⌫⌫⌫⌫⌫⌫r⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫f⌫⌫⌫⌫⌫⌫ → "zeoxaa]uxd]ecdnzueycagfcs" #6cbbf0e0
+T0 10000100110 000 | wowohgfhdqswuxnynixhocssesqztiiijscyhoutxjredcdrzfarwuuasuuuor[zgsuq ⌫⌫⌫u⌫⌫⌫⌫⌫x⌫u⌫⌫r⌫⌫⌫q⌫⌫⌫⌫g⌫⌫⌫⌫⌫c⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫r⌫⌫o⌫⌫⌫⌫⌫⌫i⌫⌫⌫s⌫  → "ưôhgfh " #5878f1a1
+10 01000100000 000 | fqgfxoysfsjaoqdgzeroayuauwoxfzjexqeyhjcygywot[xrofoun]jjdutxcw]ohcsdchnrwneaonnhsessdcrg[urserfgsz ⌫⌫⌫t⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫o⌫z⌫⌫⌫⌫⌫[⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "fqgfxoysfsjaoqdgzeroayuauwoxfz" #b16427b6
+20 01111100000 000 | gwxaaxtqrdcshtfnieijcoqjwffgfrzdfzsoysqj[njg ⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "guâxtqrdcshtfnieijcoqjwffg" #1cf2e0e0
+V0 01011001010 000 | deghu[ooxfqahharrswyuityncxnafwsrairuuiujynaswyuhe ⌫⌫ → "deghu[ooxfqahharrswyuityncxnafwsrairuuiujynaswyuh" #3231c841
+20 11100111000 000 | [xuxhrswqgwzs[oohcwjgdagaydrejdn[ow[qnurnt]ggfwosguxefqhutwwdaoygjgghowwwy]x]jtxo⌫⌫⌫⌫s⌫⌫⌫⌫o⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "[xũhrswqgwzs[ôhcwjgdagaydrejdn[ơ[qnurnt]ggfwosguxefqhutw" #124f8e1b
+22 01110101000 000 | xdwry]urzhtfjhrijgrddggfszqnidffgxd]qwces[sr]wdtywaenihoggaiqijzyoctcwwswd ⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫n⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫a⌫⌫⌫d⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫ → "xdwry]uhtfjhrijgrñgi" #306c3dc0
+T2 01111000001 000 | farthgqouua]nugrgdcawucgrccjww]gooiwearzixgoghr⌫⌫⌫⌫⌫⌫ → "farthgqouua]nugrgdcawucgrchjww]gooiwearzi" #e3f1b8a5
+13 01101011100 000 | iqxcj[aznwjzgo[taussoxzc[[xchjoqwwijngffoegecdjxhr]erqzxqadornaywy ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫j⌫⌫⌫⌫f⌫⌫⌫x⌫w⌫⌫⌫⌫t⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "iqxcj[aznw" #abf2dd14
+V0 11001110100 000 | f]]ayszwn]oidrnwsijxdcnxgtaetqcfsjehfeojhgdwrcwq[tagffi ⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫u⌫⌫  → "f] " #4afc5841
+10 01011001010 000 | ]htoytxegcywncyugtxsgcdacddhwjrh ⌫⌫  → "]htoytxegcywncyugtxsgcdacđhwjr " #1fba2cdc
+V0 01001011100 000 | zuqyfcwjuxcdz[agdday[rfcorncufozuodonizhiayxuzxzt⌫⌫⌫⌫⌫⌫s⌫⌫]⌫⌫h⌫⌫⌫⌫⌫⌫⌫t⌫⌫x⌫⌫⌫⌫⌫⌫o⌫c⌫⌫⌫⌫d⌫⌫c⌫⌫⌫[⌫j⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫u⌫⌫x⌫  → "zuqyfcwjuxcdz[ " #5d5037e1
+13 00101100000 000 | qrnsasnycot]iqst[wwtaiydtudeoe[fse   → "qrnsa\u{301}nycot]iqst[wwtaiydtudeoe[fse  " #6394a6ae
+20 01100101000 000 | rdzajyywxrocdfr]zd]y]wessxjqsht]nw]ngdji[nof⌫⌫h⌫⌫t⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫[  → "rdzajyywxrocdfr]zd]y]ưesxjqsht[ " #2bbd90e1
+V0 11100110110 000 | ocoauyqdisuaejhwwhyncituciycqnwhsggoxf[z[gixi]qywxrdoqgnnwyj[z[rhs⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫u⌫y⌫⌫[⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫g⌫⌫t⌫a⌫u⌫⌫⌫⌫⌫e⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫y⌫⌫⌫ → "ocoauyqdisuaejhwwhynci" #589b85c4
+V3 01001101000 000 | x]fcahiqunnhczhdhqghihogc[sqscen]xigdqtsww[dur ⌫⌫⌫⌫⌫⌫⌫ → "x]fcahiqunnhczhdhqghihogc[sqscen]xigdqts" #1251c6c5
+T3 01001001001 000 | wfnq]sootoooswcs[usjtnaqcxhe]rdwqjaeqiqwzyw[f[ewd[] ⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫d⌫⌫ → "ư\u{300}nq]sotoooswcs[usjtnaqcxhe]rdwqja" #2c2e7091
+T0 01100000000 000 | eunffxqiajnrz[ooe[qrrsdzyhiiuqfoqhhj[gsurezwtywufhdgychhnyncaerctfoojtyfwgejnefirsengzeuqade⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫[⌫  → "eunfxqiajnrz[ooe[qrrsdzyhiiuqfoqhhj[gsurezwtywufhdgy " #f63a4e08
+T0 01101000000 000 | weoifgohogxfsnsnyntfnnr][[[iio ⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫t⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e  → "e " #ed29c213
+V0 01111100000 000 | rsqiqsorhruyeetxinf]zgzgc[zhw]uianfgfxhiaaneeyq[esj[rdywgjgdinfqh]ziijqiuyu[]toyaxuq]⌫⌫a⌫⌫  → "rsqiqsorhruyeetxinf]zgzgc[zhw]uianfgfxhiaaneeyq[esj[rdywgjgdinfqh]ziijqiuyu[]toyax " #09d55e88
+V1 01101101000 000 | rtdhssw[ictcittr[ctu]y[qewdzxgswirhhgxeyuexfygoohcer[gygrorgognrfw ⌫⌫⌫⌫⌫⌫[⌫⌫g⌫⌫⌫⌫⌫⌫n⌫s⌫⌫⌫⌫i⌫⌫j⌫[⌫d⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "rtdhssw[ictcittr[ctu]y[qewdzxgswirhhgx" #fe8de544
+T0 01011000000 000 | cjhzyssrigtowhrwxnqasdaud[[efwsi[quuuarg ⌫⌫⌫r⌫⌫]⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫ → "cjhzyssr" #e9ebcafe
+T1 01001111001 000 | gcwwadsxfughugnzjygy]ergtnghwwornxxqahgufif]gfthxwa ⌫⌫⌫⌫n⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫c⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫i → "gcwwadsxfughugnzjygi" #f1d1e551
+T0 01101000100 000 | qhrrwxwgwwejjiqh[nyjcwhhinjxdyrssej[guezsrihde]nsjdhrfzt[hyqdsycods[sthrn[ootduzgygexd⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qhrrwxwgwwejjiqh[nyjcwh " #3f1e0181
+T0 01001010000 000 | ]q]tf[ztwcfy]grigdhdw[nnroydawtwq[azuxcqwe]anogffeniduiyqnjfxwixeaftafssyxsg]jnzihugawansxqfs⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫d⌫a⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫e⌫⌫⌫ → "ưq]tf[ztwcfy]grigdhdw[nnroydawtwq[azuxcqwe]anogffenidu" #34840c20
+22 01011010000 000 | ]rcfti]hogehxraxnyjhuqyhccjeggziihad[f[qcyswjeacucnnrcsqhyojyohronrzede]yt[ytf]ftqgch⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n  → "]rcfti]hogen " #52652cf7
+V2 01001000000 000 | engoyg[hfxgo]icjfneujdgoert]xosyzg⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫q⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "engoy " #a3ce5260
+V0 00001101100 000 | ogiaxoft]jqsziach[]xh[]jix]ncaigffrxuaxng ⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ogiaxoft]jqsziach[]xh[]jix]ncaig" #1ce09281
+V0 11101000100 000 | wdujz]uwur]nnezu[nshhc[yzjyonxdegxwx[wczj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫[⌫⌫z⌫⌫⌫[⌫⌫  → "wdujz]uwur]nnezu[nshhc[y " #805b3cf8
+10 01110010000 000 | qy]hhy]gntqgdd]ndq[zsyy]tjytnsdewgyn]axswjxx]nrrrxazzcjwsyujygfzha[ugjn[ncyswo[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫g⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫z⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫u⌫[⌫⌫⌫⌫⌫q⌫⌫⌫⌫j⌫⌫  → "qy]hhy]gn " #0958a44b
+14 01101100000 000 | hcrfgxtgosj]urfjxtsenzsojdyjtnnq[ggquh]zioqqcwgiuqga]uyodjhizhezzwgeoajwsgq[h]ywjfgoijiqjytiuueugj⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫ → "hcrfgxtgosj]uÞtsenzsojdyjtnnq[ggquh]zioqqcwgiuqga]uyodjhizhez" #0182a647
+10 01001001001 000 | yjxeazwq]j[jdjzhioxnyfec]gqztug[iswu[frjuancosrzcr[utsetfxgdewzonjnzzfddsts]xdqnessscuiuiusus[xjti⌫⌫⌫⌫d⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "yeawq]j[jdjzhioxnyfec]gqztug[íwu[frjuanc" #1e41c635
+21 01110010111 000 | c]hod[rf]hiedqf][oezfdxedqgahwy[jjgdxsj[eejryrqqe]dnd]ns[⌫c⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫ → "c]hod[rf]hiedqf][oezfdxedqgahwy[jjgdxsj[ªyrq" #5f10c4b6
+10 10000001010 000 | [[iiafejhusaiude[atssescfqdjfjtuxexote]chdrzayzwecsecsrcr]sqnno[wcdg[rfxnqqfs]theoiedhqggsi] ⌫⌫⌫⌫⌫c⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫g⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫s⌫⌫i  → "[[ịiaehúaiude[atsescfqdjfjtuexote]chdrzayzwếccsrcr]sqnno[quci " #2e00a5ec
+V4 10100101000 000 | x]dnjfer]jizijodgou[firyjf[uhyhaonzzuwewctwgw]cosdhxshgoif]ctjejyiaxutrawxwci[qtxnge[yoyqhtaua ⌫⌫⌫q⌫⌫⌫⌫⌫⌫u⌫⌫⌫e⌫o⌫⌫⌫⌫⌫f⌫⌫⌫⌫a⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫]⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "x]dnjfer]jizijodgou[f" #3bb35887
+20 00101000100 000 | qijcixgnddof]oosixeaaxr]zxqn]fjryhyr]o[tscheowr]te]fiwjwoyth]ozzf[scy ⌫⌫⌫⌫⌫o⌫⌫⌫⌫e⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "qịcĩgnđò]ôieâxr]zxqn]fjryhỷ]o[tsch" #62b85da7
+V0 01011011000 000 | zcyqocouenwcnzrysodswhasoxixsgys]eyng]yrdfxndft[fyqgfceqdezrnhe]onitasd⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫h⌫⌫⌫x⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫f⌫o⌫x⌫⌫⌫⌫ → "zcyqocouenwcnzrysodswhasoxixsgys]eyng" #94ed3d5a
+10 01000010001 000 | [tter]zcsinxjrgnixnczr]wae]uaiz[soe[onotgruc[xiuceedxnwrrociqtc[nhgxniiesu[ietifhntuasrqrx]]u]towc ⌫⌫⌫⌫⌫o⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "[tter]zcsinxjrgnixnczr]wae]uaiz[soe[ôntgruc[xiuceedxnwrrociqtc[nhgxniiesu[ietifhnt" #78c52092
+V0 01001100110 000 | ]wwtxwuqut]dddgt[g[g[aatuhwuooxqgtuztcidyexdfsdsuq][]fgtq[u[jfxdqqsujiatxw⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫ → "]wwtxwuqut]dddgt[g[" #bfebe077
+13 01000000001 000 | tssta[raatwydqeiw[oqdd]niwcfioowngadugfyw]uiuw]eszcxiu[fnicgtw[iazjdojeziyg⌫⌫⌫r⌫⌫⌫⌫⌫s⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫w  → "tssta[rătydqeiw[oqđw " #f648f11e
+V0 01011000010 000 | gi[jysddss[w[qi]oz]enrsjyqgda[adujrnouhsuqjwhqjcootf]qthd]xigyotygrtyjuedqoxycwnqa⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫[⌫c⌫⌫⌫⌫⌫⌫  → "gi[jysddss[w[qi]oz]enrsjyqgda[adujrnouhsuqjwhqj " #31737808
+T0 10100000000 000 | dthotnu[dtt[augu[jnqq]nsttjjsziewg[cx ⌫⌫⌫⌫⌫⌫⌫⌫y → "dthotnuơdtt[auguơnqq]nsttjjsy" #3d38dea4
+20 00110010000 000 | euaudojofzhfydwfj]c[twi[ghge[oqr ⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫ → "euaudôhfydwfj]c[tưi" #0e5797d1
+T0 01111100100 000 | [jr]rcdrznzwdawtodc[u[ggu[xhhywnt[ohcjf[xce ⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫i⌫z⌫⌫⌫⌫⌫⌫  → " " #37eff57d
+24 01101000000 000 | yj[aetryryioqqdofwcszedqsooawieo[fwsfr[qnzicsidw[wfs ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "yò[aet " #f987a9c7
+10 01101001000 000 | ufx[izsagox]ow]]gihecyiejuwz]jxct]dnaftenwwhetn[rz[x[euycst ⌫⌫⌫⌫⌫⌫⌫  → "ũ[izsagox]ơ]]gihecyiejuwz]jxct]dnaftenwwhetn[rz[x[ " #605ff318
+V0 00101101100 000 | cgafano[oixfzwqcotthinrazxtfxernhfrt⌫⌫⌫d⌫⌫⌫⌫r⌫⌫⌫⌫r  → "cgafano[oixfzwqcotthinrazxtr " #eb19e7c9
+10 01101000000 000 | cfrotgqewji]dirusnezqos[fxie[zaqjtnudqijywtenaisgxrtzjoaehiifqhqatn]ttqjrqq]zcx[auutr]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "cfrotgqewji]díunezqos[fxie[zaqjtnudqijywtenaisgxrtzjoaehiifqhqatn]ttqjrq" #1ecc9f78
+23 01110010101 000 | onjceohiqyjnqhzhiqoonhggg]ofw]txixcxqowfsuaidiciqncyhttwdgztzjuxrsygyyfqsyziy[cqodottyez]giet⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫e⌫o⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫w⌫u⌫⌫⌫⌫⌫x⌫⌫e⌫u⌫⌫⌫⌫⌫⌫x⌫⌫o⌫⌫g⌫⌫⌫⌫⌫g  → "o\u{323}nceohiqyjnqhzhiqoonhgig]ơ\u{300}]txixcg " #a44fdbe4
+V3 01100100001 000 | wqadzhydy]]x]wjdtitcyfonezehfqrtsiyjcsszwwuznf]nz[cxu[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e  → "wqadzhydy]]x]wjdtitcyfonezehfqrtsiyjcssze " #961d1623
+V2 00011100001 000 | hau[edechfeusg[jcyhwiuerdajqi[gsxcxwdh ⌫o⌫j⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "hau[edechfeusg[jcyhwiuerdaj" #7a83987b
+V4 01101110100 000 | we[ysnqscjireooxuxi]wrrdtjnejre ⌫⌫⌫⌫⌫ → "we[ysnqscjireooxuxi]wrrdtjn" #ecbd8e5d
+T2 01101111000 000 | u]tssnhwucwyurxuqssdrofawgrfhoo]tqejdwi]jefqathuyuz]zgwgxzzetqozgacjscxwsjsrqardhsfcj] ⌫⌫a⌫s⌫⌫⌫⌫]⌫⌫a⌫⌫⌫n⌫r⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫ → "uötssnhwucwyurxuqssdrofawgrfhoo]tqejdwi]jefqathuyuz]zgwgxzzetqozgacjsc" #4b621da5
+V0 11000000001 000 | usj]xqrcwcoqfo[zhj[xrdujeisx]qdyaaqx[shijqoszysncdynsic]hwnne ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "usj]xqrcw" #28315ac3
+10 00011110111 000 | nhdwtoasaseefuonerrz[oinnr]zozdohr[iha ⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "nhdwtoâseefu " #94fd7eb5
+V0 00111010001 000 | xaefydy[jriyfcsxfctxdocwfi]gyxqqtsx[zwrwjie[[iiae⌫⌫⌫n⌫j⌫q⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫c⌫o⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫]⌫o⌫⌫t⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫  → "xaefydy[jriyf " #a4958f93
+T0 01000100100 000 | qezntcxyddoqjeaaewaacug[ocwran[cddedy]zrcqoxncdwxrnx⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "qezntcxyddoqjeaaewaacug[ocwran[cđedy]" #4712bb4b
+10 11011000000 000 | [azuxnoqooezdwdocuzx[odxggtxoiwz[wiun[fcgsw]nanajg[w[fwohhg[x[q]sq⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫x⌫i⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "[azuxnoqooezdwdocuzx[ " #93dcdfc5
+20 11010000101 000 | ufrzgngdfntehgincyrz]xdnectir]ejftjq[[azgsxorcaugfwufiwhhiqrjiaaxzeua⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫  → "ugngdfntehgincyrz]xdnectir]ètjq[[azgsx " #3f18116d
+V0 01101000000 000 | cchfusncxfsaihojfefhf[txacozyhqht[onccozyfgdniwzgnux[osnzgotxaxoz]n[jdwe]o]qdaqessdanefu ⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫o⌫⌫o⌫⌫⌫⌫]⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫u⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫o⌫]⌫⌫z⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫t⌫c⌫⌫⌫ → "cchfusncxfsaihojfefhf[txacozyhqht" #f09f6546
+10 01001111111 000 | eiqz]f[hjudeci[tuqstgarnfqwwzyqqi⌫⌫⌫⌫⌫⌫⌫  → "eiqz]f[hjudeci[tuqstgarnfq " #a413e4c5
+20 00100001011 000 | taaecdrcwqqaqfqrcfjexotqchq]j]qydhnshosx[iqhfjec]qdyisjfsrtcaexutfc]urotshgjgda⌫⌫⌫⌫⌫q⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫g⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫x⌫⌫f⌫f⌫⌫⌫⌫[⌫⌫⌫⌫a⌫e⌫⌫⌫c  → "tâecc " #f9b9c6e5
+20 01100111100 000 | hf[tsz]oqjfyzuqcrgi]a[utswjfhywhqefiszzhxyiafxy]w]wxteyci⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w → "hf[tsz]oqjfyzuqcrgi]a[ụtw" #3713a344
+T2 01000010010 000 | wseoxqqhoywxcfijnwqgtqszuwe[oqzo[rytj[fquajftaadt[nqiwr]urtwdzyrj]jdzjer ⌫⌫[⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫z⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "öeõoqqhoywxcfijnwqgtqszuw" #0b0a546c
+V0 01101100000 000 | ]xyyzsasre]nqanidufz[aeyoexfnrj[uqo[hxijsqojrnyawsdxet[[ugd[wgtwg[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫r⌫⌫c⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫  → "]xyyzsasre]nqanidufz[aeyoexfnrj[uqo " #1fa6c697
+20 00010001011 000 | qrtcdyrdxuteds[]]axqrfr[zhoeqsqsudgaagqnxciw ⌫⌫i⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫t⌫⌫⌫]⌫⌫⌫⌫⌫a⌫w → "qrtcdỷdxuteds[]]ãqrfr[zhoew" #9d00124f
+10 01001000000 000 | jca]azyrgcafyggystotgxnsdncufyachwrjzwx[hiygnqr]s[atrdoxofggftdddhzzjx ⌫⌫⌫⌫[⌫⌫⌫⌫c⌫⌫⌫⌫r⌫q⌫⌫z⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫u⌫⌫i⌫⌫⌫⌫⌫n⌫a⌫j⌫j⌫⌫⌫  → "jca]azyrgcafyggystotgxnsdncufyachwrjz " #c53c262e
+T0 01110010000 000 | zgoct[affrsgtwaxgxgsjaanfs[ewdcs]fcxtjzndfj]i ⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "zgoct[affrsgtwaxgxgsj" #7850d75b
+12 01001010011 000 | s[jqcna]fdn[caa[aytgxwjfnf[whwdjzxzrf]wuwoxsc[ghfjxtty⌫⌫n⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫w⌫]⌫n⌫⌫⌫⌫⌫⌫g⌫⌫z⌫⌫z⌫⌫⌫⌫⌫⌫ → "s[jqcna]fdn[caâ[" #9be01748
+V0 01100000010 000 | qsdozesqfzffzrihiywwqnrsazdrwayhoautoatstrcycx⌫⌫⌫⌫⌫⌫]⌫⌫d⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qsdozesqfzffzrihiywwqnr " #56cd0d23
+20 01101010001 000 | juifqwj][n]qa[]wruhonutinrog]xcejdxj]wccoseocynhiaaxdsyhgsazg[addoftxdsqni[zsuwzy ⌫⌫⌫⌫⌫⌫⌫i⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫g⌫⌫⌫⌫f⌫⌫⌫⌫⌫i⌫⌫⌫⌫s⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫ → "juifqwj][n]qa[]ửuhonutinrog]x" #499c7193
+10 11001010010 000 | igfjw[tnafcitqydr[zhhatfcet[se[ngidahfof]q]hrcftwa[g]ogco]tqqersfxynsxnjy[azqyg⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫o⌫h⌫⌫⌫⌫y⌫  → "igfjw[tnafcitqydr[zhhatfcet " #f32b9bb6
+V0 01101010011 000 | y]it[nrftfd]zejsu]aad[ffowd[wijqnc[]rqduznesewhnrrcnjgzdctxaojieadzdn]jfqjoohfat ⌫z⌫⌫t⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫i⌫⌫⌫[⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫  → "y]it[nrftfd]zejsu]aad[ffowd[wijqn " #91b40756
+10 01101100001 000 | agij]sqcdoghog[zg]]nxe[zs]i]w[urj[z[frdj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫z⌫⌫ → "agij]sqcdoghog[zg]]" #4a993aaf
+10 01001000011 000 | fwxudoejstycdudjhaiyxhrnasetroygnjfsfunrxy]cj]nquor]iaodxx[hgnsaswsx]siyohterhsgqdgdyyn⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫t⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫  → "fwxudoejstycdudjhaiyxhrnasetroygnjfsfunrxy]cj]nquo " #658d2895
+10 01001101000 000 | igx[yafetdejutgjdiisaadsjzir[rri[fixcyu]w[if[iyafudahu[iqf[tqug⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫c⌫⌫⌫⌫⌫ → "igx[yàetdejutgjdiisaadsjzir[rri[fixcyu]w[ì" #85259888
+T3 00001010010 000 | u]ranuxzhascqc]qrytngqnsdqtxetghfa]ghtuaryjyqnrgugzsf]gjuqiysthxosnyfwjghscraccetzrt ⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫c  → "uư\u{309}anuha\u{301}cqc]qrytngqnsdqtxetghfa]ghtua\u{323}yyqnrgugzsf]gjuqi\u{301}ythxo\u{301}ny\u{300}wjghscc " #485b2118
+10 01101010010 000 | zaectdgfq][[]sydizftc[ijxyfzzyjenaeczcfwowftdjqr]xqhtojoqxj]etsdcsgsnzdrxxxefisrfo]ti⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫  → "zae " #e9c43bc7
+V1 11001100000 000 | [re]higdi[yrzuzjjazr]dn]xnwraate]ijuza[uyqiqocfxghdrgdf[scsz]ggursnc[yhqxhqiofaizixtyhggxeigno⌫⌫⌫⌫⌫⌫⌫t⌫⌫q⌫⌫n⌫⌫⌫⌫⌫t⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫j⌫⌫⌫⌫  → "[re]higdi[yrzuzjjazr]dn]xnwraate]ijuza[uyqiqocfxg " #1a2f8a2a
+V3 01000000000 000 | njsdfdctrrx]fwuujsftruceqxujxwgsajf[zqhswhgsqughgtucfdhcr⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a → "njsdfdctrrx]fwuujsftruceqxujxwgsa" #2584ba9e
+T1 01101010001 000 | hgxszeywzjsyfnrd]]s[[]d]saud[ywyfqhdrt]rre[zw]juc[uw]cwnrzgczyqdhinrdzzs ⌫j⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫  → "hgxszeywzjsyfnrd]]s[[]d " #877c7071
+T3 00100110101 000 | hue[utscj]wgsyqdqrfzaygrxaogutn[qc]whcaixjh]fhuajqzowgzceeqjxnoij⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫g⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫x⌫ → "hue[u\u{301}tc" #c966c179
+T1 01101010000 000 | swjixfnnufsjwnxiuqcg]wuwxzxcdqwftcznaxqtqt[ou[zcdwxsyiftzzrtggrgra[oycteoeiqha⌫q⌫⌫d⌫⌫⌫⌫⌫⌫d⌫⌫ → "sõinnufsjwnxiuqcg]wuwxzxcdqwftcznaxqtqt[ou[zcdwxsyiftzzrtggrgra[oyc" #d8e5dd22
+21 01011000101 000 | dzccujgjaetczdsd[yrgqzchtrf[cygnigxqsuyco⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫ → "dzchuj" #4d0cffd4
+T0 11110100000 000 | oyzfzaucjewqdsyuifnocds[yhegexhcowu]jnsgr[[ujqfszduoynaywegqdhrzaienjcguqiweooufiww⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫n⌫⌫⌫h⌫⌫⌫⌫⌫c  → "oyzfzaucjewqdsyuifnocds[yhegexhcowu]jnsgr[[ujqfszduoynaywegqdhrzaic " #7d54e0aa
+V4 11001010000 000 | nfji[wnoyho]hq[hsutqis[rx]twqinah⌫⌫⌫⌫⌫s⌫⌫h⌫⌫⌫⌫⌫⌫⌫  → "nfji[wnoyho]hq[hsutqi " #f1a7af49
+12 11111010000 000 | jwezaxghdinxoiwzhqs[gazg[xx[geo]sciqrxti⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫i → "jwezaxghdinxoiwzhqi" #1660fa70
+10 01001110100 000 | g]sdetdd]hg]xqtcaigffcw]fiyeqxrgri[e]aas]ezccxrogtjoshdriyrhfwqoqeznohosicdgsurihyxwocs]rejrf⌫⌫⌫⌫⌫i⌫⌫⌫e⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫g⌫x⌫⌫⌫⌫⌫⌫⌫o⌫j⌫⌫⌫⌫⌫⌫⌫i⌫⌫ → "g]sdetđ]hg]xqtcaigffcw]fiyeqxrgri[e]ấ]ezccxrogtjoshdriyrh" #9a260eb8
+10 01101011100 000 | [aqtfqwiqqhoxdxtxxzs]dusg]dudojcenoftuwade[wcruetyjxgod] ⌫[⌫⌫⌫o⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫d⌫⌫g⌫j⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫u → "[aqtfqwiqqhoxdxtxu" #f6390af5
+V0 00000011011 000 | jhxseigisysrerzaywxedigigcqfzhgfjj]wr]y]nhwhhnnota]nrrgfessswgzutxrjq]rh]quuygh ⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫h⌫⌫o⌫f⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫ → "jhxseigisysrerzaywxedigigcqfzhgfjj]w" #df396e0e
+V2 00011011110 000 | xeytyn]oujsuinuta]ztrwtho]aw[iz[edcwyxegcohoeiret[[etsrr[rqdzje[xezy[n]rdsg]wyjod⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫d⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫o → "xeytyn]oujsuinuta]ztrwtho]o" #9bd2a53d
+T0 00001000101 000 | ugnrcuywxgohqzanewwswqfuh]tzhdyy]fanjwh]nywgahsizfue]soeonujzo[g][idu]nhszayuauztdugrq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫x⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫h⌫⌫s⌫⌫⌫q⌫⌫x⌫ → "ugnrcuywxgohqzanewwswqfuh]tzhdyy]fặnh]nywgáhizfue]s" #b9f7e342
+20 00101010001 000 | jzwcodwaeowzrexnqw[oeqwi]dt[xwwxafrdffgeyuth]iuni[eafzsggcsnznjtjjsdooafj[exe⌫o⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫w⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫y⌫ → "jzwcodwaeowzre" #68e358ac
+T0 11001010100 000 | jnqgxuzy]x[rjddg]ts]iahgsnjzs]ujrfnzxtqirg[g ⌫⌫⌫⌫⌫⌫q⌫⌫⌫  → "jnqgxuzy]x[rjđg]ts]iahgsnjzs]ujrfnzx " #279740da
+V1 01111011000 000 | [ysiqisiqgzzqzwiygrzyxfux[g]g[yhoqdrtciff[aqzuqtfwhzf[oddi[nn ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫ → "[ysiqisiqgzzqzwiygrzyxfux[g]g[y" #f9f20be4
+20 00111010000 000 | gctqwgahictgisgcxjsn[zdt[us[arsngccfhnoxznqusrjgy]ethhs]zgzueqhnqd]xdzczfgr]oui⌫o⌫⌫n⌫⌫⌫⌫c⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫]⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫ → "gctqwgahictgí" #aa6552a1
+T0 11111011001 000 | aggytcayeatrqgwyd[t][euxxfdwjdyuodrfgdnun[xtcjgfoaxz[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫ → "agiytcayeatrqgw" #71fd7773
+T3 00011001100 000 | rfxc[wehsdqcqwszsetosqfguaru]gqdthia]wgfs]y]wcuoz[jao[tdi⌫  → "rfxc[wehsdqcqwszseto\u{301}qfgua\u{309}u]gqdthia]ưgfs]y]wcuoz[jao[td " #b9a70d47
+12 01101001000 000 | nqjfuiqdwyrrxu]syuaos[qrn][jzjxtuthtjeex]iufujqeytiifxh][wdrzygrrztxi⌫⌫y⌫⌫⌫e⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "nqjfuiqdwyrrxu]syuaos[qrn][j " #26e08ef8
+20 01000001000 000 | cu]yzijxijfrrsu[rerdntcac[coftnejyiwi]gyeitteyn[uh]hhrhnefeirwdfrorwadryrogis]azi]fhgrau]hwaci ⌫t⌫⌫⌫⌫⌫h⌫⌫u⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫]⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫x⌫ → "cu]yzijxijfrrsu[rẻdntcac[còtnejyiwi]gyeitteyn[uh]hhrhne" #22360464
+11 01000010000 000 | ozr[oucchhzcwzntqoex]hrswhxfo]ji[owiw[xoxisnwisy]d]oujighwdrnqxyijgzsoqti]qgdh]e[ ⌫e⌫q⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫t⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫z⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫t⌫  → "ozr[ " #dc40f83e
+10 01101100100 000 | tasqccrghwsojqea[hiizd]n[wscoa[q]qt[jfc⌫j⌫⌫i⌫ → "táqccrghwsojqea[hiizd]n[wscoa[q]qt[j" #7cfff29e
+12 01101001000 000 | zyjnsdfddszssrjxzjyfnftdj]uhfnxycig]sxdttsfqdfwcscgt[ydanxz ⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫r⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫u  → "zyjnsdfñszssrjxzjyfu " #41603753
+V0 01101000010 000 | szffgsdj]er[zuiwxrhjwnzanwrqfrujhewfwnqiyefahdjhysaferwngqn[saydjhwdhxdgxjs[uzqetoegzcxdohxr⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫ → "szffgsdj]er[zuiwxrhjwnzanwrqfrujhewfwnqiyefahdjhysaferwngqn[saydjhwdhxdgxjs" #a69317e5
+20 01011100010 000 | eqisewfwfg]zhd]t]snwn]tqqucjazcdudtoujq]roqeuewgj[uhetejoud⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "eqis " #ef722478
+11 01000010000 000 | zji[ruhhezfy]ztwdhfdc]sng]asuyo]oixf]q[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫ → "zji[ruhhezfy]ztwdhfdc]sng]" #245515b9
+10 01101110110 000 | xotnhdniuqcxozcqfzyjidr]rau[dt ⌫⌫⌫q⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫d⌫s⌫⌫⌫ → "xotnhdniuqcxozcq" #2c463000
+V0 01000110000 000 | f[wz]cd[inh[]ctqtdc[w[rzejnnio]]iagnnsy⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "f[wz]cd[inh[]ctqtdc[w[r " #5d6a0abb
+T3 11000110000 000 | gudyxezyfwwgawdoettqetfrjoodacxfrfrhtwu]gwcejynec[otegx⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫o⌫⌫d⌫r⌫⌫ → "gudyxezyfwwgawdoettqetfr" #4d3851f8
+20 01000000010 000 | asjfahjardwuwf]j[xoa[irzstwenz[ocgaxhay]wwoyzgscfxwosa[yqsygfhtuesaeehtgdorxzeqoy]hdz⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫a⌫⌫⌫⌫r⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫t⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ầh" #962e5839
+10 01111101101 000 | enu]jj]qcciutgyirwqdsxtd]cgcaifr[cqzoinx]srtefg[e]sioqjoz]nyc[wauuqeurryzytefngnfcs⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫e⌫⌫⌫⌫⌫⌫]⌫⌫⌫i⌫i⌫⌫⌫⌫⌫]⌫⌫⌫ → "enu]jj]qchiutgyirwqdsxtd]cgcaifr[cqzoinx]srtefg[e]" #94c27c7c
+10 01001010010 000 | nczirgieryyqtaxu]z]zsrtqwe]gzsdrujwhjcoj[yqgcao ⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "nczirgieryyqtaxu]z]zsrtqwe]gzsdrujwhjco " #a0f6da43
+10 00001000001 000 | nf[eiahsqcsyuoxcfigwngisgcsi]dt]yjqjiqeoiuogygnezsny ⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫i⌫⌫c⌫c⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫z⌫⌫⌫⌫]⌫  → " " #c9faf8c8
+20 00101100000 000 | wfseqdqgueaz[cgd[urteyqincsawawjxwqwn⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫  → " " #ab467bdd
+V0 00001101010 000 | ]hz[cfgd[dig]tznioef[ncgn[ix]rhjf]cnxxqwao[thqors ⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "]hz[cfgd[dig]tznioef[ncgn[ix]r " #f6576786
+23 00001110000 000 | rasgxzsfu[qtxqc]drdgoofajnfeusnne ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫ → "rag" #373d7f33
+24 01111000000 000 | yaqhfzghcneoo[di[yify][eyni]wd]oic[iixznnfdyfcdgjztnxeafwjcsjydgtwfgajnqzynhuetxxscxzydnf⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "yaqhfzghcneoo[di[yiyÌ][eyni]ýd]oic[iixzngfdyfcdgjztnxeafwjcsjydgtwfgajnqzy " #6501cb52
+10 11001010100 000 | cgeeaeo]tzdaxcoiwx[nweijjjdaftejoxzdtfrcnqrandcrjjrxsyyoxddyxc]wxx]zftf]qhscdyq⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫c⌫r⌫⌫⌫⌫e⌫⌫⌫r⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫i  → "cgeeaeo]tzdaxcoiwx[nweijjjdaftejoxzdtfrcnqri " #177ebd30
+10 01100010100 000 | dwaefo[qyhywaqonjttunuudwfijz]xznxjcg]crouojy[cdazqqncrdcjzqyqrjwuhwtwnwrcoosd⌫n⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫s⌫⌫⌫⌫ → "dwaefo[qyhywaqonjttunuudwfijz]xznxjcg]" #f7cfd33f
+22 01111001000 000 | cj[dhtzrnocrwfgaixicqre]qccisa]d[]ynthonjnccsnu[rhwjnzyw[[joyzhacydcutfyfc⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "cj[dhtzrnocrwfgaixicqre]qchisa]d[]ynthonjnchsn" #3459cc95
+22 01001111010 000 | swfufotedxuc[dhujfyn]h[etyczwaigjcocrurt[gs]qtyjfjze]gwocgqutox[q]jcwsn]iy[cos[thygs]qeofh⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫u⌫u⌫⌫  → "söufotedxuc[dhujfyn]h[etyczwaigjcocrurt[gs]qtyjfjze]göôcgqutox[q] " #c64e2fa7
+T0 01001011001 000 | teauwuysfdzrxchqxrgxjcqdgcyjtnds]fjjjjregcxfgudwrsuf ⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫  → "teauwuysfdzrxchqxrgxjcqdgcyjtnds]fjjjjreg " #4a3f8bcb
+V0 01100101000 000 | [hjzrddzxhwauxuxfgwosjguca]x[gtcduytrfctfsfnwufewycjct ⌫[⌫⌫⌫⌫⌫g⌫⌫a⌫y⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫i⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "[hjzrddzxhwauxuxfgwosjguca]x[ " #002bf5a1
+10 01001100000 000 | uro[znswroteritaunrnfwdzqsfzsnyrdrfe]innthjwjarxtdefqunduwduccyfy][htxht]ero ⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫j⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫n  → "uỏ[znswroteritaunrnfwdzqsfzsnyrdrfe]innthn " #8f71214d
+10 00100001000 000 | czorurzctqhfdxw[[zzdgsj]tdwqcafxgarqzjac]enfjta⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e → "czourzctqhfdxw[[zzdgsj]tdwe" #812d3ecb
+V0 01000010100 000 | zewd[fqrwjujesfwo]s]eqqfaigiwhohgqtdhsdruscfzoaeetcngixtfruqf]fze]oesyerc⌫h⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫e⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫d⌫q⌫⌫⌫⌫⌫⌫⌫⌫  → "zewd[fqrwjujesf " #57c5f012
+10 01110010000 000 | oaffqjrnhduwcexqwo]iajxtn]rniwuwycq]siaodrx[uc[ragyj[qqyxf]ydj[xo[noa[fasdswdewy⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫c → "oafqjrnhduwcexqwo]ĩatn]rniwuwycq]siaodrx[c" #49590364
+T0 01001010010 000 | fsdanndr[c[aqyewfwj]wj]ticiyxnod]euwndqtjaquceq[fnawd ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫]⌫]⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫ → "fsda" #4854f30e
+14 01000100001 000 | ayt]qcns]yteiehzaeocxhfqctgxcxafnug]qtwyaufoyxzejdcygajwfuydcyhcgji]syqz[]wxy ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫[⌫⌫t⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ayt" #bb58f7bb
+20 01001110010 000 | nnsyjgdzehnwnqucg]hu]xhs]sfjfffe[[u⌫⌫⌫c⌫⌫⌫s⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫ → "nnsyjgdzehnwnqu" #a73ce5e0
+23 01111000001 000 | txt[cyeesyatjt[rd]sxaqccuahxti]fygzntowqdzaqrnznegexxhchedguzcsqrzafrdteofhn[sqcfno[naycz ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫n⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫q⌫n⌫j⌫w⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫t⌫⌫⌫x⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫y  → "txt[y " #d4c8117d
+24 00100100001 000 | rfjjown[gqzcdfewgqzn[[qrooz]gxchyddcowdausnq⌫  → "rfjjõn[gqzcdfewgqzn[[qrôz]gxchyðcõdaìun " #ab13e10e
+10 11011101000 000 | ad]dwud]yrnquyd]rfociehhhje][jajeerrtqgz]xetazeanwyqd]zz]dundsy]xuxrco⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫x⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ad]" #e0c6b28c
+V3 01101100000 000 | fsfsz]gtnjygwifzwqfs[]yhwtnunhcswdrqnisojz[aszgfrdsiw[t]ferrxgsh[djtosicewugntcnsdet]rq[e]retgqhqne ⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫z⌫⌫⌫⌫h⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫u⌫y⌫ → "fsfsz]gtnjygwifzwqfs[]yhwtnunhcswdrqnisojz[aszgfrdsiw[t]ferrxgsh[djtosic" #d00b3660
+10 00111100000 000 | x]giidf]drwnihzzzuctxsstyscw]zfnrxuoyjyxqxc[qtwznwyrowa[qgcyjjoqatqr]qydexxctq]zgxjagehcounggenjw ⌫⌫⌫y⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫h⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫  → "x]giidf]drwnih " #181f4322
+20 00101110111 000 | yt]eerafqfto[icyfgwioztqtcewyfa⌫⌫⌫⌫n⌫r⌫⌫⌫f⌫  → "yt]êàqfto[icỳgwioztq " #7e3863b5
+T1 00011000000 000 | ratgeierojxt[cetcfyrscjjhu[qggtjyzio[f]x[cgg[jgahxyiqxaci]xeqfz]ux]tqgrtsaxhyjjgrjgafusiwycofnn ⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫w⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ratgÏieot[cetcfycjjhuîqgityzio[f]x[cgi[jgahxyiqxaci]xez]ux]tqgrtsaxh " #6214edf4
+V4 00001101010 000 | tcxria]eehya[qjj[joinnxo[ycgzseornjzhinji]heauofajdgttjxc[jsxtjjnsifgxasiuyehhycr⌫i⌫f⌫[⌫⌫a⌫⌫⌫w⌫⌫t⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫a⌫⌫⌫⌫q⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫  → "tcxria]eehya[qjj[joinnxo[ycgzseor " #30a47053
+21 11101000101 000 | shxwraggjfzswidtredswiqd[juerjdoowq[ggwgx[][hjsajrxxi[w ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫h⌫⌫⌫u⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫[⌫[⌫r⌫  → "shxwr " #e3978cb6
+V0 01111100010 000 | tq[[hqajfhsqazgouxfusyn[rwsqsqxwrizgdhs]arrzocgszoag[xejr ⌫⌫⌫h⌫⌫⌫⌫⌫e⌫⌫n⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫y⌫⌫⌫⌫⌫⌫ → "tq[[hqajfhsqazgouxfusyn[rwsqs" #ff2f21fa
+11 01101000000 000 | htc]nhd]qyedyxe]goa][fszfyxhfjojzju]oxwhtwtdxzryenzozyajoaaqfctf ⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "htc]nhd]qyedyxe]goa][fszfyxhfjojzju]oxwhtwtdxzryen " #60b1b0f3
+10 01111100000 000 | yagot]gstefugisefqnt]ojys[yozuhoyicqhuqnoi[jwstqaa]ngcddrdgfjgu ⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫u⌫ → "yagot]gstefugisefqnt]oý[yozuho" #2e8f7a10
+T0 00010001101 000 | diowragc[cenwwo]edowtzoewcaffiazruejz[sjzwisqit]qcnifqwonz]djxj]csisoxhqx⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "diởagc[cenwwo]edơtzoewcafiazruejz[sjzw " #10443898
+20 00101000000 000 | jjfjh[i]ontd[gqscjhwzox[ery]uwfrttwycudynh]uyqetj]zcfyzeajhejdsaoscytau[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "jjfjh[i]ontd[gqscjhwzõ[eỷ]ửttwycudynh]uyqẹt]zcfy" #90b0e350
+T0 00011101000 000 | ]ztcxyynycojnhiuzqceactireeid[nent[]oiuszqidzsrodoo⌫⌫⌫⌫⌫⌫s⌫]⌫  → "ưztcxyynycọnhiuzqceactiểid[nent[ươiuqid " #d82b0b49
+T0 01000001000 000 | qccadceezawquoj[cwxtqnq]cxefwhd]hjhcownzojxyohiuhyxsnfds]ugyzworz[jaffx[zfdrd[gf[xx⌫i⌫⌫⌫s⌫⌫a⌫⌫g⌫⌫⌫⌫d⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫w⌫⌫ → "qccadceezawquoj[cwxtqnq]cxefwhd]hjhcownzojxyohiuh" #f5fe7588
+T0 11111000110 000 | qdwzahttwzzfyodgztcaizcfsowf[w]ntredadfxtn]qjccz[rfts⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫g⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫  → "qdwzahthwzzfyodgztcaizcfsowf[w]n " #eef70eac
+20 01010000101 000 | yyezezjo]yosunjqc]coetcfxuzss]e[uw]noh[toaqihhcgynntqyfhseayscwuhirhntoou[j[ocnedacdaeiwfcxs[ewrx⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫n⌫⌫⌫⌫⌫⌫t⌫⌫⌫c⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫r⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫ → "yyezezjo]yọunqc]coetcfxuzss]e[ư" #3c4c6ee5
+T4 01110100000 000 | iuesxaefa]giurqjiqqxsfwiwxdqaujgrqhs[nzchrqgoewzhqrnzers[hj[sduuuafnrcfqhq[oyjtwuooqt⌫⌫⌫⌫t⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫y⌫x⌫⌫y⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫u⌫d⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫i⌫[⌫⌫⌫⌫]⌫⌫⌫o⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫  → "iueaÞefa]giurqjiquxsfwiwxdqaujgrqhs " #ca5870b3
+20 01110110000 000 | es[txiwiqcnyfqezrw]wesxjcrau]yiieiiujzqhrs[hjrtqjqy[i[eoxa⌫⌫⌫⌫ → "é[txiwiqcnyfqezrw]ưẹcrau]yiieiiujzqhrs[hjrtqjqy[i" #15b59134
+V0 01001111010 000 | ghsf[n]arjnwno[znshdorazeatntuqnfdysaa]jidezxdeddq ⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫e⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫s⌫q⌫h⌫⌫⌫⌫⌫⌫e⌫j⌫g → "ghsf[g" #066b12e9
+10 01111001000 000 | uxzrd[uttnucnxyrsrcrxajqnifascnrg ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "" #42b6e3d0
+T4 01111000100 000 | deo[siuh]dqsoaf[wzirauz]ujaznzq]xyziouwgwfsatrjrzygyozqittojzxwwzitah]hnxycsqaidyagjstd ⌫⌫⌫⌫⌫c⌫⌫⌫⌫g⌫⌫n⌫j⌫⌫⌫⌫⌫⌫]⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "deo[siuh]dqsoaf[wzir" #77e109b9
+T2 01100000000 000 | cf]hwyheoxx[uzitzegixsisgwxtcfqoygyq]taf]gyqf[di[ssze[]tfxefqjiguoinxtin]yiegosr[ts[wzu[n⌫d⌫⌫⌫i⌫⌫g⌫⌫⌫⌫⌫q⌫n⌫⌫⌫o⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫[⌫⌫a⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫]⌫x⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫d⌫  → "cf]hwyheoxx[uzitzegixsisgwx " #2a655b85
+T0 10111000000 000 | ftjurhoyayyrqwcgnrqtz]ddqzwzotw[soozyaazjtnchtfncodqfucogswrtrjefguwt]iare]zqhcufew[yqqieet[j ⌫⌫r⌫⌫⌫⌫y⌫⌫r⌫⌫]⌫⌫⌫g⌫d⌫⌫⌫y⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫s⌫⌫⌫⌫⌫⌫⌫  → "ft " #d88dfec3
+23 00000100100 000 | gqgdznygiirjhcqoewzhaxnyjexuosfcw[nwcge[hjgnowwwgf]uyfqsioquowjoyo[suiqxrnyjyqynjnj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫t⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫  → "g " #d019bcfc
+V2 01111011111 000 | aiuawogrdtdjdwh]zwnrsygesx]wxqqzzyaaq[gorgddxeszcctwj[eijhscizufdq]c]cwhfzzoi]ouyo⌫j⌫⌫j⌫⌫⌫ → "aiuawogrdtdjdwh]zwnrsygesx]wxquzzyaaq[gorgddxeszchtwj[eijhscizufdq]c]cwhfzzoi]" #15fdf5f0
+T0 01100000001 000 | xyqdrhe[xnrezy]wifxhqdetxwwgx]jdrszzechxnujesdqjgcgheua]iwofjjdewx⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫y⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫ → "xyqdrhe[xnrezy]wifxhqdetxwwgx]jdrszz" #6c494a3d
+T0 11101010101 000 | sqdqywgitsutruuwcw[qeessn[t[hreqnf[[]rzdtodcdojds ⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫u⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫q⌫⌫⌫⌫  → "sqdqywgitsutruu " #47e3fa69
+V0 00000100110 000 | gni[z[zqncoiuusiwcnnsarayofxqzzcjcieatzjudnuowyscxenwxxf[dttrx]uqrygsoq ⌫⌫⌫⌫f⌫⌫d⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫]⌫g⌫⌫⌫⌫⌫  → "gni[z[zqncoiuusiwcnnsarayofxqzzcjcieatzgiudnuowy " #80041f59
+T0 01110000000 000 | [hjq]]hzoaudojdxxuddagqehqqxssjeisz[jeeasz][dosry ⌫i⌫⌫⌫ → "ơhjq]]hzoaudojdxxuddagqehquxssjeisz[jeeasz][dos" #c2ea4c68
+13 11001101000 000 | enjdgiazreqdoexxyszeicijfjxutc]ieeonso[jyqtwfuffni]n[ouczjdioaodewft[nxwsdfsc ⌫⌫⌫⌫⌫w  → "e\u{323}ndgiazreqdoexxyszeicijfjxutc]iê\u{301}ôn[jyqtwfuffni]n[ouczjdioaodewft[nxwsw " #acf5c878
+T3 01010110010 000 | neytijw]gjtgugefhet]ayuic[yqeaeeuj]eyc[wiuhrxugxwyqtyjxhyznu⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "neytijw]gjtgugefhet]ayuic[yqeaeeuj]eyc[wiuhrxugx " #1b0c5301
+21 00000100100 000 | zeqefiyurr[yhhsdjiuxte]xrzdyuayooxijcd]nsx⌫⌫⌫q⌫x⌫⌫⌫⌫⌫[⌫⌫d⌫⌫⌫x⌫⌫⌫d⌫⌫h⌫⌫⌫i⌫⌫ → "zeqeiyur[yhhsdjÜute" #c69338d2
+20 01101100100 000 | xx[itozyourzqzfixn[siaiududqx[dhznfsdddfsedy[uq⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "xx[itozyourzqzfixn[siaiu " #0d0eaeca
+V0 01001010000 000 | q]nrqtrnidfyxeatw]xxrhtdngrfse[dzjgjdni]ezsjwiqseysngnginweag[uezadui]ahactq[gdow⌫u⌫⌫⌫o⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫h⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫a⌫⌫⌫⌫⌫]⌫g⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫  → "q]nrqtrnidfyxeatw " #0eedaac4
+V4 01011001010 000 | hnezrj[yjdzotuxgooertudowxjrxihriohiixyr]cgsiegxgcjoawefwz]aeeyhfq[ohgnhto]ezinweyryucr[ngsqu⌫⌫⌫⌫[  → "hnezrj[yjdzotuxgooertudowxjrxihriohiixyr]cgsiegxgcjoawefwz]aeeyhfq[ohgnhto]ezinweyryucr[n[ " #f687fef4
+V0 01101000100 000 | [eazxtowudsdogyqnazgxsdiqqonn[utsztagohs]drjswwnfc]utqrqn ⌫[⌫⌫⌫⌫  → "[eazxtowudsdogyqnazgxsdiqqonn[utsztagohs]drjswwnfc]utq " #33848954
+20 01100100000 000 | triizhsocys[y]wwqax[jtc]z]hczajhiweqcx[dur]ohitxai⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "triizhsocys[y]wqax[jtc]z]hc " #330a17a4
+V0 01011000000 000 | gtn]iouduxi[eshzfwuiggzy]rsfwffhuynnh[chfrsyxc[⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫h⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫x⌫ → "gtn]iouduxi[eshzfwui" #5d48bdd0
+V0 01101011111 000 | xuh[oojaoytfdfdjwsdrxqsic[y[onycrdnz]xsqzy[zjyxdhyr ⌫⌫⌫t⌫⌫⌫⌫⌫h⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫i⌫⌫c⌫⌫⌫⌫  → "xuh[oojaoytfdfdjwsdrxqsic[y[onyc " #0a6956d9
+V0 00001010000 000 | [cywyoqcrnfw[nefqgiqyxugr[]nfnereqax[oxafwseh]jexedsisyyz]wyttoaujaddqieuhjuwyceenjrzez⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫ → "[cywyoqcrnfw[nefqgiqyxugr[]nfnereqax[oxafwseh]jexedsisyyz]wyttoaujaddqieuhju" #887978b4
+20 00110010100 000 | jrydxhnz]cts]yqdyjhezoe[syzje]ejzyriyxa[fywocdwcffezhfyug]jhijqtha[uzqqrtsyqj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫h⌫⌫⌫⌫⌫⌫⌫⌫f⌫z⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫ → "jrydxhnz]cts]yqdỵhezoe[syzje]eyiyã[fyw" #d1d01ce8
+20 01111111000 000 | gsq]gsdd]enxtnzxfzcyinnzdhdwqhqcanxu]nyheqqwtidwquyjygegoqz ⌫  → "gsq]gsđ]ẽntnzxfzcyingzdhdwqhqcanxu]nyhequwtidwquyjygegoqz " #f88cec84
+10 01101110000 000 | cw]tadfrrguyfzoifwcsrxhsnd[jue]doozeqzuqficwuyozefnygfzeqtqnjnrayrnqjf]][[seunf⌫⌫⌫⌫⌫⌫s⌫r⌫⌫h⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫  → "cw]tadfrrguyfzoifwcsrxhsnd[jue]dôzeqzuqficwuyozefnygfzeqtqn " #0b946af1
+T0 01101000000 000 | sfwg]udnyzqahdwrhic]cg[a[yjz]oczznfi[zdojjrdaehqxfhajndddqogw]oydgxttfocnd]]y]xqg ⌫⌫]⌫⌫o⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫y⌫⌫⌫a⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫x  → "sfwg]udnyzqahdwrhic]cg[a[yjz]oczznfi[zdojjrdx " #4ba5b670
+V0 01101100000 000 | [xusq]ticautztnintx]tfqswhwqeayd ⌫⌫  → "[xusq]ticautztnintx]tfqswhwqeay " #fe437cf4
+T0 01101100000 000 | oe]qgdftjeh[hegwq]esorqixr[gaa[tweoen]sze[ht]uohadwiuretdzdfaus[cgwixqwishowrauzoz]q[wf⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫z⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫  → "oe]qgdftjeh[hegwq]esorqixr " #81a0e6ba
+10 01100111000 000 | ]qnyfwzoc[n[ouc[wjwycoqx[auigrttwsz[qs ⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫y⌫⌫⌫⌫a⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "]qnyfw" #3d197482
+10 01000000110 000 | atqsaodoysqqgoniqca[di]xwdx[sgxs[[wssctz[ffoathicseoxej⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫r⌫⌫⌫⌫⌫g⌫⌫⌫n⌫w⌫⌫⌫c⌫⌫⌫⌫⌫s⌫⌫ → "atqsaodo" #652922e6
+V0 01000010000 000 | zxzggifc]]hfasrynaqnaadufihnwgynjtu]ucitudnwxqzj[[iydeuynzcnto[onsynynujefnsuntwaex ⌫⌫⌫t⌫⌫⌫⌫⌫j⌫g⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫ → "zxzggifc]]hfasrynaqnaadufihnwgynjt" #0be63567
+V0 11101111110 000 | [toqnynagjoawsriu[xwni]hdnescysueqrxjcnfgsw]j]cns⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫d⌫⌫w⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫ → "[toqnynagjoawsri" #33ee2c36
+20 01000010101 000 | nxuoegwiysfcwan[iwhhhajcir[xuyjrzsoroszuaqz[xhq]j[xgacwrfhfhjrxasuju[quedgcha⌫⌫⌫c⌫t⌫f⌫⌫⌫[⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s  → "nxuoegwiysfcwan[iưhhhajcir[xuyôuaqs " #800a072d
+10 00001010100 000 | ea]joffzr]qhijntqogdsawzoncc]nqtj[ywssejy[wnjgdsxed⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n → "ea]jofzr]qhịntqogdsăzoncc]nqtj[ywn" #08d12b02
+20 01101000000 000 | og]ayggoz]zi]wuoegnewsdeq[yoheuneafdtza]cw]cwiuxnxdgriwdfhfswqnoxwqfqjga]ziozighungdfxafuf⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫y⌫⌫⌫⌫⌫c⌫⌫x⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫]⌫s⌫⌫⌫⌫o⌫⌫⌫⌫c⌫⌫⌫⌫⌫f⌫ → "og]ayggoz]zi]ưuoegnewsdeq[yoheuneafdtza]cư]cưiunxdgriwd" #604bd738
+20 01001010001 000 | rgrqfadgux]sjjwt]xhincczdioqdyiaxxxzdsraju]yoi]nu[htjw[nt[[nona]x ⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫ → "rgrqfadgux]sjjwt]xhincczdioqdyiaxxxzds" #2d915941
+10 01011000001 000 | yefdcw[waujeoriqujxxswtqyiqfgzzzetdzywfafx][wh[zgyjjxuthexwgs[wowxxdtearqxtycds]egdfjeth]r[aajhjisj ⌫⌫s⌫⌫h⌫n⌫⌫i⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫]⌫[⌫⌫⌫⌫h⌫z⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫q⌫q⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫z  → "ỳedcw[waujeoriqz " #2be0a787
+V1 01111011001 000 | ]cundisru]tjixdufrecctrzwjzwqjcu[ysaj]esnry]acfhojy ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫[⌫⌫⌫⌫⌫[⌫⌫⌫f⌫⌫⌫⌫f⌫o⌫⌫⌫⌫⌫⌫ → "]cundisru]tjixdufrechtrzwjz" #9a632500
+V0 01000000001 000 | qnigycjsdxwfqtyuci[jxscaxxoyujzydfjdqwqxtsyauoy[onit⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫ → "" #8f115cfd
+V0 01000100000 000 | nsqsxotqijocanhtxyhcqwyhgsuuyehfzot]sogurs[[tqefc]]]gcafhqeeygcn]efeaqijyirrixdhxrdzedt⌫⌫⌫⌫⌫ → "nsqsxotqijocanhtxyhcqwyhgsuuyehfzot]sogurs[[tqefc]]]gcafhqeeygcn]efeaqijyirrixdhxr" #9b6e4c29
+V3 11011000110 000 | qco]xdtetsu]ztcqind]a]ycy[ceffwuhdxoyoyirgxrfotyjsuej]wgiggggjwsfuuja ⌫⌫⌫⌫w⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫i⌫⌫ → "qco]xdtetsu]ztcqind]a]ycy[ceffwuhdxoyoyirgxrfotyjsuej" #f6db4891
+T1 01001001010 000 | rtffcwh[ijzqnizezcgcfehwrogcjxszjrzuqzjzduyhewsny[xuo[ifgqxqznqexodo]wie[yh]hcerfq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫ → "rtffcwh[ijzqnizezc" #92d14322
+20 11000100110 000 | uawufhunw[nctgxsonzjjwuayq]nxifeaessnwdnsndw[fdqtw]dnuezrysauxaezziygjfqzgoe[fgrh]dranrgjqzqt ⌫⌫⌫⌫⌫⌫⌫⌫z  → "ưàuhunw[nctgxsonzjjwuayq]nxifeaessnwdnsndw[fdqtw]dnuezrysauxaezziygjfqzgoe[fgrh]dranz " #57f38f8a
+T0 01001000010 000 | fazasisiadacirrwyh[cwygcawfn[yh] ⌫u⌫⌫⌫⌫⌫⌫h⌫d⌫  → "fazasisiadacirrwyh[cwygcawf " #0d085855
+20 11101101010 000 | ayzeqtxrtcfyjanozircu][wesdroaeteqahdyoxtxao[drfirh]heruu] ⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫h⌫h⌫⌫⌫⌫⌫  → "ayzeqtxrtcfyjanozircu][ưédroaeteqahdyoxtxao[ " #b30a4254
+T0 11001100000 000 | gzr]hnwztjnsyu[suonfj[di[xzjsxxuhssxruwdfzgund]doccgfnsj]iw[yrwactofz[wnig]tizr][chewruw] ⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫x⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫a⌫⌫x  → "gzr]hnwztjnsyu[suonfj[di[xzjsxxx " #f3d64f80
+21 10001100010 000 | yii[jotu[dqrhjfuqh]wjufhdettrjchrec[w[xoiqg[w]doynh⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫x⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫y⌫⌫f⌫⌫⌫x⌫j⌫⌫u⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "yii[jotu[d " #0b535e00
+20 01001000000 000 | zotzoajyfanw[csehqi[uz[xqijiwtdstyere[nhjq⌫⌫o⌫⌫[⌫⌫s⌫⌫q⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "zotzoajyfanw[ " #b350e157
+14 10101001100 000 | ahoqrcewfyt[ghgfrzrxnhwyew]czwnestctysianzf[q[jdwcxz]gdrqiwxry]qoazjqsrgncyure]nrceqtfj ⌫⌫d⌫⌫ → "ahoqrcewfyt[ghgfrzrxnhwyew]czwneìtctyiaÌn[q[jdwcxz]gdrqiwxry]qoazjqsrgncyÒue]nrceqt" #5824a361
+20 01000000001 000 | rdijcnsacccdxrwrdghziargzruuujgiqcwgsn]c ⌫i⌫⌫⌫⌫⌫⌫⌫f⌫  → "rdijcnsacccdxrwrdghziargzruuujgiqc " #05b7368a
+20 01001010001 000 | nyc[xixe[fueszant]][qit[fawcjwy]rhesqif]duusazaoawfxdnuatjjc]t[fhouqunnt[ah[asractndog⌫ → "nyc[xĩe[fueszant]][qit[fawcjwy]rhesqif]duuâoawfxdnuatjjc]t[fhouqunnt[ah[ẩctndo" #c9b74fdf
+T3 01001011010 000 | sswarax]jwta[]u]efqosdtesztqutr]jruutqhz[eroxwxhuts]narraj[hoyg[xw ⌫o⌫⌫⌫⌫t⌫⌫g⌫⌫⌫⌫⌫⌫u⌫⌫⌫q⌫  → "sswarax]jwta[]u]efqosdtesztqutr]jruutqhz[eroxwxhuts]nar " #99fc50d7
+10 11010011000 000 | ex]a]ncn[[rejfz]iouigxwseshczxiu[ezysrjqiigqw][[rt][cg[iodsr]dzrgw]⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫i⌫⌫ → "ẽ]a]ncn[[re]iouigxwseshczxiu[ezysrjqiigqw][[rt][cg[io" #84389cb6
+T0 01001110101 000 | eixathcq[stusqy]cyyo][ectrxqxfa[hudfyni]f]ejowf[dd]qyxeqftw[ecyoiegcj[ed]yoscwhw ⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫q⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫e⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫x  → "eĩathcq[stusqy]cyyo]x " #857225db
+20 01010000111 000 | xujtxcf[fgofz[cuadf][uyhtdfhjeonjiozuadhejywaihoe[iyertczh⌫⌫⌫⌫q⌫⌫⌫⌫i⌫⌫⌫  → "xụtxcf[fgofz[cuadf][uyhtdfhjeonjiozuadhejywaiho " #f6e41af2
+10 00101111000 000 | nouqzyfq]oyysrazrzfrafgrj[hgcdjyeuadsecqx]swwwr ⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫ → "nouqzỳq]oyysrazrzfràgrj[hgcdjyeuads" #3ce77979
+V0 01011010000 000 | jaqowtntzz[zcyq]ihugsguhofoxx]s]jz[iddeifusxtxjdsxyqojtcju⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫x⌫⌫⌫⌫⌫e⌫⌫⌫ → "jaqowtntzz[zcyq]ihu" #255f7ebe
+20 01101111010 000 | sxzhuhisuods]xgcieifnizenzxze]hat ⌫⌫⌫⌫⌫⌫  → "sxzhuhisuods]xgcieifnizenzxz " #cbe321cc
+10 00011000100 000 | cawwtwjqycdxtcoaqqhat[rqzdc]ghjdhhxaqq]h[qnfjadya]rgonunxxnzuyacztgwhtir ⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫u⌫⌫⌫f⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫s⌫f⌫⌫⌫r⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "cawtwj" #45170b9c
+V0 11100000001 000 | ncnrtcxyjynnhhhzwycuufawqnuycxdnrdduxdw[cewzzhuade[]uwnzefn[ezg[oyeqxxztuse[oyzyxuc]rttzh] ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ncnrtcxyjynnhhhzwycuufawqnuycxdnrdduxdw[cewzzhuad" #fc6d15e4
+V0 01100011110 000 | qnj[xc]iwjutjszjshitacrzxoxxcznnqhfte]]rosroahr]fzes[hczneywdgidzzrgseafyzc]yrejzouaegc[ ⌫⌫⌫e⌫⌫⌫⌫g⌫⌫⌫e⌫⌫⌫⌫⌫j⌫⌫[⌫⌫ → "qnj[xc]iwjutjszjshitacrzxoxxcznnqhfte]]rosroahr]fzes[hczneywdgidzzrgseafyzc" #e2013279
+V0 11101000000 000 | s[cfjt]wexwffscx[satiyjyrscuwacqcinraoafocxyeqohzzjrysddescdwrs]fgixxcjrcon[inagchngd]njfsc[iusxhzy⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫f⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫y⌫n  → "s[cfjt]wexwffscx[satiyjyrscuwacqcinraoafocxn " #1017afa2
+T0 00111000110 000 | xfwhwhrnfahde[eqxszju]nthfuscngw ⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "xfwhwhrnfahde[eqxszju]n" #bbe75018
+T0 00001000100 000 | gcgzts]ujajfnfcsodfdgntge]hyjeoujwgfcuh]c[aozqnqdyxxowngxahhiczsn[rerwzfijjqnytwifyafzqfsnexh⌫t⌫⌫j⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫u⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫y⌫⌫⌫⌫h⌫⌫⌫⌫g⌫⌫⌫w⌫⌫⌫⌫  → "gcgzts]uajfnfcsodfdgntge]hyeoujwgfcuh]c[aozqnqd " #0a3c0dfb
+V2 01011111110 000 | f[zyhgttdsgqw]dqsejqoxhfsiqqxwwjye]jh]aqihzaggfqwuwu][dsheezuzzjud⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫q⌫⌫⌫⌫i⌫⌫⌫⌫⌫c⌫i⌫u⌫n⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫g⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫y⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "f[zyhgthdsgqw]dq" #c45494ef
+20 00101101001 000 | [jujgjtggjjce[wj[at[ceoy[uho]fdiyihqyxcaaugynhj]iycjth[chfuhgyeyaoeyyzeci][xanwoxx ⌫e⌫⌫⌫⌫⌫⌫d⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫y⌫ → "[jugjtggjjce[ự[at[ceoy[uho]fdiyihqỹcâugynhj]iycjth[chfuhgyey" #01462c72
+V0 01101000000 000 | ndtcsoeiiwcsisw]qyyjqdrhhushysgchjietwc[gwfs]jznttzhdwirjidtanhxyfuouuyaj]cidga[za ⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫q  → "ndtcsoeiiwcsisw]qyyjqdrhhushysgchjietwc[gwfs]jznttzhdwirjidtaq " #79c80ffe
+V0 01010100000 000 | [wh[sjzsu]]rxud]n][syhg[zxoxsgd[fc[fogdwwfs]fdwwuy[[gas[hfzonzqntf⌫[⌫d⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "[wh[sjzsu]]rxud]n][syhg[zxoxsgd[fc[fogdwwfs]fdwwuy " #68f3e0f9
+10 01101100011 000 | oynfsc[y]fodos]uxx[]aufqajeuwwhtnq[ortxd]cjcyquuztguqtrxiotgiy[xwu[dxyj]wdgwroszrcac⌫⌫⌫⌫f⌫⌫⌫⌫f⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫ → "oynfsc[y]fodos]ux[]àuqajeuwwhtnq[ỏ" #8c629886
+T0 01000001001 000 | [jris]diuhq[ecysqzwato[iw[zroyiquyec]rtatny][tzyhaajwhss]foifzdweuct⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫  → "ới]diuhq[ecysqzwato[iươzroyiquy " #682d5a1d
+20 01100000000 000 | iqqyzhgoyiefrsizecgnatchx]risgeyojshy]st[ydqquhodi]uohhxwitacqnu]zsyo[neogejyeu ⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫o⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫w⌫⌫h⌫⌫⌫⌫x⌫⌫⌫g⌫⌫⌫⌫q⌫⌫⌫u⌫h⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫t  → "iqqyzhgoyiefrsizecgnatchx]t " #c8136b97
+T0 01111000000 000 | uutsngqyedcfahey][twjnr[wwunhro]cyu[]hxiqwnsn⌫⌫⌫⌫⌫⌫⌫s⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫d⌫n⌫⌫  → "uu " #b994b4d7
+T0 01000000110 000 | qcojzigiqrgueyo]oiocwsfqzqrhxitoqannwhtshxsuzfirjenngi]gsqagzuoiyijyfy ⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫ → "qcojzigiqrgueyo]oiocwsfqzqrhxitoqannwhtshxsuzfirjenngi]gsqagzu" #6f8bdd76
+T0 01000110000 000 | ucaac]ujequehouytecthhegs]ddznajfjcn]uswszjjqnygrzaxwrrzxgwoauhaacxqxzz⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫ → "ucaac]ujequehouytecthhegs]đznajfjcn]uswszjjqnygrzaxwrrz" #6462883a
+13 01001000000 000 | uhihgzuxd[[owxwz]znehaqhdnnyehd]hgq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫q⌫g⌫⌫⌫t⌫⌫⌫]⌫⌫⌫⌫u⌫ → "uhihgzuxd[[ow" #94ef1bed
+T0 01111110100 000 | eazoay]ffa]ztrochwuw[fnruw]qqqxfaandrfiftffdt]arwzea[h]e[sxenojyghs⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫y⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫w⌫ → "eazoay]ffa]ztrochwuw[fnruw]quq" #4185b8be
+11 01001000100 000 | ]]tncxf]rtqyxsj[j[d]grfxzxazyjzcytcyherjtjwgwsdq][ftye⌫⌫o⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫n⌫[⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫e⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "]]tncxf]rtqyxsj[j[d]gr " #0f81d3a7
+20 01101001001 000 | ]yf[i[ednouxeqd]eexqyogoqjsqshud[nndtjxtdhyn]ezoggzugoxyc⌫]⌫⌫  → "]ỳ[i[ednouxeqd]ễqyogoqjsqshud[nndtjxtdhyn]ezoggzugox " #8dbaee5a
+V3 00000100100 000 | t[etdqtf[d[yq]ynujwioaaartoiedhd]ijowafziwzxyqstzrrnnahi]grqsss]rfsx[]gxgqfunfoosn]rng⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫i⌫⌫⌫o  → "t[etdqtf[d[yq]ynujwioaaartoiedhd]ijowafziwo " #64d4ab6e
+10 01101001000 000 | o]uqerhijog[rhewgrcnazzzcgujcite]ijq]huquweyszssohtx[oxyq[fohujeqscdqjxftgxcqxunsjtfzqrxggqgnox⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫w  → "o]uqerhijog[rhewgrcnazzzcgujcite]ịq]huquweyszssohtx[oỹq[fohujeqscdqjxftgxcqxunw " #30390789
+T0 01101000000 000 | tr[zhi[]oq[ozcjwt[sjjhznnosq]g[tdaxfcj[oc[ieutjcdzfx[dhnw⌫⌫q⌫⌫⌫⌫⌫⌫t⌫⌫⌫t⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫x⌫⌫⌫⌫⌫⌫s → "trơzhi[]oqs" #0112ead4
+10 11001010000 000 | nhjxyinsthctyoufwyrzxwgrttqaatxhrfc[eqiujrn]recaiotqxwiwsniwud[srxcsqn]]dwwjcd ⌫⌫]⌫⌫z⌫⌫⌫⌫e⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫a⌫⌫n⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫n⌫⌫⌫⌫w⌫n⌫⌫g⌫⌫⌫⌫q⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "nhjxyinsthct" #d4ff43dc
+V0 01000110010 000 | zoqwggygs]jjzttrtuixffcgrgejqs ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "zoqwggygs]jjzttrtuix" #b33ebd56
+V4 01110001000 000 | xjuj[aurfayrt[hjsrjca[uigxjicejzcf[sjrtchfhijjhshrjxxo]defundxwnq ⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫a⌫⌫⌫d⌫⌫⌫i⌫⌫⌫⌫⌫⌫r⌫⌫⌫e⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "xjuj[aurfayrt[hjsrjca[u " #1cd1b550
+21 00001111110 000 | iohugeoqugcrjc]f]cyxwnzwzgyojitufewrsunqnogucfqitchoune]rxegos]ctisfyquguzdzhqcqrxxyuoo[agjwgrras ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫d⌫⌫f⌫⌫⌫c⌫⌫⌫⌫⌫⌫c  → "iohugeoqugcrjc]f]cywnwzgyäitïewrsunqnogucfqitchoune]rxegãc " #66225c10
+V1 10101010000 000 | qwudqz[ywatdzzewfjw]w]nhwcistcrsryczundtscte[uij[wtzutsewa[fcjsrejstiusis]oawfofns⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫h⌫⌫⌫f⌫⌫⌫⌫t⌫⌫⌫⌫i⌫a⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫ → "qwudqz[ywatdzzewfjw" #53472072
+10 01001010100 000 | u]ia[ifucsthxgo]xxewxnw[odcecnofhhsjnfqqj]q[j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "u]ia[íucthxgo]xxewxnw[odcecnofhhs" #22838734
+10 01101100101 000 | cirwwtcfrhgjwihid[wnwnonztgz[aogjujg ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫ → "cỉwwtcfrhgjwihid[wnwno" #afa2c4d7
+V0 01101110100 000 | unwai]rcwgcdzrjafeuadso]casqth[qhy]nhs]n[dicesfaweayeawyxdyc  → "unwai]rcwgcdzrjafeuadso]casqth[qhy]nhs]n[dicesfaweayeawyxdyc " #48438afb
+20 10101000000 000 | nq[rr]e]rwjz[fe[joaychn]ciwzhouojwrfityuyqisyi]]ehscqoffsxqocfewtiayuqhrzegucqrscntjrfd ⌫⌫⌫u⌫⌫e⌫c⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫g⌫s⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫ → "nq[rr]e]rư[fe[joaychn]ciwzhoụowrfityuyqisyi]]ehs" #5936344d
+V0 01001100000 000 | yunaoouhujghqdid]iczgrqeanjn]fsiyi ⌫⌫⌫⌫⌫⌫r⌫  → "yunaoouhujghqdid]iczgrqeanjn] " #d7174b42
+V1 01000000000 000 | ][ytcsy]qsxqotfzzyyqsjzra]ewonfdti ⌫  → "][ytcsy]qsxqotfzzyyqsjzra]ewonfdti " #18a3f05d
+V4 01100011001 000 | dncx]izutdyfjnoy[aurjdzstzcfe[aqxa⌫⌫⌫⌫⌫⌫⌫  → "dncx]izutdyfjnoy[aurjdzstzc " #5edfa3ce
+20 00001100100 000 | owhqitewo]deriygr[[tzqc]gxigw[dyyzec⌫⌫⌫⌫t⌫i⌫⌫⌫⌫⌫⌫t⌫u⌫z⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫x⌫⌫  → "ơhqitewo] " #f0792c4f
+T3 11001001001 000 | sqaszjroeqz]h[irsictsdgntn]onzyh⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫  → "sqas " #19487a54
+10 11010101000 000 | zdchdtctjqnt]weggrtqrrjfgz[qtzochheiu]ugu[xs]jeqisqo]eqiftjcditdsjfdtsy[s[ca[xt]ru]yj ⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫c⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫x⌫c⌫⌫⌫[⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫c⌫⌫⌫⌫⌫ → "zdchdtctjqnt]w" #eb576f00
+20 11101101000 000 | snnyyja[gsstgi]nxtqagacsoxwtxr[ffh]]gztjjsexf]fyxcxigx]wydfj[xxaierj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "snnyyja[gs" #699ad226
+10 01001110001 000 | xu[nwnwwea[toahgwdeyauqgw[ifcuycrreoyjyuyqxa]fzfiyjwjnysrfssr]fndot]s ⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫  → "xu[nwnwwea[toahgwdeyauqgw[ìcuycrreoyjyuyqxa]fzfiyjwjnysrfss " #3e558eee
+T2 01101000000 000 | hhyd]freydyadna]qnenofiuxtxigrwhu[uojaqia]ufennywfxtgwe[i]rhngtodfeh[g[tttqhntdezuqgyug ⌫⌫⌫⌫⌫⌫u⌫o⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫t⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫e⌫i⌫⌫⌫a⌫⌫⌫⌫⌫⌫]⌫⌫⌫e⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫  → "hhyd]freyd " #e68b3cf6
+T0 01001000000 000 | gjd]heocihszqyscxcaniunj]qqhfxafa⌫⌫⌫⌫⌫⌫[⌫o⌫  → "gjd]heocihszqyscxcaniunj]qq " #6711c165
+23 01111101000 000 | fz]rwqgad]z]d]ytjynfqwcxnnxt[z[iq][cztngynszrscizhrr ⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "fz]rưqgad]z]d]ytjynfqwcxngxt[z[iq][cztngynsz" #685a0121
+T0 01111000010 000 | aaewfsuzfwaxujjo[xuuafdyinzdttdsoee[wyytjx[gh[aqntnentdfzirno]qsjf]yxroqyzsfdyundocxdntuhggxat⌫⌫⌫o⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫u⌫c⌫⌫z⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫z⌫⌫⌫ → "âewfsuzfwaxujjo[xuuafdyinzdthdsoee[wyytjx[gh[aqnt" #c7cdd58a
+T0 00000100000 000 | htregorgronetzzaunnagqeqtdrzeaqwwurhsrqo[ ⌫⌫⌫⌫⌫⌫r⌫⌫n⌫⌫⌫⌫j⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "htregỏgronetzzaunnagq " #eebc1263
+T0 11100111000 000 | hz]hsr[rcogiofsrqexcrcdqh[[qgczrttt[cuxart]eiwecozyey[xhxydqhy]oe]jjuu[]cy ⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫w⌫f⌫⌫⌫⌫ → "hz]hsr[rcogiofsrqexcrcdqh[[qgczrttt[cuxart]eiwecozyey[" #ed0bae1d
+23 11010001110 000 | cwoetycaexqeo]fwzuzjynxgs]ocdgiyuihawzgoxrh[xsftxfa] ⌫⌫⌫⌫⌫⌫u⌫c⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "c" #63f22c8b
+T0 01101100000 000 | dqafhtudxxra[rftidqfy[jeqhgaigyiq]hefg[ynzcistowhwthqj]duydzory]rwurtztwy⌫⌫d⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫s⌫⌫⌫⌫⌫x⌫]⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫ → "dqafhtudxxra[rftidqfy[jeqhgaigyiq]hefg" #8c3931b4
+T0 01001010010 000 | o[otoutshzjwtzs][c]gseqajfjywfoc[yofjcrhdyrccxhjnfqafainsq[yzwuonyxoo]gcqwizwjjrnxzjw⌫⌫⌫⌫⌫⌫t⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫]⌫⌫d⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫ → "oơotoutshzjwtzs][c" #b88e6bf5
+V0 01101100001 000 | uweaecyujuoycyzctaujqerqutuue[n]gefjwze[crdgnwdjeainwr⌫⌫⌫⌫⌫r → "uweaecyujuoycyzctaujqerqutuue[n]gefjwze[crdgnwdjer" #48dcaa28
+24 01111100001 000 | cyzwweqjj]s][zh[[arrtjdcdwg]jwztzgzhxwfc]qtcr[g]rfeqocrgd[orq]wotfcjo[eeasd⌫x⌫⌫⌫⌫⌫⌫⌫ → "cyzwweqjj]s][zh[[artjdcdwg]jwztzgzhxwfc]qtcr[g]rfeqocrgd[oÒq]ýõt" #1811915a
+V1 01111110000 000 | cidozngfu[jiswgeihhdjusx]zuorxsxen[dccn⌫⌫j⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫ → "cidozngfu[jiswgeihhdj" #3def607b
+V4 01111010010 000 | srnnfshudhtnytoxgscwfntdctyd]j]ntr]to[hho]fraswfxcy⌫r⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫ → "" #9a12e542
+10 10001000100 000 | ha]x]][wteqocj]jny[qhaufttcwdi]fc]rhwad]rqjwtuiyn]qs⌫⌫⌫  → "ha]x]][wteqọc]jny[qhàuttcwdi]fc]rhwad]rqjwtuiyn " #f4605835
+V0 01101001111 000 | [insxh[eegqodyutqqotewnayxf]nf]uqi[wcjwyoszuthzutzzteyqdgqjgyqzgynwsfdwoir ⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫  → "[insxh[eegqodyutqqotewnayxf]nf]uqi[wcjwyoszuthzutzzte " #bf1778a5
+T0 11101000000 000 | uf[uze[suhhhzd[thgzujarx]exwghenaurjyroxgoq]dqagwj[itjheg[ufxhgusjcgxwahnhfeay]noqqjozjzujwnjueh⌫r⌫n⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫s⌫⌫⌫⌫e⌫⌫⌫⌫⌫ → "uơue[suhhhzd[thgzujarx]exwghenaurjyroxgoq]dqagwj[itjheg[ufxhgusjcgxwahnhfea" #9e227f8f
+T0 00111010101 000 | ydwzwzoyqhcygqfeawqwejchduqsaztnhtefjzsgye]n[jiyecqtxq[nx[ ⌫u⌫⌫⌫⌫⌫⌫⌫⌫ → "ydwzwzoyqhcygqfeawqwejchduqsaztnhtégye]n[jiyecq" #369e00b8
+10 00000001000 000 | dwaqaneecctwgifqczonx]ttqhaswzuf[tnrn]wo[itgw]e[u]faaqaisiareuyuyctznwasjadujgcunq⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i → "dwaqanềcctwgiqczõn]ttqhằu[tnrn]wo[itgw]e[u]i" #bd7c7292
+14 01111110100 000 | swaowcgxzj[scwudjg]fgn]quzdehwuzrgiwqjishey ⌫⌫⌫⌫⌫ → "swaowcgxzj[scwudjg]fgn]quzdehwuzrgiwqji" #6799a03e
+20 11101110000 000 | zecidf[q[ddrstyf]rtuscoefqgucsnyzoeynxsnthnhfrufaq]sfrznhid⌫⌫⌫⌫⌫⌫u⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫]⌫⌫⌫⌫x⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫ → "zecidf[q[đrstyf]" #e3d2d922
+V0 01001101110 000 | sjshfcexczxjya]gwfx]qfzzneiauyq]t]tsrcyernoh]uw⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫  → "sjshfcexczxjya]gwfx]qfzznei " #f44bd60b
+T0 00110110111 000 | fouyf[jgjaw]nnzizihjwuedczy[ygyuncggstydyciyethhee ⌫⌫w⌫⌫⌫⌫u⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "foùy[jgjă]ngzizihwuedc" #c41e288a
+V0 11100010110 000 | yayqoz[gegzsqisfswt]yweri[nhy]w]u]zhtnfcgeguwrzrei[uoq[fqtfctdasq[xq]hyrinr]sdrzuoearocd]cu ⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫z⌫ → "yayqoz[gegzsqisfswt]yweri[nhy]w]u]zhtnfcgeguwrzrei[uoq[fqtfctdas" #bbc7e04d
+11 00000000000 000 | g]nohgdn]dsiwr[[gzyzyhiquqznswigonqfoceugcs[qf[[wtd]u]itgggnhn]hh]i[qe]ong[jcw[dr⌫⌫⌫⌫⌫⌫⌫[⌫w⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫d⌫⌫g⌫⌫o⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫ → "g]nohgdn]dsiwr[[gzyzyhiquqznswigonqfo" #5d446f73
+T0 01000001000 000 | qggsfuarjxgrsr[ssnqoxxgihanz[ohg]suajng ⌫⌫⌫g⌫⌫⌫⌫⌫⌫f⌫⌫⌫t⌫t⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qggsfuarjxgrsr[ssnqoxx " #8f7ba862
+10 01110001000 000 | zyuuhrjhdwooxg[jtcarushctwjxysqcferte]iah]edyxfrfrcuot ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫s⌫⌫t⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫ → "zyuuhrjhdwooxg[jtcarushctwjx" #d8ab6cd0
+V1 00101000010 000 | sijwhoehagf]df[hqaanqsdxxftswsgy[xwawhrx[cdw]dhrryodongnhjouswi]frsgoy[rozuxndnd][qy[iee]q[cxq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫j⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫c⌫c⌫⌫e → "sije" #4f543be5
+V4 01111110000 000 | ssgwhcrytng[jjaxix]]oxnzhigtfyjs]ozxrjyfsgsuz[ghh]⌫⌫r⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫d⌫⌫⌫⌫⌫⌫⌫a⌫r  → "ssgwhcrytng[jjaxix]]oxnzhigtfr " #7b5a568d
+10 01100000100 000 | uogjtzgrxxfqd]wcc]xfoxqegznie]hcsoswry]cgrqxqhntnoieaqo]yyqxiis][dgeeuaacxsy[jwf ⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "uogjtzgrxxfqd]wcc]xfoxqegznie]hcsoswry]cgrqxqhntnoieaqo]yyqxiis][dgee" #edc4a4ee
+20 01101000101 000 | yirn[a]dwhzwqjtnogcjttwrwccaqoawdwhhufffyqqsisq]yrtizstrzfdcqdr[dqgzcot ⌫u⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫e⌫n⌫⌫⌫⌫⌫⌫  → "yỉn[ " #ba3b17c9
+T0 00011011000 000 | q]tuj]gggwzihzh]]qatiyssotyxdzsqhss[xg⌫u⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫u⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫  → "qưtụ]gigwzihzh]]qa " #a2e71afb
+T2 01011010010 000 | z]ndcejiuczt]xqouuzgcx[dxwfdzqxsoga]jnuyausrih[xwjahfcziazugzrjystxesdndwnrdufgddywcae]soutr]tjcx⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫j⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫ → "z]ndcejiuczt]" #e77c28f1
+V0 01001010100 000 | trfxyjdfcgucwaj]uwroydgrji[yajcsxfaoqunancdacwt[zhiyqucnutecet⌫⌫a⌫  → "trfxyjdfcgucwaj]uwroydgrji[yajcsxfaoqunancdacwt[zhiyqucnutec " #869b7433
+V4 11101000000 000 | arcjafjn[y[]g]izhtxesctsdcojyhuyuygfeyfwqa[[tfo⌫⌫⌫g⌫e⌫⌫⌫⌫⌫⌫f⌫a⌫⌫⌫⌫u⌫⌫⌫⌫⌫ → "arcjafjn[y[]g]izhtxesctsdcojyhuy" #e3447d76
+14 01100000000 000 | dur[rjztyuoydtriscer]]oajydnfxoryfzwixj[hsqwetjcgdoxrqu[yejxngawydxjffwwtygazcgazyfwzcft⌫⌫⌫y⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫s⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫j⌫⌫⌫⌫⌫⌫⌫⌫  → "duÒ[rjztyuoydtriscer]]oaòydnfxoryfzwixj[hsqwet " #49e52a71
+12 01011001010 000 | actqqcdj[hwzjuuih[xnrfyx]nncqfyugoeyyehgxfxqywtjod]aaqrosnsch]azy]ixqnyyits[azrcuyh][xsdd ⌫r⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫w⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f → "actqucdj[hwzjf" #c62a266a
+T0 01101000111 000 | drehtntxrz[wyydazfqqagchujqdyt[qjotqnsynxzstxgw[tfiajxi]nowafsynayqeqdjedjhtogszghcdhzwaucffs ⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫e⌫⌫e⌫⌫q⌫a⌫⌫i⌫⌫⌫⌫[⌫i⌫⌫⌫⌫⌫j⌫⌫⌫h⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "drehtntxrz[wyydazfqqagchujqdyt[qjotqnsy" #ac5d6294
+T0 01011110000 000 | gtsswxyyuruhuit]scsfnyxfai]yfdhog]jzfrqn[jcgountnuyfcysd[uf]]dhyxhcyxnoay]htixtnxhuexs[dxjrytanhe ⌫⌫⌫h⌫⌫⌫⌫c⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫j⌫⌫u⌫u⌫⌫g⌫⌫⌫⌫⌫i⌫t⌫d⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫n⌫ → "gtsswxyyuruhuit]scsfnyxfai]yfdhog]jzfrqn[jcgountnuyfcysd[uf]]dhyx" #585a3ff4
+V0 01001011001 000 | ]uixfdiaczfdqccesseusrtounj]tazgfdxznajhqs]nhzuwcodqguf]gwyccxsf[cz[qoz[tn]r⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫d⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫  → "]uix " #83bddb7c
+23 01001100000 000 | iji[dfarz[dxesnowggqhtqtceujqaqztgrrwtdiwyqenhonngxaqsadcqzofsi⌫⌫⌫a⌫⌫⌫[⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫u⌫⌫n⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫w → "i\u{323}i[dfarz[dxesnowggqhtqtceujqaqztgw" #a164bcf4
+23 00010000000 000 | [judwquxqesry[jo[tdwyhyw[etxdnss[[jgc[o]qqfdhr ⌫z⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "[judwquxqe\u{309}y[ " #8b7e7edd
+V0 11101111000 000 | o]zruxiyt[gwejcioeuwsf[tsnaz]ofwwwhncu⌫o⌫⌫f → "o]zruxiyt[gwejcioeuwsf[tsnaz]ofwwwhnf" #c7eb0559
+V0 01101000000 000 | yniitctwawrjycondgaxtqtfwdcnxrwcxdyongsuzrdteyjhfa]ojs[zert⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫a⌫⌫⌫f⌫⌫⌫⌫⌫⌫z⌫⌫c⌫e⌫⌫⌫⌫⌫⌫⌫c⌫⌫h⌫⌫⌫⌫⌫⌫d⌫⌫x⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫[⌫⌫ → "yniitctwawrjycon" #46b0801e
+V0 01111110000 000 | wwfgzoqchsyh[f[ntzaieu[ujroeqangwz[cs]czr[yoid[zqhnxdsifziwogyajgzherstrgqjyi]wfdgcnhh[fahtocyyugt⌫s⌫⌫⌫⌫⌫n⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫w⌫g⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫x⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫ → "wwfgzoqchsyh[f[ntzaieu[ujroeqangwz[cs" #f4aab13a
+T1 01001001000 000 | uzfqqfr]u[hqwye[yhgryo[ix[iuuujrahdxn]woqhaifa[euit]rqcufrihdawu[]z[hhitsgyyhefoixnfxxxzq]]z⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫q⌫⌫ → "uzfqqfr]u[hqwye[yhgryo[ix[iuuujrahdxn]woqhaifa[euit]rqcufrihdawu[]z[hhitsgyyhefoi" #4c56a989
+V0 01001100101 000 | qnz]atftzhxddze]x]aezdxsitqeftujye]urit]x[z]uin[]]qqyn]zjxq]xioicnn[crgf]]zxwrxwzor[fx[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫o⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫ → "qnz]atftzhxddze]x]aezdxsi" #95a7a0ae
+10 01100001000 000 | idzgsujnquhwusdfxoinw][zutehsnedg[fzdnx[rjcna]iojffctihfoahftteacy[fati]ug[c⌫⌫⌫⌫⌫q⌫⌫⌫t⌫ → "idzgsujnquhwusdfxoinw][zutehsnedg[fzdnx[rjcna]iofctihfoahftteacy[fa" #3c994cff
+V0 11001100000 000 | nwfwren[s]ecsnxndfxsat]twentyyzuzacxzgxhodgof[yfzg[]tjifrcznadzhqo⌫h⌫⌫n⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫n⌫⌫⌫⌫⌫e⌫  → "nwfwren[s]ecsnxndfxsat]twent " #cc9f6082
+20 01001000000 000 | rugehdieuqzgdjwrarzdiga[z[yahyewgqfwnej ⌫⌫o⌫⌫⌫⌫⌫u⌫]  → "rugehdieuqzgdjwrarzdiga[z[yahyewgq] " #f17256c2
+V1 00110000000 000 | xfjz[dcraegzfraaiwqortzjhgjzzqqr[jzwte[asuhj ⌫⌫⌫⌫⌫⌫i⌫  → "xfjz[dcraegzfraaiwqortzjhgjzzqur[jzwte[ " #eea89234
+20 01010111101 000 | jehfo]je]a]escwcyxfuzfgszdif[hwaiuoiedfw[cegtnuzesagajoogs]xoijwhz]n]ajje]zfhhs][y ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫w⌫⌫⌫⌫⌫⌫w⌫⌫f⌫  → "jèho]je]a]écwcyxfuzfgszdif[hưaiuoiedfw[cegtnuzesag " #6ada3bcf
+T0 00100100000 000 | weohhecficxujoc[yuiuqh[hoyz[xsytuesh⌫⌫y⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ưeohhecficxuọc[yui " #044fa7ec
+V0 01001001001 000 | wgq]axgecqhwje]fzagojesu[ryaqtxoctaqusuteohfnsrsqcxgu ⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫i⌫⌫⌫⌫⌫⌫⌫f⌫⌫x⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫ → "wgq]ax" #a330e5c1
+20 01011001010 000 | rns]w]wnuorcnz[]rxqtsxczgeedf]cjsnrjifgxgzod[fhq[at[xqc] ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "rns]ư]ưnuorcnz[]rxqtsxczge" #256f829a
+V0 01000000100 000 | eujgeoycgcidjjqg]nfutrr[aogqxgsdydshecusu[nih]snjff]dtijxwzeqdfwxdchsyhjno]ja⌫⌫⌫⌫⌫j⌫a⌫⌫i⌫g⌫⌫⌫⌫⌫⌫r⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "eujgeoycgcidjjqg]nfutrr[aogqxgsdydshecusu[nih]snjff]dtij" #0f3f7234
+V2 01111100000 000 | zjtgrozxicyxe[za[xfuyjyn[eqfnrdjzw[zszq[ooj]cdratgf]fjdhrncoz[gczowwrws⌫⌫⌫⌫i⌫c⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫s → "zjtgrozxicyxe[za[xfuyjyn[eqfnrdjzw[zszq[ooj]cdratgf]fjdhrs" #d697f78d
+10 10011110100 000 | fiof]qxuanstcoi[dcueeg]ydhfqgrfqgy⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫o⌫⌫⌫  → "fìo]qxuántcoi " #cf48ae8f
+10 01110010000 000 | xwozq]sgej[odduwiwjnj[cuq[titi[cteque]]ejsgwjewsyxshhxaydaoicftn] ⌫⌫⌫[⌫⌫⌫⌫⌫n⌫⌫⌫e⌫]⌫⌫⌫⌫q → "xwozq]sgej[odduwiwjnj[cuq[titi[cteque]]égwjewsyxshhxq" #1f32bdbe
+20 01010110000 000 | ity[ff[exynjgdutxjeew[nitqtduzxtnuuydqtcx]]zxjgsjcti ⌫⌫⌫⌫⌫q⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫h⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫i⌫⌫⌫⌫c⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ity[f " #256e4ca9
+10 01111101100 000 | detndsdnijuruyinzjwoturhcnafxxqqqr ⌫i⌫z⌫⌫⌫⌫⌫x⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "detndsdnijuruy" #0b7a0fb2
+20 01000001100 000 | hh]dutnr]qqghnwhihsrqqern[judtsgnridgxuuaejutuahxxx]o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s → "hh]dutnr]qqghnwhihsrqqern[judtsgnridgxuuaejs" #3f7f2984
+10 00101001010 000 | cjchjn[da]uhf[xoeqtnozxncayfo]wayqssg]zi ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #81b576e9
+24 01001100001 000 | wcwytzjrocjgxjru[[sff[]oyt[[zriuioohfjsfeh]uz[defhgg[tecfrtqqry[o⌫w⌫⌫⌫⌫  → "wcytzjrocjgxjru[[sff[]oyt[[zriuioohfjsfeh]uz[deÌhgg[tecfrtqq " #5bacd7e3
+V0 10101101001 000 | ho]heqnfdwjcu[hzgnroq]atcgqajoiz[taadfodahj[[ahyynxzgwnntciz]zcngo]oyathhiqdzwfzry⌫⌫⌫⌫⌫⌫⌫d⌫⌫n⌫⌫⌫⌫ → "ho]heqnfdwjcu[hzgnroq]atcgqajoiz[taadfodahj[[ahyynxzgwnntciz]zcngo]oyat" #0e0a5727
+V0 01001011100 000 | hocegjc]uwfazyxofnacruqetycfrhiwf ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫x⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫g  → "g " #0236a65f
+10 01101001001 000 | uhudayhjxuscqgztfgn[cye]tswqeuifhtqnznwqeyzxreta]xocdhxdwa ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "uhudayhjxuscqgztfgn[cye]tswqeuifhtqnznwqeyzxreta] " #2a17686a
+V3 11101000000 000 | sz[yexqtrqdxuezgdqia]tsgqhfgqqschchgzstcwuzd]wirtjejtynz[ignznwxc[dqgxx[ru[noyaigqaxyzuh ⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫c⌫z⌫⌫⌫e⌫⌫[⌫⌫c⌫⌫⌫⌫⌫⌫x⌫⌫⌫n⌫o⌫y⌫⌫ → "sz[yexqtrqdxuezgdqia]tsgqhfgqqschchgzstcwuzd]wirtjej" #3fefd9a2
+23 01001100001 000 | sdjwioqjjcf[saddissaqgiyqqywagjhyhsxiuynn⌫⌫⌫⌫y⌫⌫⌫⌫f⌫ → "sdjwioqjjcf[saddissaqgiyqqywagjhyh" #b6d04ded
+12 01101000000 000 | ctoo]digxj[tfaooreexyrjcuyzfnhgtcouasacecqqs]zdheargfsdcguze[zooj[hggre⌫⌫⌫⌫⌫t⌫  → "ctoo]digxj[tfaooreexyrjcuyzfnhgtcouasacecqqs]zdheargfsdcguze[zooj[ " #32dfd93b
+T0 01011000000 000 | qaouo]wffqssngd[wyc[ftitnjhwsfg[tr]iyrsza[uuqqifns[e[xfgwuz[ghgxww[z[eqdeqst ⌫r⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫t⌫⌫⌫⌫h⌫⌫⌫[⌫⌫⌫⌫u⌫⌫⌫h⌫⌫f⌫⌫⌫⌫  → "qaouo]wffqssngd[wyc[ftitnjhwsfg[tr]iyrsza[u " #86155127
+14 01001100101 000 | cnaxcictejrhth[ctrcjjyoead[xar]wohoaeidnuustadrthscshhuestog[na ⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫[⌫s⌫⌫⌫⌫n⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫q⌫⌫[⌫⌫⌫⌫⌫⌫⌫  → "cnaxcictejrhth[ctrcjjyoead[x " #e588fd30
+21 01001000000 000 | fyjhxtdc]uentrwygsinii][jqfxuuszczuayaftyetaeurzco]t]neiqyud⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "fyjhxtdc]uentrwygsinii][ " #fda068c7
+T0 01110101000 000 | t[qunsfizceiajyuxjqcq[s[zuna]sgaigczcs⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "tơqunsfizceiajyuxjqcq[s[zuna]" #266e58b8
+21 01001001000 000 | figoycehhaxyqyzuxq[nsqjuxqcqee]hfoeuswqqjzrcota[nfa⌫⌫h⌫⌫⌫w⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫t  → "figoyceht " #3c43f6a5
+10 01101110100 000 | [otiifanwixwnxgqfquusw[cix]]hxnxyro[ior]qcrciq]t[nf]⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫g⌫[⌫⌫⌫o⌫⌫ → "[otiifanwixwnxgqfquusw[cĩ]" #d01ad54f
+10 01101110000 000 | wqdesz[foahqcjwh[tgu[g[uoihrtou]wguxuqch]rzcg ⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫t⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫z⌫t⌫⌫⌫⌫⌫⌫⌫⌫ → "wqdesz[foahqcjwh[tgu" #5f3574cf
+V0 01101010000 000 | ]arswqunzdwxxnawhrsozcdift[wwqdqzerogn]zxa[[gchsixznytnfafxdwgghxef ⌫y⌫⌫u⌫⌫⌫c⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫  → "]arswqunzdwxxnawhrsozcdift[wwqdqzerogn]zxa[ " #907af6b1
+20 01100001100 000 | c[tjguihtxdwarcwcaq]ut[ei]hh[aihsgqjrwj]qijshzct ⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "c[tjguihtxdwarcwcaq]u" #d502d254
+V0 00011010000 000 | diiqe[jusgauyzuasxyesfywwfuhjo[gui]duyw]o]e[xrjsy⌫⌫⌫⌫⌫i⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫g⌫⌫⌫o⌫[⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "diiqe[jusga " #3664af3f
+20 01011001010 000 | cejuethxujqihtdsizjshwhsocinfijndgzgaauio[snezfndduwewafsqfnga[oyzyzgrir ⌫⌫⌫t⌫⌫  → "cệuthxujqihtdsizjshwhsocinfijndgzgaauio[snezfnđuwewafsqfnga[oyzyzg " #70f1414c
+20 01111010010 000 | dofoiiug]f[f]jh]whdz[snw]edxwetcfdsiaeijjzrxfnoduyjzsnagtxogsxaq⌫ → "dồiiug]f[f]jh]ưhdz[snw]edxwetcfdsiaeijjzrxfnoduyjzsnagtxogsxa" #baccbffb
+10 00100010000 000 | i]iicznteixzfrhoz]donguysedzyagqszh] ⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫h⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫ → "i]" #0ab44025
+V0 00001011010 000 | rdzoghodtcrysazduridaz[edsithwfjsjdsdenejascyxz[ozzczowqua[hwzgnajsax[gxseixdr⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫e⌫⌫⌫⌫s⌫a⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫e⌫⌫⌫⌫x  → "rdzoghodtcrysazduridaz[edsithwx " #25ef03ec
+V0 01000100011 000 | egcadj[fqstwycnyqoghu[frysrhocogjiqnzod]hfotrwhqyosz[gnociujucnscnhsj ⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫y⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫n⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫ → "egcadj[fqstwycnyqoghu[frys" #2c34a314
+10 01010010101 000 | nuae]qyorccor]wdszrr[euargxygjugqgoa ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫g⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫ → "nuae]qỷocho" #9b03b81c
+V4 10001000000 000 | cdiwgrxdiqganrzetwduoodwohis[dzgeqcadzousuqzcsuhgtqqy[ne]erwenghai]wgf[xwo]sc]f[x[rtn⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫t⌫⌫r⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫[⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "cdiwgrxdiqganrzetwduoodwohis " #b7c20e3c
+T3 10101001000 000 | ohwxgitxxcjw[uxdusonn[jazcjsirwyhhx[onofrfrteygczrozoysytrre[zc[efgedy[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ohwxgitxxcjw[u\u{303}du\u{301}onn[jazcjsi\u{309}wyhhx[ô\u{309}nteygc " #07f5d3e8
+20 01001101000 000 | ggjxaxrqdynogt]naaujdrje]uatxsoq[ij[[rywywsgauduc[hwh[d[fosy]exuntfzehdwejxzzjwyhoscaiwfaic⌫⌫⌫h⌫⌫n⌫⌫w⌫⌫⌫⌫c⌫⌫n⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫z⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ggjxaxrqdynogt]nậudrje]uatx" #1dc84fd4
+10 11001000001 000 | cwfifssrs]jxzjwfdjydqhwsrqjf]xafccwuny[zrzuoddhxs[zgrfdnoa ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫g⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫r⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫n⌫⌫⌫⌫⌫ → "cwfifssrs]jxzjwfdjydqh" #66ce0f17
+V3 01000011000 000 | uohqziqaiaargsedrrtq[cxfqysideshzhzfyisi[c[]zgajzieohoduideijsuro⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫i⌫u⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "uohqziqaiaargsed " #ffff8ef4
+24 01001001101 000 | zsarfritayzgotoy[arsxwnyatdagxunizqni]]ryewxwygrqxurdnwuoscr[ ⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫j⌫q⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫g⌫⌫[⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫h⌫⌫a⌫  → "zsa " #8ef979a4
+20 01111100000 000 | o]gzadtxdwixjwgjhddwyxeyhactrtetw]wyun[dinshngfggyyxhah⌫s⌫⌫⌫⌫⌫⌫⌫⌫x⌫g⌫⌫ → "o]gzadtxdwixjwgjhđwyxeyhactrtetw]ưyun[dínhng" #34ef4d9b
+20 01111000000 000 | szwchecyzjzqngurjssuanwriawfrottirrdetyrhodjezqsyaydjwftxyuxcocuuiyn]reu ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x  → "szwchecyzjzqngurjssuanwriawfrothirrdetyrhodjezqsx " #c413e6ab
+V4 00001100011 000 | hssgddudwgga[ywijxxxntgdze[g]geqez]]ijuzsjidc]coqjtr[yydtqeazzdyzo[cuzwdwcx]z[fogwfz]ohenwdy ⌫j⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫  → "hssgddudwgga[ywijxxxntgdz " #4a832670
+20 01001001000 000 | unoh]zrws]cehnco[igeyxwc[xhqnqs[[[zqgjyozhincqafjjue[jewqtfoogass]qnjusuwetdnyjsitj[hj ⌫⌫⌫⌫  → "unoh]zrws]cehnco[igeyxwc[xhqnqs[[[zqgjyozhincqafjjue[jewqtfoogass]qnjusuwetdnyjsitj " #9b6e4c29
+V4 00011010010 000 | zzsdjhfceoejwizdzhquhaojysjnoqjyifnjrjjgajnyjusjydzgctwdeeznsuaggheuewyrodd]agsirdxgugaoqa]tczugh⌫⌫⌫⌫⌫h⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫i⌫z⌫⌫⌫⌫⌫⌫⌫w  → "zzsdjhfceoejwizdzhquhaojysjnoqjyiphnjrjjgajnyjusjydzgctwdeeznsuag " #140542ae
+10 01011100000 000 | dgfwsgr]iefhri]carfc]u]dzjrucduugxousfwsqyshqj[xeqgszfn[safiw]oid⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫ → "dgfwsgr]ìehri]càc]u]dzjr" #cd8f962c
+V0 11001000100 000 | qrft]wexdizo[e]jxtureawcuo[ufoijosxqrrawdyxgfndcw]qfguoqwyfoowfooz[qqhdncyzwjs ⌫u⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫  → "qrft]wexdizo[e]jxtureawcuo[ " #ea28c750
+T0 01110011000 000 | dwuicf]actedqotjxdrfnihnno]woshaxxzadf[zgug ⌫u⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫[⌫⌫⌫⌫  → "dưuicf]actedqotjxdrfnihngo] " #6d5b79cf
+10 00001110100 000 | wj]atidfaysqs]ref]ugqtqwxqijcdzsonzqsd]ycyjw ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫ → "" #b8d9d86a
+T0 01101010000 000 | nhagoqfnoarhqro[gfnnqeghx[qyaf]ifju]rigzyosz[hoswydnahqwwgfsyujyescdu]⌫⌫⌫[⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫f⌫g⌫⌫⌫⌫⌫⌫o⌫⌫  → "nhagoqfnoarhqro[gfnnq " #f32c0da3
+V0 01101100010 000 | gisac]affjehteruowotyrdwcc]wq]gdysjqjqeihztzrn⌫c⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫  → "gisac]affjehteruowotyrdwcc]wq]gdysjqj " #903ac1af
+T0 01100010001 000 | yffosuticdfddqiygyowjozqiruofghwqsjutyjyuutjnwezfazsjxifrzwz]f][diug]cdwzqnfefftfhyjzre⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫w⌫t⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫x⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫u⌫⌫⌫⌫h⌫⌫⌫⌫e⌫⌫⌫⌫⌫]⌫ → "yfosuticdfđqiygyowjozqiruofghwqsju" #2e8a21ad
+10 01001010011 000 | sny]aejhig[]ygrfszqgwixwinosxzfzfsnirhexac]dieet]jnoc]⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "sny]ạehig[]ygrfszqgwixwinosxzfzfsnirhexa " #c53de105
+T0 01010111110 000 | wc]c[cos][a[sdzxhhtzt[[]hw]qugyjyoq[agy]saqdtzhwaca⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫f⌫⌫⌫⌫⌫⌫u⌫y⌫⌫⌫g⌫n⌫⌫⌫z⌫⌫ → "ưc]c[cos][a[sdzxhhtzt[[]hw]" #54922973
+20 00001100000 000 | [wuoywfsuhzuisu[re]wturuyizyge[ozydejn]otjtnwecgceqdoxngwnddtyfo]trrr[sjyy[qqgqz[dcuxfnfyah⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫h⌫⌫t⌫x⌫i⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫h⌫⌫⌫⌫⌫n⌫⌫⌫⌫[⌫⌫⌫⌫⌫  → "[ưuoywfsuhzúi " #783bcc29
+V2 01001010000 000 | ahgoucdxqzjwoxugdio]j[nuraxudwsdrxsoftahotjy][qej⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫  → "ahgouc " #014ab67e
+T1 01111000001 000 | x]znstnxdizwtd[haaocnrc]zsxqyywwwjhajjc[][twyofqte[xtodja[odjyrtturscohjfyxqnwjgi[[uqr⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫w⌫i⌫⌫w⌫⌫⌫ → "x\u{ad}znstnxdizwtd[haaocnrc]zsxqyywwwjhajjc[][twyofqte[xtodja[odjyrthurscohjf" #a83764fe
+T3 01000110100 000 | s]fqyryigcyixdgjtowgc[[xzsrjuqnjdtdhf]zjcwiq[]nj⌫⌫a⌫⌫ → "sư\u{300}qyryigcyixdgjtowgc[[xzsrjuqnjdtdhf]zjcwiq[" #5e4cfa83
+10 10100111001 000 | aaficfdsrxe[hzidrfturthaxftqwjhoyzjz]ahnifrdqesrhxr⌫q⌫⌫q⌫j⌫⌫n⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫  → "ầicfdsrxe[hzidrftủthàtq " #51cb7858
+T2 01000000100 000 | [ozesoijg]yw]nwx[wsr]]zhfxtynwdnfxujfsgo]fgcnzf[cewrj[]uwxqdhsifr[][tjoiziifddcqyeqxyewonnx ⌫⌫⌫⌫e⌫d⌫⌫y⌫s⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫i⌫⌫⌫u⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫r⌫⌫r⌫⌫a⌫⌫n⌫⌫h⌫⌫⌫⌫n⌫⌫⌫⌫⌫e⌫⌫d⌫t⌫⌫⌫⌫⌫⌫n⌫  → "oâzesoijg]yw]nwx[wsr]]zhfxtynwdnfxujfsgo]f " #f23bd9e1
+20 01001100000 000 | yoxjcrjnigttnugauqanot]zszneos ⌫c⌫[⌫⌫⌫  → "ỵocrjnigttnugauqanot]zszne " #f6a808e3
+V2 01000110010 000 | nntqshujhxcraw[godhhiugatqyuqwiujhatucwitufsdugn]zcoh]x]auuizajoaftyeshxzqigx⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫]⌫r⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "nntqshujhxcraw[" #7ec1f496
+10 01011000000 000 | hfnnd]hdjswjiwzsgqowu]j[syoecffnd ⌫⌫⌫⌫⌫  → "hfngd]hdjswjiwzsgqowu]j[syoec " #37864ea9
+T0 01101000010 000 | x[di[yy[twyqihtcs[diiirnjasifidxddxzneci[]czxzdtjhzyqcewhfxujdqfhcth[xwz⌫z⌫⌫⌫⌫c⌫z⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫u⌫u  → "xơdi[yy[twyqihtcs[diiirnjasifidxđxu " #6277f01a
+10 01000011010 000 | hjojzif]nwogioiot[iyncq]stqij]ojts[hqnh ⌫⌫⌫e⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫u⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫t⌫q → "hjojq" #7b4f49f8
+T0 00001010100 000 | hnqhuqrftgwacnaguttwq]ifgxqq[twaxaj]zcdj[nc]rghhoxfhsaxojidqegiuhaxqhjacd ⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫j⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫f⌫g⌫⌫ → "" #87529da1
+10 11001110001 000 | hxqrqqrodyzseaagcsxofyniaqyh[radtonue]rauf[jgrh]tjfzhrr]d⌫ → "hxqrqqrodyzseaagcsxofyniaqyh[radtonue]ràu[jgrh]tjfzhrr]" #c5c2a842
+T0 01100010000 000 | w[jnajxtggyszqcud]gnzeftedctonec]f[qc]iyr⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫ → "ượnajxtggyszqcud]gnze" #dae45628
+20 01011010000 000 | yudfs[cec[s]rtjruir]h[og]xqzse[aizrnru⌫⌫⌫⌫⌫[⌫⌫s⌫⌫⌫⌫ → "yudfs[cec[s]rtjruir]h[og]xqz" #fccb4a74
+T0 01101101000 000 | icf[ojxuhwuctuh]gyxyuczangreytyfogfcjftrstjrsjyjzisrhwjzcrtfjtqnfiwqeyiq[qozzoij⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫h⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫h → "icf[ojxuhwuctuh]gyxyuczangh" #1ca3a890
+T1 01100100001 000 | xde[g]ojian[jawwrrnztzoesiiiuaqsydfnoo[ufgchrht]ngeogc]ochzwrx]soxg⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "xde[g]oji" #87132261
+14 01011000000 000 | etsrhxjwszwehoxrnsfwntgw]tra[xe[deoeagedotenfa]hcqgcixdfrcgrxhxujzs⌫⌫ → "eìtrhxjwszwehoxrnsfwntgw]tra[xe[deoeagedotenfa]hcqgcixdfrcgrxhxuj" #ebe987d7
+V3 01101000000 000 | xuuy[cqaaoythgnsfaueowehnrdwauhfrzn[jdqzwtywngccnauywnznuxresdywu⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "xuuy[cqaaoythgnsfaueowehnrdwauhfrzn[jdqzwtywngccn " #b39e4bff
+T0 10111110010 000 | digfnifrdgdigsynswxhjf[sgnjnsza[[ut[yydayyast[caioxjcf[nw[arnaohfrd[trendq[t ⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫e⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫  → "digfnỉdgdigsynswxhjf[sgnjnsza[[ut[yydayyát " #b53459e1
+T0 01011101000 000 | q]wcjydeiwft]hututudtu]nxeyc]qfduze ⌫⌫ → "qwcjydeiwft]hututudtu]nxeyc]qfduz" #b7b6c81d
+20 01100011101 000 | euwu]ejrrgdnzix]yuxftwhghguadcqjyqhcuicdhfnstogsxsqwjc]wiya⌫⌫⌫⌫a⌫⌫w⌫⌫⌫⌫d⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫u⌫  → "euwu]ergdnzix]ỳutwhghguadcq " #69977c29
+V0 10111010101 000 | sedteqajoifwiijagszzwjgsc[cftoznyduwxwj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫g⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫c⌫⌫⌫⌫ → "sedteqajo" #68872c9e
+T0 01111111101 000 | ehnfoyhozedghz]txty]ahyjhfenefgthhuswefquih[r[gxrucqquexjcxehqdhueyteoya]ssfgycn]fh]sjufdnoo]s⌫⌫  → "ehnfoyhozedghz]txty]ahyjhfenefgthhuswefquih[r[gxrucquuexjcxehqdhueyteoya]ssfgycn]fh]sjufdnoo " #3fce0eee
+V0 01100100001 000 | ywzagqgyoegq]enjudeufuhgtgufaerwxcrhhojrcawxqqieqhxqwhswjotgh[[[cqgfsugjhde[[rt[jwq[yas  → "ywzagqgyoegq]enjudeufuhgtgufaerwxcrhhojrcawxqqieqhxqwhswjotgh[[[cqgfsugjhde[[rt[jwq[yas " #5b4bdd36
+T0 01110001110 000 | eraiiwesjqxefjttaijwndi[chhws]]iqgdhgyaooycrteddxnhcrqee]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e  → "eaiỉwesjqxefjthaijwndi[chhws]]iqgdhgyaooycrtee " #241e18eb
+T0 10000100000 000 | ]n[jfconywnxf]rxdinesycrhdjjyiho[ihgy]i[g]rfad]⌫z⌫g⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫w⌫⌫⌫⌫⌫⌫ → "ưn[jfconywn" #d013a87d
+T0 00001001000 000 | orirgterxzu[qgzrchw[fdiyzzwnehzfxwfssediufrcr]gnx]]szzun]seeusfxwadxr[nyy ⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫d⌫⌫⌫d⌫⌫⌫  → "oirgterxzu[qgzrchw[fdiyzzwnehzfxwfrcr]gnx]]szzun]se " #26818b45
+T0 01001100011 000 | ujwachfdonhtfh]noczgjeaicaifqqor⌫⌫⌫⌫⌫ → "ựachfdonhtfh]noczgjeaicai" #6fe74852
+T0 01101100010 000 | yyqwxjdsw]yotiddirwqqoecnryzqno[fign[waanohnguntdhittidso[getyoc[dgnteihuy[owj]y[⌫h⌫  → "yyqwxjdsw]yotiddirwqqoecnryzqno[fign[waanohnguntdhittidso[getyoc[dgnteihuy[owj]y " #6c7c6197
+14 01001000000 000 | ]dwwdzirr[t]]eugncrjnnnryc[sjirnahued[faonae[irqsgotysrutoyuwecs[[]qartfxi[nhchcfhf]neh⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫a⌫t⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "]" #10f0e0b2
+20 01001000000 000 | ]nuxajzjshtcrqfuthxw[znhfrz[c[acfafw[onfgsgwrsuchqi⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫f⌫⌫⌫u⌫⌫y⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫t⌫⌫⌫⌫⌫ → "]núa" #0e2c65ac
+10 01000000000 000 | wqzrtaugc[g]hh[wtxs]yrgni]xznzwcdtcnaonwjaysaggnaj]xhtfx[thgjc[thugahtoiaox ⌫w⌫j⌫⌫⌫⌫⌫  → "wqzrtaugc[g]hh[wtxs]ỷgni]xznzwcdtcnaonwjaysaggnaj]xhtfx[thgjc[thugahto " #548dcd53
+20 01001100010 000 | jiyztniggtj]fxnqqyff]azggtsdud ⌫a⌫a⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫z⌫t⌫s⌫⌫y⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "jiyztnigg" #29fe56e2
+T0 01101000000 000 | cwzy]qderr]ewyiunnxwj[zxfttfheetffgayfowyuzgdxxrwoehysrncyecd]ijruxoi[dhyhnuz]fae[⌫s⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "cưzy]qderr]ewyiunnxwj[zxfttfheetffgayfowyuzgdxxrwoehysrncyecd]ijruxoi[d" #00b9efa1
+V1 10000000000 000 | tnqjzoyurjig]t]ciwuoy[rxufqxorhaefuegrjuuscyqhaoohf]oyfcxxigrdc]ysioscdnanxazhsxchrhwchqixstzhg⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫r⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫]⌫⌫j → "tnqjzoyurjig]t]ciwuoy[rxufqxorhaefuegrjuuscyqhaoohf]oyj" #86de88bd
+20 01100000000 000 | hxnjxjuqc]jii[o[]wo[thzifuy]n]agqnhfugq ⌫⌫z⌫⌫⌫⌫⌫⌫  → "hxnjxjuqc]jii[o[]ưo[thzifuy]n]agq " #d743be2d
+21 01001010000 000 | aqnacricsrd[[f]jxihwfyfhfdiyiheeyfxgxtwxnczncoonhsxqdgsr[er]uic[]]yjq]jowtye]swftnexh]fd[s[rizd⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫i⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫ → "aqnacricsrd[[f]jxihwfyfhfdiyiheeyfxgxtwxnczncoonhsxqdgsr[Î" #37669e06
+10 01001010000 000 | ouifjyhrzycffrdxgj[xhehagjgujeiwigsgyaayzwugywrszzoxuygttsohiutos[zetqhfnnjusozqagghqzwnesg⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫f⌫⌫f⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫d⌫⌫i⌫⌫ → "ọuiyhrzycffrdxgj[xhehagjgujeiwigsg" #96bec805
+V0 00001001001 000 | yjech]wenwjddywrxxqwdxeod]xdczqtethysntf ⌫u⌫⌫h⌫⌫⌫⌫⌫⌫y⌫w⌫⌫⌫⌫x⌫ → "yjech]wenwjddywrxxqwdxeod]xdczq" #48827479
+20 11100001000 000 | jtqzta[a[jhyfs]w[offchnfchir[dezharfhi]qu[rfufzrzuatfuauayuhechotrxceewcstcgzffurjqsrzydnifhggiqyf⌫x⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫ → "jtqzta[a[jhyfs]ư[ofchnfchir[dezharfhi]qu[rfufzrzuatfuauayuhechotrxceewcstcgzffu" #0cfb5be9
+T3 01111110010 000 | yjhf[[]hzuowsrjczxzqa]jhdryriefxzioxhinuhixrfafnew]ygtz[ajdo[scjcjxht[s[jixtx[⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫f⌫⌫c⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫o⌫⌫f⌫⌫o⌫⌫⌫⌫⌫j⌫e⌫h⌫⌫o⌫z⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "y\u{323}hf[ơưhzuowsrjczxzqa" #cf63926a
+V0 01101000000 000 | ggn]oqacqdnuhsdo]rfrudz][gqdzyjrsozsxjyoyufsjzweqinc⌫u⌫⌫⌫⌫⌫g⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫d⌫⌫w⌫d → "ggn]oqad" #ec069d23
+T3 01011101000 000 | w]zxdyc[hxqinefq]rdhnzirjxexshfhfzhhjyyehtonyrdnhxfdgydy[fscwjsttsirnqixioa]cqsizx[whqoetzqccq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "]zxdyc[hxqinefq]rdhnzirjxexshfhfzhhjyyehtonyrdnhxfdgydy[fscwjsthsirnqixioa]cqsizx[wh" #77e1fd50
+20 11010110001 000 | dwjzzqffaxuwj]eyuerwgrzsjxtqyxrniatqatywz]]zy]oytzctxasu[sggayx]fxa]]dseorctcq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫w⌫⌫s⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫g⌫⌫n⌫⌫⌫⌫j⌫⌫x⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫g⌫⌫⌫⌫⌫  → "dưzqffaxuwj]eyuerwg " #3c6c77d5
+V0 01111010011 000 | zicyhowjwiheahgfynaocnyicstuyaojftjrs]w]q[q ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫ → "zicyhowjwiheahgfynaocn" #8d1113c2
+20 11001001101 000 | jtnxiodwfeqdawzzushd]dgji[daeeaacjcteqaaswdnu[zusojiawjfondwttccjqqijowrfzqcg]tgann[ez[ ⌫⌫t⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "jtnxiodwfeqdawzzushd]dgji[daêậccteqaaswdnu[zụoiawjfondwttccjqqij" #7c019d94
+21 01101000100 000 | h[[jtwcwturoqtchhicqjrs[egditziixu[]eozjdohu]]twrh]hhrj[zec[finzsqqeswg[yosdxnsyqfsidszfj[gi[qatfti⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫o⌫⌫⌫f⌫⌫⌫a⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫o⌫⌫d⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫u⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "h[[jtwcwturoqtchhicqjrs[e" #40993ef6
+20 01001100000 000 | acgqqtr[dgrxohocwqjorserngwrqz[unfisoawowqeu]fu]q[w]ush[cdsyeawis]wguugoaxjois⌫q⌫⌫⌫⌫⌫⌫⌫q⌫⌫n⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫  → "acgqqtr[dgrxohocwqjorserngwrqz[ùnisoawowqeu]fu]q[ư]úh[c " #eb2c541e
+11 01010011100 000 | otfiqeqgrstasdcxwsyrxitzzxtazna[e]jax⌫⌫z⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫g⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫j⌫⌫x⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫]⌫  → "otfiqeqg " #ee855a3b
+V0 01101010000 000 | ][gezeiuz]jnt][u]ufsjxrejszigfycdihqhsrifigetffz[[⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫z⌫w⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "][gezeiuz " #c7a72716
+10 01001001000 000 | utguqwxhudhoiydyw[]gcrftrtxthrjz ⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "utguqwxhudhoiy" #0b9ead57
+10 11000000100 000 | ngs]gsycrox[ggents[hhfu]o[fudwydfyqzrazuoquforedsqdzgowd]igdq]djziqq]zwf ⌫⌫⌫⌫⌫w⌫y⌫⌫⌫⌫[⌫⌫⌫w⌫⌫g⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫[⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫]⌫⌫⌫⌫q⌫ → "ngs]gsy" #c3e83796
+22 01101000100 000 | fqiyqeuwiwowcgqejegywztgxezxo[x[zgedw]qzfecoccsqxsgwyzfsge[jnr⌫⌫⌫⌫s⌫⌫n⌫⌫⌫⌫⌫⌫  → "fqiyqeuwiwowcgqejegywztgxezxo[x[zgedw]qzfecoccsqxsg " #66a5b0cb
+20 00111011000 000 | swxgiwofrfqxiaxxjxdqniqooexd[xhwdrewfgreysn⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #b7ff48a1
+24 01100010110 000 | gqq]otsszuasxoyrigfoz]igjjjctndnqnu[si[cirtgjzdczhif ⌫⌫⌫o⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #f132bbc6
+20 01111011000 000 | fjedaxdiyeewijaeiqjrd]r[xsadyucse]syhajcs]qitfxcf[[[nfctw[wu⌫⌫⌫⌫⌫n⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫x⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫j⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫  → "fjedaxdiyeewijaeiqjrd]r[xs " #a86ee56c
+20 00100010100 000 | xtuc[o]nwsoczqcwyeugcddc]ahehtaozcqz[x]hjgw]gqs[osgfqz[gegxoxyhufxdrzt[xahytiscoa[]wrzn⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫h⌫⌫⌫s⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫ → "xtuc[o]nươcqcwyeugcđc]ahehtaozcqz[x]hjgw]g" #e289670f
+10 01101010000 000 | d[jzoed]ssttzsdnuhohyrccgfyoweugneqztcyg[sq[]xfnyrgsz⌫⌫⌫⌫⌫⌫⌫⌫]⌫x⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫i⌫c⌫  → "d[jzoed]ssttzsdnuhohyrccgfyoweugneqzt " #b8b5ba38
+20 11111110000 000 | wq[ewiddfzsgessofcxosnuqj]scgryxzqttewchnawaerjn ⌫⌫z⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫f⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫ → "ưq[ewiddfzs" #222dd1e1
+11 01101000110 000 | fnqyynjtudfuhygdsyyxueodcstfnzw[ouncxquczwaayfnnahdwodagtedeug[o]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫x⌫⌫[⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫[⌫⌫y⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "fnqy " #ed7cfaeb
+23 00011100000 000 | ]gxrr[xds[[zicrd]raojrdiz[qctnd[oa⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "]gxrr[ " #1da49453
+10 01101100100 000 | fcsagzeiensarydrrxnuqryj[xccrrwsiwnw ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫t⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫x⌫⌫⌫⌫⌫⌫⌫ → "fcs" #26787e75
+10 01001000001 000 | ojjczdjhrthurdtswe[rwq[a[gjjei[nixetgzzscotixnaigwat⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫ → "ojczdjhrthurdtswe[rwq[a[gjjei[nĩetgzzs" #d40f66ea
+V4 01001010100 000 | jcxguqxnuhf[zesucxgonuunu[gqe]d]adqoyzjtirxjfueijtsyecior[uj[xjuheg[[t]wndgcayin ⌫⌫h⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫g⌫⌫⌫x⌫s⌫x⌫ → "jcxguqxnuhf[zesucxgonuunu[gqe]d]adqoyzjtirxjfueijtsyecior[uj[xju" #f1b337ca
+V0 01001001000 000 | ]]z[qowiuynoo]uyyuocroejyr]rietq[zcynraaeistqja[ey]wzgrs]neereqqyos]]jsyshyh ⌫f⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "]]z[qowiuynoo]uyyuocroejy " #d3598185
+11 01111100100 000 | ]nhshe[aft[fdoti[rafa[uo[jsxgyx]zrgigugorqxrufqqhowdrdi[]dxcsdjsqg[zr]ftqrf[rnejeqc[r]jc]dqxn]f ⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫ → "]nhshe[µt[fdoti[rÇ[uo[jsxgyx]zrgigugorqxrufquhowdrdi[]dxcsdjsqg[zr]ftqrf[rnejeqc[r]j" #4f655c8d
+20 01101001100 000 | fjtihihteqaxfxwife]s[rdg[wxiicjnosnn[ot[yg[fcrreeatte⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫r⌫⌫f⌫⌫⌫⌫⌫⌫ → "fjtihihteqaxfxwif" #c0e0820e
+T4 11011001011 000 | ozeainaj]trstfcizuw]wughgexs]aurhrdunuj[]wf]agzewyecwxhyiqfhauqnaza]niecsdhz[efar] ⌫⌫⌫⌫f⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫f⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ozeainaj]trstfcizuw]wughgexs]aurhrdunuj[]wf]agze " #0bd9696f
+20 01011000001 000 | ocfageqxsjjxtcnrterqseggsxurgea]riuqthweffhwhhhquhddecqytryactf]nd]hog]zxujwhju⌫⌫⌫⌫z⌫q⌫⌫i⌫[⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫ → "ocfageqxsjjxtcnrterqsegisxurgea]riuqthweffhw" #1914e2d7
+T0 11101110100 000 | g[rxidgxscqixnrzzfc]t]urdertxnszxsyfoaycdfxiougnfyfux]ewaijzzjiyfwgjyrddrrqyafiwddo[ss[zhdcr⌫⌫⌫⌫⌫⌫⌫u⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫o⌫a⌫⌫⌫⌫x⌫⌫⌫⌫⌫o⌫x⌫⌫⌫⌫⌫⌫⌫⌫a⌫e⌫⌫⌫⌫⌫⌫i⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫ → "gỡidgxs" #dc5b2276
+V0 01010111000 000 | rnzdtds][azjuhhwuidxxdws[ndnwxg]e⌫⌫  → "rnzdtds][azjuhhwuidxxdws[ndnwxg " #fe437cf4
+10 01001011000 000 | cdgac[xh[jxyyjyu[iod]iwzjenu]nicqux[oyxcwgyqy⌫⌫⌫o⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫z⌫⌫⌫⌫s⌫⌫⌫⌫  → "cdgac[xh[jxyyjy " #18a71b7b
+T4 00000000000 000 | qfgqunrtxwyud]trhnozhzydjqtqswnxccigcjsgotwcxfccsdhwxwoxjcqcaxnyadr]gtxyghgudyiqys] ⌫⌫⌫⌫⌫⌫⌫g⌫⌫[⌫⌫⌫⌫⌫x⌫⌫n⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫t → "qfgquntxwyud]trhnozhzydjqtqswnxccigcjsgõtcxfccsdhwxwoòct" #0b1552b1
+20 01111010010 000 | tt[otdwuiocizcdton[tejqjnwdsygwi]a[fjtu[nnnqhiccsieffrxrefddihjaydujweg]idgtqddxsuzncj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫r  → "th[otdwuiocizcdton[r " #aabe677b
+20 01101101101 000 | xcxdarsaxfnawfegjhuashonzaiercsadttngtxijsg[ziousdizg]hxnhzgaynq[]rswcgxciewgstcri ⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫x⌫t⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫x⌫x⌫⌫⌫⌫[⌫⌫j⌫⌫⌫⌫h⌫⌫o⌫⌫⌫⌫⌫⌫⌫ → "xcxdarsaxfnawfegjhuashonzaiercsad" #c0d68c34
+V0 01101010000 000 | gdxeadejdeysijd]ndfuoxa[qwqgeirndo[yqadydgsixxgerwaxqzonughjo[fq[]nddoiohtfsuqcnzergu ⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "gdxeadejdeysijd]ndfuoxa[qwqgeirndo[yqadydgsixxgerwaxqzonughjo[fq " #44f6cbe0
+10 11001000010 000 | cygusnqwjcaiywhysdrqhyoixq]fzgwnajrjjj[nehtgoyh ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫i⌫a⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "cygusnqwjcaiywhy " #7ffd57ad
+V1 01001001010 000 | ]wrqgsyd]znrdex[huaacoctirxzxd[jwauc[[ig ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "]wrqgsyd]znr" #c8ba6c9f
+V1 11101001101 000 | ego[qquhudwd[uf[[ezaqgntq[w[]iffrztst]j[jizuhjxxyzsdcnj]xgahwfnjuhnttayjraznarz ⌫⌫⌫⌫r⌫r⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫g⌫g⌫⌫f⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫e⌫⌫ → "ego[qquhudwd[uf[[ezaqgntq[w" #e329a736
+20 01000010010 000 | jajtytwsushuoxwuqaitigrfintutx]wwhtung]arwunhiraezyaqt⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫[⌫  → "jạtytwsushuoxwuqaitigrfintutx]wht " #1ec993b1
+20 01101010000 000 | uutxnrntgooj]ohq[hsauz[conhgyoqssorrnhxjfxgnidhnhz[ijnsaugqieatezotyiy]esinh  → "uutxnrntgooj]ohq[hsauz[conhgyoqssorrnhxjfxgnidhnhz[ínaugqieatezotyiy]esinh " #8f488965
+V0 00100101000 000 | whqnidrfhxgjqyaigsct]dzygfnngqsinwfcfqtrdnyndxnstygr[dqztut]towas]jhyjnztjcqtcxeygr]snot]ezotnjyi⌫⌫⌫⌫[⌫t⌫⌫⌫⌫⌫⌫⌫e⌫[⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫x⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫j  → "whqnidrfhxgjqyaigsct]dzygfnngqsinwfcfqtrdnyndxnstygr[dqj " #942770ac
+13 11101100000 000 | xucyrx[adijajhgjdaou]oqnxrghoynfxnz]fsdxuscry[xjhwdieugeny[igzwfrxea[xe]fj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫x⌫r⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫x⌫j → "xucyrx[adijajhgjdaou]oqnxrghoynfxnzj" #58b4de21
+T2 11010011110 000 | ayo]njsyt[citc[dnnuxjhqnoagch]iwcx]qrzq[cffjqjaaufgeniodicnnrzeojdztw]iyswu]]xiizraferjrretyd ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫s⌫⌫y⌫r⌫⌫ → "ayo]njsyt[citc[dnguxjhqnoagch]iwcx]qrzq[cffjqjaaufgeniodicngrzeojdztw]iyswu]]" #0560003b
+V2 01111001001 000 | w[fthsarxhxhw]rdaantr]cdjtjwxdeqjcfhgxagesncc]fgjjihghhreo[yqaoxuwrcu[saw]twyau ⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫s⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫i⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫e⌫⌫u⌫ → "w[fthsa" #15e6e2c9
+V0 10011000101 000 | jwzu]trjxfqfwxgnwr[xia]isxu[cswshdfzshnfcf ⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫ → "jwzu]trjxfqfwxgnwr[xia]isx" #98f60fb5
+T0 01001100010 000 | dzetcqxofi[go]q]atcead[[a[tdxixyfohhwytjyiatzna[n]eohoyguarn⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫z⌫⌫⌫⌫  → "dzetcqxofi[go]q]atcead[[a[tdxixyfohhwytj " #90cb1648
+13 01111001010 000 | oyyujerzjqfegdnhhoriictaogryzyetc[dugqquou[ere[[[fwceagejt[cincu[rfwtefhq]dcrh]d]thsctqwcqut  → "oyyujerzjqfegdnhhoriictaogryzyetc[dugquuou[ê\u{309}[[[fwceagejt[cincu[rfwtefhq]dcrh]d]thsctqwcqut " #0de5577a
+10 00001111010 000 | jauyruiqgqrcjeyhxn[uoddwzcagfriocdghjgjjg]dthfy[d ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫d⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "jảuyuiqgqrcjeyhxn" #75bed544
+10 10001000000 000 | jtgwnrcotshta]q]u]rufnzg]ojfnchzrg]curunxghjrq]eacwodi⌫q⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫s  → "jtgwnrcóthta]q]u]rung]onchrg]củunxghjs " #160ce49e
+V0 01000011001 000 | gfjgcfgnse[]hsndstzqrragnufqcsaixrawie[dr[]zqjhhteeadqejuqg[gutcd[qwnrzf[fdfi[gujjooureyy]cto⌫⌫⌫⌫⌫f⌫⌫⌫⌫r⌫e⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫e⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y → "gfjgcfgnse[]hsndstzqrragnufqcsy" #dd70a710
+T0 01001010111 000 | ufczygw[fyyztzutioyndqic[dtqsegsijruacjxce][a[qsaoxagifyna]ttqchhzgnay]znozxirn]gsyajequocj ⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫u⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ucygw[fyyztzutioyndqic[dtqsegsijruacjxce][a[qsaoxa " #8e81d80e
+24 01001000101 000 | tedowgfzxjsfedftxtztnt[dai]tcetcw[sjxirsoadifqezi ⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫y⌫⌫⌫⌫⌫⌫⌫[⌫ → "tedowgfzxjsfedft" #a8f42fec
+13 01100101000 000 | arjjcxzzu][goaayw[wh]rro]sjfewwhfziithqtrftn ⌫o⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫c⌫⌫z⌫o⌫⌫i⌫⌫⌫⌫q⌫i⌫f  → "ajcxzzu][goâyw[f " #4b3d449f
+20 01001011100 000 | eyo]aarwznoghgguoynexfgsgwizwwuhxfrj[ra] ⌫j⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫z⌫⌫j⌫⌫⌫w⌫⌫⌫i⌫⌫⌫  → "eyo] " #f91024d4
+20 01100010100 000 | urujnogcjquoqnrqsgndjqtyedsa[qxqdzdsaestgfefwretceqdhsfcnfue[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫r⌫⌫⌫⌫c⌫⌫⌫a⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫e⌫⌫⌫s⌫  → "ụunogcjquoqnrqsgn " #765b8485
+T0 01011010000 000 | odhjq]uoxizuyyh[wnducndroqqhotjuc[icctoci[hr]ujydgjcoterswohgdj]rjcaesdcfoe⌫⌫⌫⌫c⌫⌫⌫⌫⌫  → "odhjq]uoxizuyyh[wnducndroquhotjuc[ichtoci[hr]ujydgjcoterswohgdj]rjc " #d6d6b5b0
+24 11001100000 000 | thtjzsnqiecyqeiyuoonirfuzdxhjcjeugco]wsaqaxqhixydgxzcofjdwt[nquuggoxaeahcc ⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫z⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫f⌫⌫s⌫⌫⌫z⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c → "thtjzsnqiecyc" #99091560
+V0 01010100001 000 | sx[zhnqtnq]sdxgneytzrndorajyxnaqci]oeseorcagzt][wwzz ⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫w⌫h⌫⌫⌫⌫s⌫⌫⌫⌫y⌫⌫d⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫y⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫s⌫⌫⌫⌫  → "sx[zh " #7e795c5a
+V0 01100001000 000 | fgdzsaadzcjewe[cazoewuezxnyhsgiiqhjcd]caacqrqrrg]yc]gwtux ⌫⌫r⌫ → "fgdzsaadzcjewe[cazoewuezxnyhsgiiqhjcd]caacqrqrrg]yc]gwtu" #dd942996
+V3 00101010100 000 | z]yiwzdfdjdxoonfr]xeuihenq]uruno]f[iofhsishintqgrnia⌫⌫⌫⌫⌫i⌫⌫⌫⌫e⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫j⌫i⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫y⌫⌫⌫⌫  → " " #58831a7f
+20 00100001000 000 | xhhtxicirnxuotgehxs[]r]qccys]z]cdjoj]hrafagjiotcrudqffjzad[ttjt]inwdfjcwnwioggxit]drf]isioonqg]h⌫⌫o⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫ → "xhhtxicĩnuotgehxs[]r]qccý]z]cdjọ]hrầgjiotcrudqffjzad[ttjt]inw" #16ab6f25
+14 01000010010 000 | rwdiwcocgsjaxfrwqtfdoqy[aotandd]sxhwao]detcwqjccqun[]hgyh]iufdqu[tid⌫a⌫⌫⌫[⌫⌫⌫⌫⌫q⌫o⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "rwdiwcocgsjaxfrwqtfdoqy[aotanð]sxhwao]detcwqjccq" #7326f38c
+V2 01000000000 000 | t[dzi]gx[h]fzjwgfdjjxgascdyjwhyzsraxauxffhznfwsafw]nnafwy][dcicndy⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫f⌫⌫⌫s⌫⌫⌫⌫⌫[⌫⌫⌫⌫t⌫⌫⌫⌫q⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "t[dz " #9ead5ae5
+23 00110101000 000 | gaezdacntfhogqdaxqe[fggqeuzateqf[iqttcfacaa]o ⌫⌫⌫n⌫z⌫⌫⌫⌫⌫⌫⌫c⌫⌫o → "gaezdacntfhogqda\u{303}qe[fgiqeuzateqf[iqo" #ad814fb5
+T0 11100111100 000 | rwxycnewrdzxwdcsduhiheucw]oitheszgtfdfwnxdjnsohgzf]thsg[tchuqngieiyysctagnhaxgjrwruexyywu[n⌫⌫⌫s⌫r⌫⌫n⌫⌫o⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "rữycnewrdzxwdcsduhiheucw]oitheszgtfdfwnxdjnsohgzf]thsg[tchuqngieiyy " #4dcdc867
+V0 01000111110 000 | zzryystuqng[oxi]niz]xdxz]oseixcxgzefucte]zjt[awu[tzy]jzdjrwot]z]sjnwqrqhasawano[[⌫⌫g⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫]⌫⌫r  → "zzryystuqng[oxi]niz]xdxz]oseixcxgzefucte]zjt[awu[tzy]jzr " #6a1fbff7
+14 01001000100 000 | rirod]ginqxd]aotqwynnfg[g[wa[gqjzgysgqjgddgtojzqerquqy]w]w]oweytt]ushuydcwueua[[xq]z]qd ⌫⌫⌫⌫⌫⌫o⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫w⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "riÒod]ginqxd]aotqwynnfg[g[wa[gqjzgysgqjgðgtojzq " #48c5350e
+T0 01111000001 000 | agxshjenzqqjuussieagxoaugi[]sxosfnywn]qfzdzhrjcjqxjiigzcg]wfugufj[d ⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫j⌫⌫i⌫⌫⌫⌫⌫x⌫⌫  → " " #0f1d8555
+13 01011011010 000 | gw[odfzyayrufswnfixhw]xdjagcsd]wohyzwinicjfqsjxoyuwetg[hyjyetfuhx]docxxwwtjj⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫ → "gw[odfzyayrufswnfixhw]xdjagcsd]wohyzwinicjfqsjxoyuw" #65d71b3e
+T4 01101000010 000 | wohsaoefiyccq[jooyhccfustseifw[[jrgqqxt[d]ohhgnyizangrxx ⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫]⌫⌫a⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫f⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫  → " " #e38bbac7
+T3 01001100001 000 | dhgnyzzwoergdzhqhyiusydxjaodc[j]adjcnowhgrq]nafzdtgfqrsiy[nnqsoyttaqjjicqtesufocsanjw[iehrc ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫c⌫⌫⌫⌫⌫⌫f⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫ → "dhgnyzzwoergdzhqhyiusydxjaodc[j]adjcnowhgr" #6ad2cd97
+13 01010101000 000 | toydgnousoorth]gthiry[zdiqzhhcedjndeix]djysxzqcenstqtaqenhuejhfnhyf⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫]⌫⌫u⌫⌫⌫u⌫⌫⌫⌫y⌫⌫g⌫⌫⌫⌫y⌫a⌫⌫⌫y⌫⌫⌫⌫o⌫⌫g⌫r⌫⌫ → "toydgnousoorth]gthiry[zdiqzhhcedj" #2ce15fef
+20 01100101000 000 | ]xeqsdcxrarxjt]aqaqiwnztdaggfg]x[usxezdjq[dtncwhtttohnz]ssurgw]fzoaxqznx[jfgygr][qottqtzcjwghchfx ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫j⌫⌫⌫n⌫t⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "]xe " #f2a4823b
+23 00010110000 000 | jnoutczo]udgtdq[xungudcahwnhtswiixyzrfc ⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫n⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫  → "jnoutczo]ud " #7ddde3a3
+T0 01000011110 000 | fxzxsngxguhoaginaw]torxzrwayx[gc[z[erh[ugqornn]hiayhi][hjwq ⌫q⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "fxzxsngxguhoaginaw]torxzrwayx[gc[z[er " #cbc31c6d
+11 01011001100 000 | hcouw]j][ieefz]nsaojz]daqjdzdsqut[inonheehnjjxeesjyijjt ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫ → "hcouw]j][iª]nsaojz]daqjdzdsqut[inonheehnjj" #6b053272
+10 00001000100 000 | aefewwsndat[weoenghncydczgjaeasf[c[jstrxahcuf[j]x[asygeasjtzdrsg]t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫d  → "aềwwsndat[weoenghncydczgjaèa[c[jstrxad " #0b51a3cc
+T0 01100001001 000 | xuiowuwgjqhx]ztiwgz[eyfusaxterehe]esfay[ooy[ui]njeejjyruxscadtrcrft]wqsazcqxnjarhctxhdao]fetxry ⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫i⌫⌫t⌫⌫⌫i⌫r⌫⌫]⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫x⌫⌫r⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫g⌫⌫r⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫  → "xưiouwgjqhx " #e3bd2a3d
+10 01000001001 000 | tgozagiafwcueoixue]fujhf]nqhcujosqezqorr[hisgy[]z]ws]urihqujwddyxjennqe⌫⌫⌫⌫⌫y⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫n⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d  → "tgozagiafwcueoixue]fujhfd " #cbf22205
+V3 00101010001 000 | qcswxsedcgtddcunhdhuzxzrwwrxat]hnrtfrixj]dwzzoedqg[h[d[tenanjwtd⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫  → "qcswxsedcgtddcunhdhuzxzrwwrxat] " #e60d4926
+10 01010000101 000 | uaxzyqj[s[yogicacufuutci[]zintrnnd]hzixdi[zhjwjr[]qyhsogqrqtutsgxwx[fasywcgsgq[wyto ⌫⌫⌫a⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫  → "uayqj[s[yogicacufuutci[]zintrngd]hzixdi[zhjwjr[]qyhsogqrqtuts " #79ffde02
+21 00100010000 000 | cdwigc[[rzhut]zhfadszwjg[ygioeqarwf ⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫w⌫c⌫⌫⌫q⌫⌫w⌫⌫⌫⌫⌫⌫⌫  → "cdwigc[[rzhut] " #1a7861ba
+T0 00110100000 000 | euzqeehcganesftogjwwhx[qzunqwrohanarwyf[ncgczzdy[jrwiet]n ⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫u⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫w⌫⌫⌫⌫g⌫⌫⌫⌫⌫[⌫⌫w⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]  → "eu] " #ad5f5b49
+10 01101110101 000 | itqedxafgfxzyhntjtohisudfcgnqdsgii[twyjqq[wdrjwqyutzn[[i[qesdtoyj]xagwjnzijqjhyrcagtn⌫⌫c⌫ → "itqedxafgfxzyhntjtohisudfcgnqdsgii[twyjqq[wdrjwqyutzn[[i[qédtoyj]xặgnzijqjhyrcag" #029e47fa
+T0 01100100100 000 | wseyhifyufnrr]wyghowdiiigjyjogth]c]]gdnxoigjjsjqczuaxtdehfctwowonttqawdyeweishr[iwghtdwdroyw]qot ⌫⌫c⌫⌫⌫⌫c⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫]⌫f⌫⌫⌫s⌫⌫⌫⌫⌫⌫y⌫⌫⌫]⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫x⌫z⌫⌫a⌫e⌫⌫⌫⌫  → "ưeýhifyufnrr]wyghowdiiigjyjogth]c " #12da41d4
+10 01101101100 000 | synngidwhjjdxqfwyhyyasrgfxhztiqiuxfchjyxeguqqaqjgco]rdo[ciufeiixj⌫⌫⌫⌫  → "synngidwhjjdxqfwyhyyasrgfxhztiqiuxfchjyxeguqqaqjgco]rdo[ciufe " #65a447c7
+12 01101110000 000 | rtsozcyahfsi]udyujeeu][[wg[nueogj]yufyux]qj[]n[ohi]hcuufdgwgujyauneeszcje]qs[tuoxho[qrqif]csowrsjnc ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g → "rtsozcyahfsi]udyujeeu][[wg[nueogj]yuyøux]qj[]n[ohi]hcuufdgwgujyauneeszcje]qs[tug" #b92370ca
+V0 10001101000 000 | x[gfj[eeucnnzqqegfoqonzhyn]roujuony[dgfu]sfyx]r][adfhdchnfcuszoz[iet   → "x[gfj[eeucnnzqqegfoqonzhyn]roujuony[dgfu]sfyx]r][adfhdchnfcuszoz[iet  " #9c33285e
+T3 11001101000 000 | qfornqroennhay[uzzycfuigrytng[niqoaffa⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫e⌫⌫  → "qfornqroennhay " #4745c596
+20 01111100001 000 | nrdodj[[iq]wnrxrngh]wsc]fjqq[shwuydyquigu[sj[ot[qxasxuwhzwjaroitino]iefic[[hqxffrnueunt]rrrg[ ⌫⌫⌫n⌫⌫⌫n⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫i⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫n⌫⌫⌫⌫⌫w⌫⌫⌫⌫h⌫s⌫⌫⌫⌫ → "nrdodj[[iq]ửngih]ức]fjqu[shwuydyquigu[sj[o" #b590d8f4
+14 01010000001 000 | xdzgfgyn[fxdwhsht[wigu][tzjngno[wzgeqgyifi[jrwxtdgufaegugyy]udxao]tji[tjttsd[nngjce[wt⌫⌫⌫⌫q⌫⌫  → "xdzgfgyn[fxdwhsht[wigu][tzjngno[wzgeqgyifi[jrwxtdgufaegugyy]udxao]tji[tjthsd[ngiò " #268ac47e
+20 11101011000 000 | aoosntneustnqnhrdheteiueeq]cxajxu]rhwgsrzfrf]rgfh[znqnzq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫u⌫⌫⌫⌫⌫g → "aốntneustnqnhrdheteiueeq]cxajxu]g" #1ace274f
+13 00000110000 000 | ijjdoawcnecerjgzyujohxisixysyesajasrgusrtsea]ofuyezo]h[tuuuifjc[cxnnqeo]]eu]uqc]]ssa ⌫⌫⌫⌫d⌫⌫⌫⌫⌫j⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫n⌫⌫⌫⌫⌫⌫h⌫q⌫⌫⌫e⌫⌫⌫⌫s⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ijdoăcn " #f9420616
+T0 11111001001 000 | inujroqtruxfangh]jee[ia]risdgtaa ⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "inujroqtrux" #abc8ead8
+10 01001001010 000 | cyxdxfeiegfnsguxgizeeonixfe]sofarftd[asfuxhwgfeqw⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫x⌫⌫⌫⌫⌫⌫y⌫r⌫⌫⌫⌫c⌫r  → "r " #1cab9b77
+10 01100010000 000 | aygqqsgfeeqcayxfsedenyhzjfwjiq[at ⌫⌫⌫ → "aygqqsgfeeqcayxfsedenyhzjfwjiq[" #8a5dca2e
+V3 00001110000 000 | s]icjazeoaaewcyftgnuojwg]ircdgd[qieqq]yaxofziweuudfuygfwsr[]ujr⌫u⌫⌫g⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫q  → "s]icjazeoaaewcyftgnuojwg]ircdgd[qieqq]yaxofziwq " #4b9f5b3d
+V0 01111000000 000 | nofsq]g[xgjauufquy][isqgyid]cnqr[]qw]ogwaaxnwx][o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫n⌫⌫⌫ → "nofsq]g[xgja" #056484c1
+V3 00000110001 000 | cczshtjf[yxaftyh[qu[cwtrxyhiqdetrujow]hqox ⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫h⌫⌫u⌫⌫⌫⌫⌫⌫⌫w → "cczw" #3ef68d1f
+V0 01101001000 000 | n]fnfnfonqjhyrxqrffonudwrfhddozzujrsxgonxzsahr[[otfjee[uszddrqcydn]rzh ⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫n⌫h⌫d⌫f⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "n]fnfnfonqjhyrxqrffonud" #f8c6c881
+20 01101101000 000 | azhn]]toj][qnxwznjnxzwiyohdrynndt⌫[⌫⌫e⌫⌫⌫i⌫w⌫⌫⌫n → "azhn]]tọ][qnxwznjnxzwiyohdn" #a5db0faa
+10 01110110010 000 | jfjajqyf]ai]zwnra]iwuoayfxqr[e[oxgfjdrq[q[stzjzoasdcjwgigahhiti]hsreyaottisgydyu ⌫⌫⌫⌫⌫s⌫i⌫[⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫i⌫⌫⌫⌫  → "jfjajqyf]ai]zwnra]iwuoayfxqr[e[õgfjdrq[q[stzjzoas " #bef6512f
+20 01001100000 000 | rgjcen]axdad[rgnewjjjzjauycgrqthcruzoyqwxyqssxi[rufoxs[oicedyuwacee[ ⌫⌫d⌫⌫⌫⌫q⌫n⌫⌫⌫z⌫⌫i⌫⌫⌫⌫ → "rgjcen]ãdad[rgnewjjjzjauycgrqthcruzoyqwxyqssxi[ruó[oic" #1ebf9e73
+20 01101000001 000 | rr[ddfshoswnhcgsdtqrrei[xaigrdewnidxashzxuxsrdra[qnaoqwacqgtdds]fnfj⌫⌫⌫⌫⌫⌫q⌫⌫⌫g⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫c⌫⌫⌫⌫⌫f⌫⌫⌫a⌫w → "rr[đfshoswnhcgsdtqrw" #e26eb6b9
+V0 00111001000 000 | ]x]]ejcchowwdnxera[joi[ygafrsn ⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "]x]]ejchhowwdnxer" #1961cc6c
+V0 01011100001 000 | ujtneyyfg[wruotcrqrstzfxigsfqxenunfn]]xx]fedifaszwefafrrihdry[unxfn[fnwui]jrisnze[ssc ⌫u⌫c⌫t⌫⌫⌫⌫  → "ujtneyyfg[wruotcrqrstzfxigsfqxenunfn]]xx]fedifaszwefafrrihdry[unxfn[fnwui]jrisnze[ " #211d8439
+20 01001010001 000 | er][ujygashinnht]]erzgydowj]rqixnothheqwhorqtdhjcznsyquj]jeg ⌫⌫⌫⌫⌫⌫e⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫j  → "ẻ][uỵgashinnht]]egydoj " #5ff9039f
+23 11101000000 000 | rj[ayeqdjggsodaf[ihjutd]ittscxugfhcriycgfjw[]ienr]zjzcrf⌫⌫r⌫ → "rj[ayeqdjggsodaf[ihjutd]ittscxugfhcriycgfjw[]ie\u{309}n]zjzc" #4b3c86d0
+14 00111100000 000 | xg[xioixjxgrcjzhodoueijaxonynuwzy[oettgq]nsy]jyzutn[hceqx]qgzdo[uuznnsu[[diwxtdfsdsa]ndgszuu⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫w⌫⌫z⌫⌫]⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "xg[xioigrcjhodoueiaÞon" #b84556a3
+10 00001101000 000 | ]htg]reiwguyigixscfifoujdgdzhfqwhxsgowxnnz[[uegqg[hz[utfy]dwwhqwngzzynhwhgnngo]fjoj⌫⌫⌫⌫⌫ → "]htg]reiwguyigícfioudgdhfqwhxsgơnn[[uegqg[hz[utfy]dwwhqwngzzynhwhgnng" #1acbf562
+20 00001000100 000 | senyggz]rxhcqqjtuehdrunxu]qxgani]hjow]sqxhshw[ceea[itatj][ff]naqegrzscjyyadwjwfrxwd ⌫⌫⌫c⌫w⌫⌫r⌫⌫⌫z⌫⌫⌫⌫⌫c⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫y  → "senyggz]rxhcqqjtuehdrũnu]qxgani]hjơ]sqxhshw[cêa[y " #4e90b162
+20 01111010000 000 | f]rjctdozfjztnjecwewcygsuxtgjr[cnfww[og[idcqzdcydforxwgacw⌫⌫⌫⌫⌫⌫q⌫⌫r⌫⌫⌫ → "f]rjctdozfjztnjecwewcygsuxtgjr[cnfww[og[idcqzdcyd" #9c5e5086
+20 01100000101 000 | ranez]eawjsenxuiy[cnouy[q]a[hwacentozadfrdqnsuni]yeddj]wj]ejrdi[juoqffq]zz]ydj[eo[yin]assigheiwacia⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫  → "ranez]eawjsenxuiy[cnouy[q]a[h " #870266fb
+V0 01101100100 000 | jcatny]hyxqyfxgqyhh]ifoa]ue[yhqzjjnxnqhsn[hccnuctcgjgde] ⌫o⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫e⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫i⌫⌫⌫  → "jcatny] " #0260715f
+T0 00101000010 000 | nfafij]ctwooieicduis]x][qnrerfac[yrjx[iqy⌫⌫⌫⌫⌫⌫i⌫⌫⌫s⌫⌫  → "nfại]ctwôieicdúi]xươqn " #bc9f2d91
+V0 00111001110 000 | njuygggse]hiisishhanwuwf]etjiighuxxtg[iyoocohyydiyt][qjfzgtxhc[izhjw[rzuoor⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "njuygigse]hiisishhanwuwf]etjiighuxxtg[iyoocohyydiyt][qjfzgtxhc[iz" #02606a54
+20 01110101010 000 | ewftgt[gcuditwafwagjfeyotxrnioudshq]ifhanhyygcacgzus]dydtaeuuuziozqs]o[aatcuzitqqgxyrs] ⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫o⌫⌫  → "ewftgt[gcuditwafwagjfeyotxrnioudshq]ìhanhyygcacgzus]dydtaeuuuziozqs]o[ât " #3b99e1fe
+12 01101100011 000 | hxnearcftsrz[yoihwhn[oqaztd[erij ⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "hxnearcftsrz[yoihwhn[" #648e7cdc
+V3 00101010000 000 | zixsdzhuiiiert]htnezagnrf]cxtacugirt]xis]]y[yf]]iuicofghu]fixcwyfnhuqt⌫n⌫⌫⌫q⌫⌫⌫t⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫y⌫j⌫⌫⌫r⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫[⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫ → "zixsdzh" #d7b88f92
+10 01001000010 000 | getqudfixqjyxfje[ni]sjeh[[fgihniquouzdnqcqstjssodwxcjx[tig[gswu]dchiyrx]uegscasznyca[tdi⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫o⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫u⌫f⌫⌫⌫⌫q⌫⌫⌫⌫r⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫]⌫⌫⌫⌫⌫  → "getqudf " #33aac600
+T0 01000101010 000 | oyarczri]tq[zwz[ac]xzeewasodq[sqhceqchfctirfqshcx]xgfw]qjiz[fjocfuiqairfiwqfzcij]zqjxirnxj ⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "oyacri]tq[z " #7b42092e
+V0 01011110001 000 | xiagzcc]ohj[gzxocajxcxiftqsrasntxuchjsw[]uw]tqhs[sd ⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫  → "xiagzch]ohj[gzxocajxcxiftqsrasntxuchjsw[] " #96bb039f
+T0 10110000100 000 | dhxqz]iinzxxxxn]egssaefxseqhiuozuauhywzffccfztegnnyw]acy]wx]wdnwj[fwcgwa]jrej]xxzq]syfisgtqu ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫  → "dhxqz]iinzxxxxn]egssaếqhiuozuauhy " #029130ad
+V2 01000010010 000 | hdftoau[n[wcjrofedjdj]xaj]czyy[sdzxwqndhsucnogzecg]tdhzeq[anefncehawr ⌫⌫⌫⌫⌫⌫x⌫⌫h⌫⌫⌫y → "hdftoau[n[wcjrofedjdj]xaj]czyy[sdzxwqndhsucnogzecg]tdhzeq[aney" #632d2f9e
+V1 01101100001 000 | ]ee]tq]xuucfroosexzqeuyjjx[yhufrdfjawrcra[[zng[nudaxnoqwafsiizc[yncxrsw]ohzntc[jc[rsqixax[xgry⌫⌫x⌫x⌫⌫⌫⌫x⌫⌫e⌫⌫⌫⌫⌫⌫⌫ → "]ee]tq]xuucfroosexzqeuyjjx[yhufrdfjawrcra[[zng[nudaxnoqwafsiizc[yncxrsw]ohzntc[jc[" #8c2fc613
+T0 01111001000 000 | ]d]jofniiyhxthsrazhd[neu[y[ejuf ⌫z⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫h⌫⌫f⌫ → "]d]jofniiyhxthsraz" #6d1a2c20
+10 01001100000 000 | [jaqerysjsgqxqqwddwcwrdxsucweife]]fuwaruztarodacj]dhh[]nrfy]zja⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫t⌫⌫ → "[jaqerysjsgqxqqwđwcwrdxsucwe" #1b88caca
+T0 00101001100 000 | zoowjttdiaffn[qroeoddit[dgoxc]jtfxx[a⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫u⌫  → "zợttdiafn[qroeodd " #bddddace
+20 00010000101 000 | gwo]dgusohqnthdzeyhjyzeaec]t[chdzdstghodnonhycw][o]gxuhgshjdadqqwqxtezehyqo[ufjsxwyqt]iozrijet[]ia[⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "gưo]dguohqnthdeyhj " #98209775
+V4 11001100100 000 | ryrxgsquaynaj]z[[yx[cfuowtdwgyjyynznirdfaqjgtz⌫⌫⌫q⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫z⌫⌫⌫⌫i⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ryrxg " #cbe601e6
+10 10001010111 000 | d[[u]ecgycrxzraue[nytfyzexcgryyfo ⌫⌫[⌫⌫o⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "d[[u]ecgycrxzraue[n" #a0712a69
+T0 01101100000 000 | foyh]wcdejdiwaerdjcraxiroufiicsutfsrtafw⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫i⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫c⌫⌫⌫[⌫⌫⌫⌫  → "foyh]wcdejdiwaer " #aba3aa42
+10 01011000000 000 | xoz]fdiyizeaweuqocrtdwgucwytuc]nc]uuf]zh]zsaj⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "xoz]fdiyizeaweuqocrtd" #6a711ece
+10 01001011010 000 | zhi[nuzedu]qyqrcn[ocagixoqxr]icjngacyxgdwi⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫a⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #77d74bd5
+13 01100010010 000 | utuuugtiuquyeocddoia]shidd]hxiswwcxys[o[wqj]iuaordfrnqagdw ⌫⌫⌫⌫j⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫ → "utuuugtiuquyeocđoia]shidd]hxiswwcxys[" #43e072aa
+20 01001010000 000 | dtwugfsgthtryexggoarqnqqhdnexrhrxgtgyqjz ⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫h⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫c⌫n⌫w⌫⌫q⌫⌫ → "dtwugfsgthtryexggo" #8eb0586e
+T0 01001100110 000 | qrwzfayoh]y[ffiorhswtrgfxtnrctcwqa[qtc[jsdrtcd[hjduaj]hdodtysuifzcwexzwadtfhxzofu ⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫j⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qrwzfayoh]y[ffiorhswtrgfxtnrctcwqa[qtc[jsdrtcd[hjduaj]hdodt " #2b1dfe19
+T3 01101010100 000 | ]s[ronaactfj]gxogweofgtwuu]dearzuwac[exueweu]x[tyenjn⌫⌫  → "uô\u{309}naactfj]gxogweofgtwuu]dearzuwac[exueweu]x[tyen " #88225fad
+20 01001100001 000 | wjhntguijosctehdxows]jogxwtyxjtsfdssdynss]wnu[fidoz[]j[igos[nuaqdyu]jojqrffzdgjwzctrwhn⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫a → "ựhntguijosctehdxows]jogxwtyxjtsfdssdynss]ưnu[fidoz[]j[igos[nuaqdyu]jojqra" #42fa5bf0
+T0 10011000010 000 | xj[h[niezswu[nygxxqzggsegcdzzzedzu]ccsncfejtedaofjdgcqsjndxjyid[xyhthcrca]sqowrtr⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫y⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫  → "xj[h[niezswuớnygxxqzgiegcdzz " #667449dc
+23 01011000000 000 | jqctsiu]jquxngaeoarudxficqyjwfgoje ⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫u⌫e⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "jq " #85fa4205
+V3 01001111000 000 | gjsnfndwxjg[y[hswa[xyzgssqqeazcgzctwcfnqnsouufe ⌫⌫⌫a⌫x⌫⌫⌫⌫g⌫⌫⌫⌫h⌫y⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[ → "gjsnfndwxjg[y[hswa[xyzgssqqe[" #27936345
+V0 01001111101 000 | efdyynfsrnaz[[ia[[ijucatwrf]azc⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "efdyynfsrnaz[[ia[" #6ee9874f
+14 11101101000 000 | ]z[gfcdixiajgggnjwhcqxfdjsuzqnyr[uj[safe⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫i⌫⌫n⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫f⌫ → "]z[gfcdi" #6b742c09
+V4 00110000101 000 | qwhd]zsohurgawjzir[xhwgdgdaoqgwtnfa]nqqrdfxajiqnxidxco[zjaughcyrf]ijntdc[jzco[zgnhsiw]ceyx]jnu[]otd ⌫⌫]⌫c⌫⌫⌫⌫⌫⌫j⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫x⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫a⌫f⌫⌫i⌫⌫⌫ → "qwhd]zsohurgawjzir[xhwgdgdaoqgwtnfa]nqurdfxajiqnxidxco[zja" #b9f5c140
+20 01101000110 000 | hdzxyjnxotzgwccgdgwsfaodegzzrjxyyiixrgqcwqa]nzoxyiawxtyqufhzejd[][nqujohociwnqqjtaos⌫⌫e⌫⌫c⌫⌫g⌫⌫⌫s⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫c⌫⌫x → "hdzxyjnxotzgwccgdgwsfaodegzzrjxyyiixrgqcwqa]nzoxyiawxtyx" #01e41eea
+20 01101011100 000 | eerots]nujdhzsecjhyierzrcisg[][eusocsc⌫⌫⌫h⌫⌫⌫⌫⌫i⌫⌫⌫⌫  → "ếot] " #f3c8306c
+10 01100110111 000 | fdwjsf]uaxjgftfstwzwissrnx]jwrwqfdscaz[ft[]to]dnyrdtydygqurtcuxcrrotc]dhfoxefutsctqezacof ⌫⌫⌫⌫⌫h  → "fdwjsf]uàgtfstwzwissrnx]jwrwqfdscaz[ft[]to]dnyrdtydygqurtcuxcrrotc]dhfoxefutsctqezh " #4cb4207b
+T0 11001000011 000 | oei[nasfdz[uwqhfhuji[yenojs]ysofywxyquuqdncci]twgydtxxfdzgocccqd]wan[exau[gw[]zjfuqgrxxf⌫⌫⌫⌫⌫⌫⌫⌫  → "oei[nasfdz[uwqhfhuji[yenojs]ysofywxyquuqdncci]twgydtxxfdzgocccqd]wan[exau[gw[]zj " #f0373ee1
+20 00100101000 000 | rx[jdwahnwydh]srijxnzgire[ghwwd[so[naorfsdaw[suwjterjxtcfarxawgusjo[yuhweeyst]ednjoiy⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫ → "rx[jdwahnwy" #27a84547
+10 01010010000 000 | tdryr[jxy]eirarz[hzrzertydfojssrxinxcsyizc]ctygq]gw ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫j⌫⌫⌫⌫e⌫⌫⌫⌫  → "tdryr[jxy]eiarz[hzr " #04a9127a
+V3 00111011000 000 | ynih[atu]iyrsefjuwg]iefjtajrcioczxdciujxqzzjwfuz[wfdigqrtor[]yjqoaay]uiwi]rozxzudro]]z ⌫⌫j⌫⌫⌫⌫⌫z⌫x⌫⌫c⌫c⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫t⌫⌫s⌫⌫⌫⌫⌫y⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫w⌫[⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ynih[atu]iyrsefjuwg]iefjta" #72eae583
+V0 01100001010 000 | rsiwywqgzi[ungyto][ncf]anteo[a[x ⌫⌫⌫⌫u⌫g⌫⌫⌫[⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫  → "r " #a806d758
+V0 01100001100 000 | heyozcgxgynyjcyxygcxoqoxefueaawteuxzi]wrnrnenufztou]auancgsyu][jadzi]iodnjfq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫  → "heyozcgxgynyjcyxygcxoqoxefueaawteuxzi]wrnrnenufztou]auancgsyu " #fd70ce5e
+V0 01111111001 000 | wtwjztyyxen]cdaaojxewh]ess[odoewduofr]oehgggfdwwwycswoogetxxoyqs]atq]xc⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫z → "wtwjztyyxen]cdaaojxewh]ess[odoewduofr]z" #95e7bc4d
+T2 01111001000 000 | rdrjcfj]c[oozqrtsixuswoynsduhdq]cffwa[o[jfszytrcrufonfdht⌫⌫⌫⌫⌫u⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫x⌫j⌫⌫⌫[⌫⌫g⌫o⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫n⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫ → "rdrjcfj]c[oozqrt" #d60203c1
+T0 11001100101 000 | arnynnyqzuixow[]zgcxnn[ffqts[[rinthsfnnfjiosyfa]scewhgzndrg⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫i⌫a⌫⌫⌫  → " " #642f9b05
+23 11000110000 000 | ruf[oqq]]urwie]itwxawjhy[ouoawt[xwcqqgiecrjyoragrfrqwxyxw ⌫⌫  → "ru\u{300}[oqq]]ư\u{309}ie]itwxawjhy[ouoawt[xưcqqgiecrjyoragrfrqwxyx " #18bfe294
+V0 01001101000 000 | gyaxwox]fqjgcuye]asrohecsajw]szju ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫o⌫⌫⌫⌫⌫n⌫⌫⌫⌫  → " " #6747e48f
+V0 00101100000 000 | zqarzwgshdaqsnzgacac]rtaxafzacjqhnidgexiagyird]djwydyegw⌫⌫⌫a⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫s⌫⌫⌫⌫⌫⌫j  → "zqarzwgshdj " #4184dcf9
+V1 01100100010 000 | ]ehsahtiywawceqdhdfw[q[xnjq[wjunitscr[yzwzeadfowhwqnd[qtxwjfyenwie ⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #947d6b71
+V0 00110001010 000 | huwdoxw]gwaoytgyudowyjtohretnogg[znhhidxhhihooiewhhqcqc ⌫⌫z⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫f⌫ → "huwdoxw]gwaoytgyudowyjtohretnogi[znhhid" #b6b87a0c
+23 01101010100 000 | suajagydre]wdfhchnad[fcwtjtgg[xjae[xdqcsy[ia⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫  → "suâ\u{323}gydre]ưdfhchnad[fcwtjtgg " #d22eb23f
+10 01001100010 000 | j[gt[izataraxhzqnwruesxsj]x[zwxcgon]acafrd[rzgadqnydw]heq ⌫⌫⌫⌫n⌫⌫⌫u⌫⌫⌫o⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫i⌫⌫⌫⌫⌫⌫ → "j[gt[izataraxhzqnwruesxsj]x[zwxcgo" #a3ec2328
+T3 01001000010 000 | jsesaug[yyg]]hiejgs]snhjfyhgqsotceignow]axhizo]xuzhrf]hjwxiudfscujgid[]uihfhszxg]d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫d⌫⌫⌫⌫⌫ → "jsesaug[yyg]]hiejgs]snhjfyhgqsotceignow]axhizo]xuzhrf]hj" #be1ed238
+24 01000110101 000 | c]s[rxjciyirnfgzhytsgax]wwjedghjetd]gdawrz ⌫⌫⌫r⌫⌫]⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫u → "c]s[rxjciyirnfgzhytsgaxu" #1eaef4ee
+20 01001110010 000 | wncszwcwxuyyxixitjxryccqfcqs[ssseairwjnfd]eets[e]trtg ⌫⌫⌫⌫⌫⌫⌫y⌫d⌫⌫h⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫n⌫⌫⌫n  → "ưncszwcwxuyyxixitjxryccqfcqs[sssn " #3ed95fa3
+10 10000010100 000 | fus[cscxidujfhzeotroyjitahhh]cdrco[z ⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫h⌫  → "fú[cscxiduh " #ed7dab9e
+22 11001110001 000 | c[qtqdxgnxgsqjrudjfwrxydifujd[iynohc]ugugzsznzrxcgrisg]oghgfzfutdxfxasuddgruttjfoqrwhuc  → "c[qtqdxgnxgsqjrudjfwrxydifujd[iynohc]ugugzsznzrxcgrisg]oghgfzfutdxfxasuddgruttjfoqrwhuc " #5b4bdd36
+21 01000010100 000 | xqdzaydfixoctoszwcczfaq[cugzigrhrtdxtre ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫h⌫⌫g  → "xqdzaydfig " #29d48933
+20 01111000100 000 | wjdegtefsnhzqhqcx]whyxwcscxywsq]utwetxtsuysdxiutgouef⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫  → "ựdegtefsnhzqhqcx]ưhyxwcscxywsq]ưt " #b084bf1a
+V2 01110000000 000 | w[rjcaasqcwnahhqdaff]sadywsxeesoitq[txjczz⌫⌫  → "w[rjcaasqcwnahhqdaff]sadywsxeesoitq[txjc " #7602ea46
+T1 11100011010 000 | ]tzfxdggtqsqtizhunzgfasr[jjnjxwfjazzer]fdufjgdoefws ⌫⌫⌫⌫⌫⌫ → "\u{ad}tzfxdggtqsqtizhunzgfasr[jjnjxwfjazzer]fdufjgd" #0e42d825
+20 10101000101 000 | jaana[azqsoqjeujt]aeijdss[osdxg[ttxo]htt]fjziynzzdatnsiwy]qezcihouus ⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫d  → "jana[azqsoqjẹut]aeịdss[ódxg[ttxo]htt]fjzid " #850b7919
+20 00101000000 000 | teensgjshczd]sacjntnhwcdjgaqtoz[urdrwcc[ejzuhxocfywqsaqiudcwsfdyd]trisgw]zhsjnfjni[o⌫⌫y⌫⌫⌫⌫⌫⌫t⌫i⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫x⌫[⌫⌫⌫⌫y⌫⌫⌫⌫o⌫⌫[⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫a⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫h⌫⌫⌫ → "t" #ea164193
+20 01001001011 000 | zzoqtqdhzzdh[awqqnus[ott]ogagueduny[acai⌫⌫⌫ → "zzoqtqdhzzdh[ăqqnus[ott]ogagueduny[" #c538c80f
+T4 11101000011 000 | zrxuhecdxnsenou[inc]sijgnos[frjjq]s]ct[djsu ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "zrxuhecdx " #0fa8a419
+21 01111000101 000 | eeeocngwor[uwyzdurtyxyu[]fdyxcefnj]cixhanranxrc⌫⌫⌫⌫⌫h⌫o⌫x⌫⌫n⌫⌫⌫⌫x⌫[⌫⌫t⌫⌫⌫⌫z⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫q⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "eeoc" #9d9b2ba0
+23 11010010000 000 | [rnrsjieg[dzixsusfagczrytqeodugxxwah[qtdrjthea]zatdjhtuwahnh⌫⌫z⌫⌫t⌫⌫⌫⌫h⌫⌫⌫⌫⌫a⌫  → "[rnrsjieg[dzixsusfagczrytqeodugxxwah[qtdrjthea]zat " #5a3e69ca
+V0 00011000000 000 | gwc]xhzzsyugadq]uaxg[ecs[iohzoa ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫ → "gwc]xhzzsyugadq]uax" #aa3a96e0
+V2 11101001110 000 | czq[qhseuqoxyufrxqc[jywtdtsxueuogze[nj[wcq[cwjzzfzwghjtxe]cjsjts[oahi⌫⌫t⌫⌫⌫⌫s⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[ → "czq[qhseuqox[" #b9e55426
+V0 01000001100 000 | yjsey[tizqqosgwjhtjgwntoecuxufwsdx]ghjerxisqratqhiafrjcaiajxah]dfcawudgw⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫a⌫⌫e⌫⌫r⌫⌫⌫r⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫q⌫⌫⌫⌫a⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫ → "yjsey[tizqqosgwjhtjgwntoecuxufwsd" #2c4a2b54
+20 01001110010 000 | fni]gshtzt[j[hhtretxaaxrjednohycugrzwrwhhcxrwd[td]]n]rh[[]inx ⌫⌫t⌫⌫⌫⌫⌫⌫⌫g⌫y → "fni]gshtzt[j[hhtretxaaxrjednohycugrzwrwhhcxrwd[td]]n]y" #33addbc5
+T3 01101000000 000 | jtyxfrdzzfnyydhgerchtjwsg]xsg]fitnyt[eiynniignteu]xcnrirooirnrr[njwnc[wgejya]uogetunzczs[[feg[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫t⌫⌫⌫⌫w⌫e⌫e⌫⌫q → "jtyxfrdzzfnyydhgerchtjwsg]xsg]fitnyt[eiynniignteu]xcnrirooirnrr[njwq" #0736347e
+10 01011000000 000 | ]igw[duzdcdxyouzaj]nx]enhyqahiaqeeraaez ⌫⌫  → "]igw[duzdcdxyouzaj]nx]enhyqahiaqeeraae " #cb8dadf6
+20 01100010001 000 | eqcxeaqingdrxt[q[ezyaojifczxa]guz[qen]gc]cdawfj[eiiqeidydgzye ⌫x⌫⌫⌫⌫⌫q⌫  → "eqcxeaqingdrxt[q[ezyaojifczxa]guz[qen]gc]cdawfj[eiiqeidyd " #0f63ad23
+10 01101000001 000 | jytidqir[rgxttqzyshtgznreweojitoqizxttqgoiyrayx[[eun ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫z⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫  → "jytidqir[rgxttqzyshtg " #c97bd619
+12 01000100000 000 | rzdzuyxcggystrcugiq]cefzgifoaqsx]txx[qhnnfxrj]audzfwfognj]faaa]jjj][r]jostwgqdyigayxqnrzw ⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫h⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫h⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c → "rzdzuc" #d1f5caea
+V0 01011110001 000 | haryh[iefiwefhcrswodxfdynndxniyzsdzds⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫]⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫t⌫  → "haryh[iefiwefhcrs " #a63b3026
+10 01110001010 000 | [tda]uniz[]wyuhx]adxuwggjnw[ia]gjcq⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫h⌫w⌫f⌫⌫⌫⌫⌫ → "[tda]uniz[]wyuhx]a" #e7c6951b
+10 11101000000 000 | tazwfujqyzoetjxwrjjx]eftwqgahxseyoewthazont[tezfjr]s[qhuwiz[fntfdrdcuurygje]qfjiiiyfcaqswd ⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫t⌫q⌫⌫⌫⌫n⌫⌫⌫e⌫t⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫w⌫a⌫⌫z⌫⌫⌫⌫u⌫⌫h⌫⌫w⌫q⌫⌫]⌫⌫g⌫x⌫⌫⌫w⌫y⌫⌫⌫⌫o⌫w⌫⌫⌫h⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u  → "tazwfujqyzoetjxwrjju " #e26e1f2e
+13 01001011100 000 | xrwt]jac]utoygudw[xwzdqjoeecgzdxa[xiuch]yc][x[zujj]aywoiioa ⌫g⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫z⌫⌫ → "xrwt]jac]utoygudw[xwzdqjoeecgzdxa[xiuch]yc][x[z" #afb3172a
+20 00100000000 000 | [eqzttyjwhthieatfcthoywtiadcxezqcdsiaxo]]h]gcnqotdd⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫[⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫r⌫⌫x⌫⌫⌫⌫⌫e⌫⌫⌫⌫s⌫⌫⌫⌫⌫t⌫⌫⌫x⌫⌫q⌫⌫y⌫⌫⌫⌫ → "[eq" #6ed5263a
+V0 01100011000 000 | gcreqeogjxsn]wchezudtyasiy]dadtqsgdjacihrgcd[][y[raut[iosq[zsczno ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "gcreqeogjxsn]wchezudtyasiy]dadtqsgdjacihr" #b781bdd4
+10 01000000111 000 | wnjrthn[]dnzsqfchn[jjufhcou[do⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫x⌫⌫⌫i⌫⌫⌫⌫n⌫⌫⌫⌫⌫  → "wnjrthn[]dn " #c364b3b5
+20 01001110000 000 | jhznxnrwjdzctwcqu][uwcoxiezuaj⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫u⌫y⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫  → " " #0443e119
+T0 01101001100 000 | fs[ygaaa]dddsotoxseaaqehjhrjtcqurrqfsriochdwqwffxztntfoguwfsc⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫  → "fs[ygaaa]ddsotoxseaaqehj " #9d6f73a1
+T0 01101111100 000 | zsf[wz[yj[jyasdoxenewh]oxnrfu[echzrcttrahxrnenriwzitreietqg[eroz]rsnr[ ⌫⌫[⌫⌫⌫h⌫⌫a⌫⌫x⌫f⌫⌫⌫e⌫⌫d⌫⌫⌫u⌫⌫r⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫f⌫⌫⌫o⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫t⌫⌫  → "zsf[wz[yj[jyasdoxene " #b9ea0caa
+T0 01011110000 000 | awiuesfassqhiescwjhfqdtui]cjjduiazxzw[hqtxxu]cutcc]artxxotize[[x[iqrurfwhtfocwn]fncy[eaxayrdqgqnn ⌫⌫⌫ → "ăiuesfassqhiescwjhfqdtui]cjjduiazxzw[hqtxxu]cutch]artxxotize[[x[iqrurfwhtfocwn]fncy[eaxayrdqgq" #39e2cbad
+V0 01111100100 000 | fgd]snsrf[cxi[go]nju[cwtwosszsoe]wefyrsgxu[agzjqanffi]wsjitzy⌫⌫⌫⌫ → "fgd]snsrf[cxi[go]nju[cwtwosszsoe]wefyrsgxu[agzjqanffi]wsj" #dafb0050
+12 01011000100 000 | yncahwxhhyjxcunqyoywowoe]doscdtayxegojcfhru[cuifqhhtx[tdxyzxtwnirzxgucfez]uc]]ayqdn[htizh ⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫u⌫⌫⌫u⌫⌫c⌫⌫⌫⌫⌫⌫⌫  → "yncahwxhhyjxcunqyoy " #43da916e
+20 00111011101 000 | carsujutanrywjwgj]cgsyyfgjwyyo[gwzzu]]egtu⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫  → "caụutảnywjwgj]cgsyyfgjwyyo " #f359ea50
+23 01011100000 000 | cq]hnqddctrrgtwysjxfnwn]xwfrgqst]ynaruxif[uxrrttwihuennifzfr[caj]s ⌫⌫⌫⌫⌫j⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → " " #d57f9346
+20 01100100011 000 | jshfader[ugstiyscyffrxnft[rurxjigc]gqygjrxiqjxqcytszrrnxjraxwnscsnfirina[wqtnzzsjy]szcrqdh ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "jshfader[úgtiyscyffrxnft[rụigc]gqyg" #6f33a74d
+20 01000110000 000 | tj]h]nx[tat][fcgfxexoorsfocfeewyrneetiejtwuwehgdrxzxgse⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫h → "tj]h]nx[tat][fcgfxexoorsfocfeewyrneetiejtwuweh" #7db57f20
+20 01001001001 000 | jgawygooyrqghznhhuehxacurgoysf]nj]oig]fexnwxhfaxinnhu[jxwiacnnzwcqy[q]fwzjredttdhtir[hf[dcsg]d[yj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫q⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫  → "jgawygooyrq " #19334db5
+V4 01011011000 000 | is[]atgfx][aoy[gaxh][niesqezhseze]xts ⌫⌫g⌫⌫⌫⌫z⌫z⌫⌫⌫x⌫⌫⌫⌫j⌫⌫s⌫ → "is[]atgfx][aoy[gaxh][niesqe" #0646993c
+T0 01001100000 000 | zgdnftfqa[zdwno[sag]ga[odn[iieoytitccjuzocfc[cwu[nsqashortshrhefcufacnehgwhjyonhcs⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫c⌫[⌫⌫⌫⌫⌫j⌫i⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫i⌫⌫f⌫⌫⌫⌫⌫i⌫⌫⌫n⌫⌫i⌫⌫⌫⌫⌫⌫c⌫⌫t⌫⌫d⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫s  → "zgdnftfqa[zdwno[sag]ga[os " #a3310040
+V4 00111111010 000 | scgzhdihtniraxzwdqqawudttqcexayrwidgjsqfyzix[yt⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫  → "scgzhdihtnir " #2c03b0f9
+10 00111010001 000 | sf]anxuz][qsyqza[wjduetsrqzd[qyqy[icoyuqqydzjzyoxfwaiosf[t[yezdj⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫t⌫⌫⌫[⌫⌫⌫e⌫o⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫u⌫⌫⌫s⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "sf]ãn " #ab70019c
+20 01001000111 000 | wj[sfrtd]wwawqyu[fnn[rjd]xdczohrzfnahzunzeuoq[rtz⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫g⌫o⌫⌫d⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫  → "ự[sfrtd] " #4d6d6360
+22 00011011000 000 | zxcsdntydiatiyfa]ccrnnsy[asyeugier[fi]sigresatguaygiadf]ig]hajwux⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫x⌫⌫a⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫s⌫  → "z " #9e27c7de
+20 01000011001 000 | xetjnhaetchtxnngojxrtdwxq]qseqhgeurtt]cifuctasray ⌫⌫e⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫w⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫e⌫⌫x⌫⌫⌫⌫⌫  → "xẹ " #757366a6
+20 01101011000 000 | qdtonhoexey]dz]dtycnwdfqy[y]wreco[syzwqujyeywcqgfcjxx[hiiqeqrfxyrotwe]uiynqsixj⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫q⌫⌫[⌫x⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫o⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫c⌫ → "qdtonhoexey]dz]dtyc" #cf1abcdb
+20 01101001000 000 | wjyfeqeuysjwc[osr]turoiqgrjgztnjqwtastr]qyiedqiwwisnrse]hdosrfsfzwyfusjawo[zarejhxgweqfx[⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫g⌫⌫⌫⌫⌫  → "ưyèqeuysjwc[ỏ]tuỏiqgrjgztnjqwtastr]qyiedqiwwisnrse]hdosrfsfzwyfusjawo[z " #307b3ebd
+14 00101100000 000 | rjaj]nestqxwfagztqg]sweoihxxsxjfwsuizytjoratceqjznrwqyh[xojrffztqhqfdytwoh[o]foo]thewoofse⌫⌫⌫⌫⌫r⌫[⌫j⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫]⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫x⌫ → "rjaò]neìtqxwfagzt" #24935b6a
+12 01101111000 000 | gesewynntyqifynqjeogdzco]zx]xcxaqwnhexewwygrjafwu]urcnuzsafjjrjaojyqqqao]y]a]qjy]cuwe[ro[aangrjizf⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫a⌫⌫⌫⌫f⌫⌫y⌫  → " " #f702992e
+V0 01101100100 000 | ofjach[aguwj][td[chiwzsdcxfstunh[ytdzqnzhewnqcdzhdjdwe]hhar⌫⌫⌫]⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫w⌫a⌫⌫z⌫⌫⌫z⌫⌫⌫⌫⌫⌫ → "ofjach[aguwj][td[chiwzs" #f71d96f2
+10 00101100010 000 | tyaogq]s]jiugdaqzew[ytsaz]t[g]choijh[]zodftgzyajyz]yefungscoayfi⌫x⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫g⌫⌫⌫⌫g⌫g⌫⌫⌫n⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫  → "tyao " #140bc941
+10 01001000100 000 | fewtrwtzdi]cfcadgfaqhuuzxjrigg[i ⌫q⌫⌫⌫⌫z⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫ → "fewtrwtzdi]cfcadgfaqh" #c2296bcf
+20 00011100000 000 | jhcondetjeafs]ctnxeoeuxqrrhsdsonuqezrnzgof]iq[]dyncthjzrc]]toz]c]aigjtqghr ⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫[⌫⌫q⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫q⌫⌫⌫n⌫n⌫x⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫g⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫  → "jhcondệ " #e48ca66e
+20 01101001011 000 | o[g]xs[fgjdhwz][ciyxryacqucqygjnhtfqhqfuxuz[dz[wxodu[nduadde[t[qyn[t⌫i⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "o[g]xs[fgjdhwz][ciyyảcqucqygjnhtfqhqfuxuz[dz[ " #9db02a21
+V0 01001101100 000 | wo[szzhx]nc[hcyrquyxwt[nruuzrtra[iz[xn]q]udffejcfgduqqcg[duzqga[hjfxoagc[ogyfasnzfxg]y ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫f⌫⌫f⌫a⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫t⌫g⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫ → "wo[szzhx]nc[hcyrquyxwt" #fdbe9d4b
+T0 01100100001 000 | [tgchjqencxef[ejttrgeyuqasojewwtho[ejazrdddhx[ucose[h ⌫⌫⌫o⌫]⌫⌫⌫⌫⌫t⌫⌫]⌫h⌫⌫⌫⌫t⌫⌫⌫⌫⌫g⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ơtgchjq" #da11ccbb
+V2 11101000000 000 | [ehnwoodoogiuianzdzqe]]]ftyfzwc]fhh]qi]uytntgary[yct]xtdfazxriuf ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫ → "[ehnwoodoogiuianzdzqe]]]ftyfzwc]fh" #178da8ba
+T2 01101000101 000 | xxywrnrsqo]cy]wusgcnwqdcwdngdt[jtzeiuizrr[atiq]r[zwjaj]rcfzft[ws[iyx⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫c⌫⌫⌫d⌫n⌫s⌫⌫r⌫ → "xxywrnrsqo]cy]wusgcnwqdcwdngdt[jtzeiuizrr[atiq]r[zwja" #a99ff264
+23 01100001011 000 | tf[usy[dwqzcocudehtdaguw]xjjshcuhxdxtjqhngy ⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫w⌫⌫h⌫⌫a⌫⌫⌫⌫x⌫q⌫⌫⌫⌫⌫⌫⌫⌫ → "" #ee67122a
+12 11111011000 000 | xt[chdfr[jeyjwrsnaochhdggaqxgtaqyosqjddgxgjxntitidoyzijsafasgxwxfcoedaguzd]igi ⌫⌫⌫o⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫n⌫⌫⌫⌫⌫q⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫q⌫e⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫f⌫d⌫⌫r⌫⌫⌫f⌫⌫ → "xt[chdfr[jeyjwrsn" #7f4443bd
+21 01110110000 000 | wrszcufeii[ywttan[tstdyc[dnafn ⌫⌫⌫⌫⌫]⌫⌫y⌫  → "\u{ad}cufeii[ywthan[tstdyc[ " #077e6a05
+10 00010100011 000 | esigutqsewdsarqtsd[ozdagdctn]nwu[hh]cwyzxxfqxjfaxcgcqutgqfyizoruy[oyq]riisysyozgwfygrgwrrasuyq ⌫⌫ → "éigutqsewdsảqtsd[ozđagctn]nwu[hh]cwyzxxfqxjfãcgcqutgqfyizoủy[oyq]riisyyogwfygrgwrraúy" #a5bf1014
+V1 01100000000 000 | duqooicqatoogaxqrzfgghnh[[scuahystygsshno[as[gah ⌫⌫⌫⌫⌫r⌫⌫g⌫⌫g⌫⌫⌫d⌫⌫s⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫o⌫⌫⌫⌫d⌫d⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫g⌫⌫⌫⌫ → "duqoo" #893a33b3
+T1 01110000010 000 | tiaxchidx]enxy[acwwzo[qodf]iieetyrnezwqn[wtqxtoafxsco[zudch⌫⌫[⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "tÜachidx]enxy[acwwzo[qodf]iie" #40a086c3
+10 01001011001 000 | frjhuiegxeifqjwot]eg]riefqrweeuy][dtzncstxugtwrnijgqdjgzuxeqoy[ei[w[ugtqje[n]syuxwwdzfe[exq] ⌫⌫⌫⌫⌫⌫⌫  → "frjhuiegxeifqjwot]eg]rìeqrweeuy][dtzncstxugtwrnijgqdjgzuxeqoy[ei[w[ugtqje[n]syuwwd " #4658ac67
+V2 01010000000 000 | ndyjrqn[hyg[azrtn]norjcy[zduouatwnje[qh ⌫⌫u⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫z → "ndyjrqn[hyg[azrtn]norz" #f5879765
+10 01100001001 000 | jijs]zcixayg[ntyxhfquwcgxoryxnaz[zrndoxwjowfjx]i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫ → "jijs]zcixayg" #e5ca582e
+23 01000001100 000 | wtfidihcugd]estjzcwdroqefnnqhtxcdfaq]gq]w[cw[j[fyiuiyiytn[chejaaqxf]xugd[fw ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫  → "ưtfidihcugd]etcwdroqefnnqhtxcdfaq]gq]ư[cư[ " #9fba844e
+20 01101110100 000 | yd]rcddqiyydgjziqnwazr]zrnjncaogrycnuqzfd]wnsxhny]eqxjxzfdut ⌫c⌫⌫⌫s⌫y⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "yd]rcđqiyydgjziqnwazr]zrnjncaogry" #35ca831a
+T0 01001110000 000 | zqcjgxdsetgixijyqdhrtjoouxqzyfqiicoifogzuceyw]gfo[oxawtrfyzj[ruzuuoozzf]joiuhuqd ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "zqcjgxdsetgixijyqdhrtjoouxqzyfqiicoifogzuceyw]gfo[oxawtrfyzj[ruzu " #8a1c2e26
+20 01001001000 000 | ctyaox[y[hjhiai[drjqyyrij[nsifqrcrj[xxzwex[sceq⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫u⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫g⌫⌫d⌫⌫⌫⌫⌫ → "ctyaox[y[" #8b458f4f
+20 01001000100 000 | jrxanuohishxixfixqsrreuszggcfsuf⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫w⌫⌫⌫o⌫ → "jrxanuohishx" #b51a7b27
+10 01001100011 000 | uyduaanadwtsiwzot[n]assizizutyywaygg]chqfoyngyn[gduqha ⌫⌫d⌫[⌫t⌫] → "uyduaanadwtsiwzot[n]asizizutyywaygg]chqfoyngyn[gduqh]" #9319826f
+24 10111110000 000 | tfdttjzthgdqrcgatchwynrainqfz]x[ooyiuioseu⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫w⌫y  → "tfdthjzthgdqrcgatchwynrainqfzy " #32094b65
+T0 01011001000 000 | ]otzr]tdan]qu]haatdxssjyatznocraf[gayxrc[ytyuzieq]eyy[xnchtswezaxzrgydn[czjxg]qdcwadd]iyorrcdhq⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫z⌫⌫⌫⌫⌫⌫⌫⌫o⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫i⌫⌫⌫⌫⌫]⌫⌫⌫[⌫⌫⌫ → "ươtzr]tdan]qu]haatdxssjyatznocraf[gayxr" #a720c4eb
+V3 00100010100 000 | [e[ctqxnc]xedqucurtysjeiusuioocifo]qfanswonxqyyoeoftudhxuoxegcq]njsqsjw]nat]qojzqnrzt ⌫⌫f⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫ → "[e[ctqxnc]xedqucurtysjeiusuioocifo]qfanswonxqyyoe" #e676f46c
+23 01101011100 000 | uurrd[[jqqcqrwiwaw]uswa[xcsxofarqnfjeze⌫⌫⌫⌫⌫⌫s⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫s⌫⌫e⌫⌫⌫⌫⌫⌫[⌫ → "" #b6968a59
+T0 01001010000 000 | xcgozidqgzdehd[]cwycguudrtxiijtodorrdcsffooxaqdhcdchgdfxnqaxejy[ginatcurdawygnqdg[e]scnnd[wcxu⌫s⌫r⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u → "xcgozidqgzdehd[]cwycguudrtxiijtodu" #15d23732
+10 00101110000 000 | go]duhg[neixfxigeirxu[hntgcwwgcwjfnywhze ⌫⌫⌫⌫⌫  → "go]duhg[neiĩgeiũ[hntgcwwgcwjfny " #fd2e4482
+14 00100011000 000 | scrcxnqjhqdodd]gtauj[axnzeytx]j]chcxcqsz[twn[qnohhzhtys]crgrfi[x]frzu]ychexxq[f[fafw[wqsquafocz⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫h⌫⌫⌫⌫h⌫y⌫⌫r⌫x⌫⌫⌫⌫⌫⌫x⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q  → "scrcxnqjhqdod]gtaòu[aneytx]j]chcxcqsz[twn[qnohhzhtyì]crgrfq " #d82d6766
+24 01000010000 000 | xniraofdy[qtsoco[xfenteej]addz]z]w]ygrhhajhaejjtzhxdxsuc]xntgasudwwsxjndaeocf ⌫⌫  → "xniraofdy[qtsoco[xfenteej]addz]z]ý]ygrhhajhaejjtzhxdxsuc]xntgasudwwsxjndaeoc " #094ccfdf
+T0 01011011100 000 | cexzdduggxyhy[wnuaiyxdgyfoyjrwx]gyeocayxws[g]deft[scswcwyoic]u[efjaisjgzdyhjce]wsg⌫⌫⌫  → "ceddugixyhy[wnuaiyxdgyfoyjrwx]gyeocayxws[g]deft[scswcwyoic]u[efjaisjgzdyhjce] " #822d12bb
+20 01011010100 000 | cdysyyc][eynuoddiwzaafdgyhrcoxaeayzju[ziifenygiidtgzgqfawfid[yugqanwot] ⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫ → "cdysyyc][eynuoddiwzaafdg" #a4e7341a
+V3 01001010000 000 | zaawoi]x[z]uayta[guxhaoctifrzcncqrnoehaeaxhgqtezt]i ⌫⌫⌫⌫⌫⌫⌫y⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "zaawoi]x[z]u " #5d3b7b9f
+10 00000011000 000 | adtujzecnwfhxygxqniwy[nohiq]]who]wuuhinesfxiig[uscsqogewoeyjnthwdixjjga]] ⌫x⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫ → "adtuecnwfhxyg" #ab5fb497
+T3 01111010101 000 | xqc[tqtwaotxfxeyfencq[wooxszr]qn⌫t⌫⌫⌫⌫⌫⌫⌫⌫  → "xqc[tqtwaotxfxeyfencq[wo " #2c19e972
+T0 00011010000 000 | gsezj[uhydq[zaojdhgeowt]]nno]sofhefiw[dxonj⌫⌫⌫⌫⌫x⌫y⌫⌫⌫⌫⌫⌫  → "gsezj[uhydq[zạodhgeowt]]ngo]sof " #ebb1aa30
+20 11101100001 000 | g[xjozddegjnei]ainwcfiayhzitttznezz[tgxgta]hydfzqd]zhzg]gsnfirc]]]agnacyr ⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫n⌫⌫⌫  → "g[xjozđegjnei]ainwcfiayhzitttznezz[tgxgta]hydfzqd]zhzg]g " #e8d8d891
+10 01101000000 000 | fintzxs[]noqdzszfnxzxediz[roaa[agrdzr]yjunqqucuqi]wgxuytnnzcije⌫⌫d⌫w⌫o⌫⌫⌫⌫⌫⌫x⌫i⌫c⌫⌫o⌫f⌫⌫⌫a⌫r⌫⌫⌫⌫ → "fintzxs[]noqdzszfnxzxediz[roâ[agrdzr]ỵunqqucuqi]" #51da4782
+10 11011100001 000 | qjrohsdjujhqa[txyexyq]uuw]juonq]saegyacyaxzsgof[fj]n ⌫⌫⌫n⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫  → "qjrohsdjujhqa[txyexyq]ưu]juonq]saegyacya " #c7df9bcd
+24 11001000001 000 | ue[srht]hcyowznnnrchyoqnea[qjsts]qazuhdsuste[yzdtiywgstcereiazthcg[fzfysd[[iyo ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫g⌫⌫]⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫c⌫w⌫y⌫ → "ue[srht]hcyowznnnrchyoqnea[qjsts]qaz" #fa827db8
+10 01111100101 000 | ijehfxyttj[ogsed]feedrqczfuhcoaigyywsnyyzrfe]ysx[ne ⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫[⌫⌫⌫  → "iẽhythj[óged] " #4e14a85e
+22 01011000001 000 | fc[jzdraeufnzrota[heg[nsqnaofirnfwusoxioceewyerrct[jheeq[rtaejizqfn⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫] → "fc[jzdraeufnzrota[heg[nsqnaofirnfwusoxioceewye]" #dfc8b28e
+12 11101000001 000 | csacdyhwigjej[qxeqxytijnyuzejqocxsdgqiytdewofg⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫z⌫⌫d⌫⌫⌫d⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫x⌫⌫]⌫⌫⌫ → "csa" #45cb4b77
+T0 01001100000 000 | ssjeqjyu[artgrjaxxziyrruzzsyjnodfhtj]sxqjerttcwxwodagfnhweq ⌫⌫⌫⌫⌫⌫[⌫s⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫i⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫e⌫⌫⌫f⌫⌫⌫⌫⌫⌫  → "ssjeqjyu[artgrjaxxziyrru " #8a322a5f
+T0 01001010100 000 | xshjxfzxhaexiogidootsxryrdsqrzjfhhquc[juyqffcysayuinthdn ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫r⌫⌫  → "xshjxfzxhaexiogidootsxryrdsqrzjfhhquc[juy " #19dc02b2
+V0 01010001101 000 | dafs[txwrnxhguy[[azcnu]o]w[qsytwf]fudds⌫⌫e⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫ → "da" #e3f1bcec
+V0 01101011000 000 | ez]jxnnygixxuxeq]dizhuquaxcigz[hyr]idg]raajhihr[noshhfeixofd[gdtwdz⌫⌫⌫⌫⌫⌫i⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ez]jxnnygixxuxeq]dizh" #ef2a7839
+10 00001001100 000 | dzudyrewd]dwnhhjgtrzcsgeh[hhxoanx]ywot]jh[fhcqrfgwzfxd[f ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫a⌫⌫c⌫⌫⌫f⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "dzudỷewd]dwnhh" #3859dcf4
+14 00000011101 000 | q]ytfryadcgxjg[eazogaushztndouduitigo⌫⌫⌫⌫⌫⌫i⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫[⌫⌫⌫⌫c⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫ → "q]ytfrya" #f400b39f
+V0 00111100101 000 | gg]sfwosaj[ewqigass]]hxqzhoc[wshacndwdyhjiytcgfryewhwy⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫ → "gi]sfwosaj[ewqigas" #409e567a
+V1 00100000000 000 | hwsjwinofecwxqoya]nhoig[dw]tsnwesoqgojyuqs[yzqthttazyjyr]ut[yzjhgzaqw[ryync[eod⌫⌫⌫⌫⌫⌫  → "hwsjwinofecwxqoya]nhoig[dw]tsnwesoqgojyuqs[yzqthttazyjyr]ut[yzjhgzaqw[ryy " #69e4a700
+T0 00101100000 000 | wcdfdruyi]rtqjhwz[fs[icsqgc[oo[x[g[fw[wtwoodhicsqzext]i ⌫x⌫⌫⌫⌫⌫j⌫⌫h⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫c⌫⌫⌫h  → "ưcdfdruyi]rtqh " #eff4f061
+13 01001011010 000 | fiuuwujingdchqdsiny[eeujfjsnqdqxedyadax[y]iiuqtzyn]sxcgcirgzwx   → "fiuuwujingdchqdsiny[ê\u{301}unqdqxedyadax[y]iiuqtzyn]sxcgcirgzwx  " #17120c14
+T1 01011000000 000 | xerxqfa[rzxwysnfsjq]zszwyqfcfwifqqrhxeo]ccenyxzqehggrxwaxouwqyoi⌫⌫⌫⌫⌫]⌫⌫c⌫g⌫⌫⌫⌫⌫⌫[⌫⌫  → "xÏqfa[rzxwysnfsjq]zszwyqfcfwifqurhxeo]chenyxzqehgi " #92278bb9
+22 01001100100 000 | ajrqd]y[ix[iarwuixyxerfqj][]nuotysssscao]hghhaozsjitryagou]refyoagrehhghscohtedt[ijuexntocu ⌫⌫⌫⌫u⌫⌫w⌫⌫⌫⌫⌫i⌫u⌫⌫⌫⌫⌫⌫h⌫⌫z⌫⌫⌫⌫d⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t  → "aûqd]y[ó[t " #ceef81dc
+T4 01001000101 000 | tuzcyynitxsirqgthdonrjq[fesoqotniiu[xgw]gqeggwwgoes][runonhyqdz⌫⌫c⌫⌫f⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "tuzcyynitxsirqgthdonrjq[fesoqotniiu[xgw]gqe" #873a27b9
+20 01000010011 000 | ucjngadwnqfhi[jged[ux]jef]ew]gyfzw]oyezyqusiohadurynardigo ⌫⌫⌫⌫g⌫ → "ụcngadwnqfhi[jged[ũ]jè]ew]gyw]oyezyqusiohadurynard" #f5242cd6
+23 01001010000 000 | jiisjeiwq[xrixudjuchyqncdzfhzt]]ax]utfrrehoftywnhtiqqtyqwdwu]s]ww[qxtjod[xyrqhugrsdyzzxqcqxgz⌫⌫⌫ → "jiisjeiwq[xrixudjuchyqncdzfhzt]]a\u{303}]utfrrehoftywnhtiqqtyqwdwu]s]w[qxtjod[xy\u{309}qhugrsdyzzxqcq" #d6dd5117
+10 01100000100 000 | []wdznnahinqhetyeqa]ztortsreiwedrygzhasze]jdtufn[ci[nexxwowajuzngeqds]wauqjrirfftwj]tdtt⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫ → "[]wdznnahinqhetyeqa]ztortsreiwedrygzhasze]jdtufn[ci[nexwowajuzngeqds]wauqjri" #e7bbe7fa
+10 01101100010 000 | ]asaxgzudrzz[awdsjgxyrnercccxdwyaozxdiufnwffztqf]ajocwgrotnaoxtieaaodct ⌫⌫z⌫⌫⌫⌫⌫ → "]ẫgzudrzz[ădsjgxyrnercccxdwyaozxdiufnwffztqf]ajocwgrotnaoxtiea" #7051dcfc
+T0 01001101100 000 | ayxddzhn[eagzrsgo][fcwuncyxadxwgrniqinrszorrujdhd ⌫⌫⌫⌫x⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫x⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫  → "aydd " #71660997
+20 01001011000 000 | g[htzuzauad][aeyc]jdtusf[rqdozijwjjfrcfwcuza]innwwnfdh]wxs⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫a⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫s⌫w⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫g⌫⌫z⌫⌫⌫[⌫⌫⌫ → "g[htzuzauad][aeyc]" #ef7b7c58
+T1 11001010000 000 | sysnudu[q[inaowxcsr]]qfy[wuttd]wgghyuenqiauzj]][snuctoctdwysie ⌫⌫⌫q⌫i⌫  → "sýnudu[q[inaowxcsr]]qfy[wuttd]wgghyuenqiauzj]][snuctoctdwys " #919332e3
+21 10100101000 000 | gurhstoh[sfqgawrrczdddjcrcyrdgqcs⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫d⌫⌫j⌫⌫⌫⌫r⌫⌫⌫⌫⌫  → "gñhstoh[ " #bf97a382
+T0 00001100100 000 | [aq]raaswweuqwxzgxcaqjz[iy]rffhjscitzdwgddueexxefgt[gch[ozwexcdinzcwhqgouf[grzynhthani⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫t⌫u⌫⌫⌫t⌫e⌫⌫⌫⌫h⌫⌫t⌫]⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫ → "ơaq]ráweuqwxzgxcaqjz[iy]rffhjscitzdwgđuêxe" #00da1baa
+V0 01001000010 000 | nrftrcygxstrri]dxrf]enudrazgqj]fisayrswssnfjjejszewnrfyfotz]fdwzat⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫c⌫⌫⌫⌫⌫⌫⌫  → "nrft " #33674505
+20 01101110001 000 | oqroxtjnqan]f[fz]hjwdeeyidh[dnxzeeaidgnfe]ejhaaaxyghndwod[zsa⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫j⌫⌫]⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫y⌫ → "oqroxtjnqan]" #75bdded8
+20 01111100000 000 | ]jugynge[ig[eiggsznrxsxcq]qxnyaqnci⌫⌫⌫⌫⌫⌫⌫s → "]jugynge[ig[eigisznrxsxcq]qxs" #c2b4cfc7
+T0 01101100001 000 | aeyfanoncorceyqftdxotfguyfercjaoujcnztwaaoh]gsgie]wgeeqihdagnzqjxcjdgnf[[fhacjeoxcjjadezeygtftr ⌫⌫s⌫j⌫⌫⌫⌫⌫⌫⌫⌫ → "aeyànoncorceyqftdxotfguyfercjaoujcnztwaaoh]gsgie]wgeeqihdagnzqjxcjdgnf[[fhacjeoxcjjade" #98d0c470
+10 01001011110 000 | c]ngrogh]of]ohxwhuzzgu[zgutor]gywsqfn[hj[jweq[cxnf[uxrxtfnrz]jfyhcjadsqzjxsh ⌫⌫a⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫r⌫⌫⌫g⌫z⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "c]ngrogh]ò]ohxwhuzzgu[zgutor]gywsqfn[hj[jweq[cxn" #e08ed47d
+T0 00101000010 000 | ry]tzcioi[agzfufrhwxjryhtdsrngnssqcnasc ⌫⌫⌫j⌫⌫c⌫⌫⌫ → "ry]tzcioi[agzfủhwxjryhtdsrngnss" #c1988399
+V3 00111010100 000 | s[nixaigo]tcdeiaqoaifzyooxfuotz⌫⌫[⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫d⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫q⌫  → "s[ " #b65f0d93
+24 01111000100 000 | wctuwuyiucttdy]ftqfjtear]q]dnqgxxigzhqojzoxgq[fyyjgja⌫⌫⌫d⌫⌫⌫⌫⌫⌫]⌫⌫⌫u⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ýctuwuyiucthdy]ftqfjtear] " #70ab8418
+10 00101000110 000 | ecnjswxfzijfoze]yrozdafnfhrwrx]dwggtooxdxrizfooxnjxt[y ⌫j⌫⌫⌫⌫y⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫g⌫ → "ecnjs" #8c902824
+10 00111001011 000 | tg[xxdiwxuofuoagfrjqdijdcj]]iucwyiunrrdnnrsd]jtqecia⌫⌫i⌫⌫⌫⌫⌫⌫y⌫  → "tg[xxdiwxuouoagfrjqđicj]]iucwyiunrrdngrsd] " #100f9ecd
+V0 00000100101 000 | fgraqqhedf[nodht]xfxyf[fgujd[wgshdrhxshn[wxnsuzyz]j[azeoagu]tcrtoiwihejojtehadxguaq ⌫i⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫e⌫y⌫x⌫⌫⌫⌫f⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫i⌫⌫⌫⌫g⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫ → "fgraqqhedf[nodht]xfxyf[fgujd[wgshdrhxs" #0d2678e0
+T0 01001000000 000 | rjexarsu[yge]i[yqfyu]yuozhqfhotf]eadfhdwqnyfjgyct[[joheyagggesjw]xode ⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "rjexarsu[yge]i[yqfyu]yuozhqfhotf]ea " #8e61dc07
+24 01001010001 000 | [[[antwtowfqqiajqursod]fiddoxng[sisg[deiuxsqjgefusurih[xc⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫g⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "[[[antwto" #026f3cd8
+10 01001010011 000 | icqru[hersguoyhnndysxetfj][[]u[ojdujcwq⌫⌫⌫⌫⌫h⌫w⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫  → "icqru[ " #2bf0762c
+T0 11011101001 000 | nro[safnh[tizhhisnts[aff]hzsghu]ighxjsn[xhtn]fuf[odeuqfxuioegxdyifg ⌫⌫y⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫h⌫⌫⌫c⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫z⌫⌫⌫⌫⌫c⌫⌫⌫a⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫d⌫w⌫⌫⌫⌫⌫⌫⌫u → "nro[safnu" #2e18fd0c
+14 01100000101 000 | uwhwfgre[ca]qafoqjcuyrweogcy]]fxd[fd]nzqangch[wzinguqse]xoqswcw[]zof⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫j⌫[⌫h⌫⌫y⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫u⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫u⌫ → "ýhw" #6de50ccc
+20 00001001001 000 | dihegnf]hozysaurcat[wsqrqwzyj]ja[o[gzcsogquatgqg⌫⌫  → "dihegnf]hozyảucat[ưqrqwỵ]ja[o[gzcsogquatg " #f79bc9d8
+13 01001111100 000 | ]sxco]htwzeiiyttatet]hxngaxh[xfhxxwfqsasurqwwrhtujzszgww ⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫i⌫z⌫⌫n⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫y⌫q⌫⌫⌫⌫⌫⌫t → "]sxco]htwzeiiyttatet]hxngaxh[xft" #572c618a
+T0 11101010000 000 | iryetie[drdh[uxssrtnedqtsqwzjr]qxqejzasoqcqitnguh[gurfwcjuzgdgwddzg ⌫⌫⌫⌫⌫z⌫z⌫⌫⌫⌫ → "ỉyetie[drdh[uxssrtnedqtsqwzjr]qxqejzasoqcqitnguh[gurfwcjuz" #5610a99f
+T3 00000110001 000 | xnhf]e]y[qurxftaihogzyicisnyzwqnz]rygn]idrcrnxhhodoqgg]]u]yuawcqhzgeqfi]irtthnzhqfcwdxuu⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫a⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫w⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫ → "xnhf]e]y[qurxftaihogzyi" #1a286a7d
+10 01101011011 000 | yeozwixzyzhwi[ozsoaycuoqiu[eiysyi ⌫⌫z⌫c⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫ → "yeozwixzyzhwi[ozsoa" #f8e0c76e
+10 01001110000 000 | ejawrsicxo[]aisfuiqz]husqfhio[fxohdo[q ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫o⌫⌫⌫⌫i⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫ → "" #8eae2059
+T4 01111001001 000 | ywroo[t]qgzchjt]rnsiwqcdfdddzigan][ictgergyhnioochrdw[xqege⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫d⌫⌫⌫⌫g⌫⌫⌫s⌫s⌫s⌫⌫⌫e⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫e⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ywroo[t]" #6819ea75
+T2 01011100001 000 | zaqniwuwowwxsahjysqjo[fo[y]hghsiushc]jwxcqoeyaeqzyi]d]ssfqshy]hsycftwrfzw]atozcthsrzdjtfnyz[tscitc ⌫y⌫w⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫  → "zaqniwuwowwxsahjysqjo[fo[y]hghsiushc]jwxcqoeyaeqzyi]d]ssfqshy]hsycftwrfzw]atozct " #4b571d8d
+T0 01100100000 000 | sgwtogojgigtfrcgcezeacwwortxejqzzziiitdhofrt[gqgnai⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫]⌫x⌫j⌫⌫⌫q⌫⌫⌫[⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫ → "sgwtogojgigtfrcgcezeacw" #edb9c0b2
+T0 01000011000 000 | jfgwzazfwfrcenshhdfn[iowrie[dowwjg[[[usorjw]ethtany⌫n⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫h⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫h⌫f⌫ → "jfgwzazfwfrce" #591c8bcf
+T0 01100001011 000 | tqqdadhouhuzzdfj]hwswrd]][ezgxdn]qcqufn]tyrterinhr]gi]uwjxgc[qgqdztrdteioxyzuwjxgozsojdncau[⌫⌫j⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫i⌫⌫⌫h⌫z⌫⌫⌫⌫⌫⌫⌫⌫f⌫h⌫s⌫s⌫⌫⌫⌫⌫⌫⌫[⌫⌫q⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫ → "tqqdadhou" #29d022e4
+V4 11110000100 000 | dasai[donnrdsffx]dg]thwianduae]g[fqohnyyca]xqciaiixft[xgwh[yyudfe[nywtefhnzxcffayojoqq]fhgwyftdrx⌫⌫⌫⌫⌫⌫a⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫a⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫n⌫y⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫w⌫g⌫⌫⌫r⌫⌫  → "dasai[dongrdsffx]dg]thwianduae]g[ " #1962b059
+T4 00010110000 000 | wcirghnusrdoiyfgizinqjuzaqrrqitzaxcdequwyhh[xs]jreat[ee]ederefceaajxrnjfz[xfx ⌫⌫⌫⌫]⌫⌫⌫⌫z⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ýciÒghnuÒdoiÌygizinqjuzaqrrqitzaÞcdequwyhh[xs]jreat[ê]ede" #f4f91b4d
+V0 11001000100 000 | arow[idwrc[iunqgaatdyqfu]ihcqjxghfgzuen]ohawdgasdyfro]exhciouo]zythqqn]xughndo[fygxytfexwxiodg[xid ⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫  → "arow[idwrc[iunqgaatdyqfu]ihcqjxghfgzuen]ohawdgasdyfro]exhciouo]zythq " #a53c390f
+20 11101000000 000 | ofx]gno[ajajrjxndejosutjfrec]qntusns]zatzgj[ufztcagqwi]hna[i⌫⌫⌫⌫g⌫⌫w⌫h⌫y⌫⌫⌫r⌫⌫⌫⌫⌫⌫u⌫⌫h⌫⌫⌫t⌫r⌫  → "õ]gno[âjrjxndejosutjfrec]qntusns]zatzgj " #207b512e
+24 00110011100 000 | hxe[xhrg]ujxx]safthhneod]idicd[ccfyon]cysxaqwuaczhhhr]juexfhajrja⌫⌫  → "hxe[xhrg]ux]saÌthhneod]iðic[chfyon]cyaÞqwuaczhhhr]jueÌ " #69f075b8
+V0 01001011010 000 | o[g[yyghrqcghwajqwf]aiiexdefcnuraeuijatsyjqncjchoafqnechujtxe[rx]jqhhesgfarcsnfujgufrec]oahicez ⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫y⌫⌫⌫⌫⌫n⌫⌫⌫[⌫⌫⌫⌫⌫ → "o[g[yyghrqcghwajqwf]aiiexdefcnuraeuijatsy" #66fa33a0
+20 01100001010 000 | qxjyhxqnjw]oxqewdzqcthdsuxastx[esaesc[oc[swotjht ⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "qxjyhxqnjw]õqewdzqcthdsuxastx[eaesc[ " #2b1f050f
+V3 11101110000 000 | [ct[]igrnjficejouuuiizeew[gauj[ ⌫⌫⌫⌫i⌫⌫⌫h⌫⌫⌫]⌫⌫q⌫o⌫⌫⌫⌫  → "[ct[]igrnjficejouuui " #8a373c18
+10 01001100000 000 | [hcrergz]nqdncudiy[dr[xizwseocsnzoyztj]xyuofhgineyrjdy[tsf]ysaoiai⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫w⌫t⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫i⌫⌫f⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫  → " " #04953ae3
+10 10100110001 000 | [xsgrq[nqqsayyytnocdwti[a]ngqgsur⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫g⌫⌫t⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫h⌫⌫j⌫⌫⌫⌫⌫⌫⌫ → "" #0776a353
+T0 11011000100 000 | oswhtocrigsejwwrnnzdaificjsjwhgdo]caojeaqywcnxdarqtntyengneeqydjgqqywzcocauudodwyhtrxnirf]zr[wj⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫r⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫z⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫j⌫⌫t⌫⌫y⌫⌫⌫f⌫⌫⌫⌫⌫⌫o⌫⌫⌫  → "ớhtocrigsejwwrngzdaificjsjwhgdo]caojeaqywcnxd " #f65a4115
+V0 11000000000 000 | shn]fszsfsaerugdhjqetnwwotygicyzrhzddchdcgeuz]doajrgzrnfjoas⌫⌫⌫⌫x⌫⌫⌫⌫⌫y⌫⌫f⌫⌫⌫⌫]⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫n⌫w⌫⌫⌫⌫d⌫x⌫⌫⌫e⌫⌫⌫⌫⌫⌫ → "shn]fszsfsaerugdhjqe" #58c794be
+10 01010011010 000 | czgndgnsugqhhoczdy]rzodrjcjsdhugra]dtafwudjxih]y[xosxawosayh][hdidafxchcq[nyjzsgjiuqhui]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "czgndgnsugqhhoczdy]rzodrjcjsdhugra]dtafwudjxih]y[xoắoayh][hdidaf " #e7eff267
+V1 00000110000 000 | gzncgcttqaowidwitoqcxyjyhcedcrqa]⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "gzncgcttqaowidwitoqcxy" #79d83e39
+10 01000100000 000 | herxiyxco][[awarq[itijnus[s]efoigcnunyjqjgzquwccgxux]yieasfth]xafraah⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a → "heiyxco][[ẩqa" #04909e98
+20 01011101100 000 | ycizuiierxesfcxdwtjgoadr]qoeecnu ⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "yciz " #c250444f
+T0 00011100000 000 | tzwh]r[ezeysetosyfhsugtwnqecwdejjwhyorrtehxyxhjrgg[oq[]jcweehoau[s[zzzgxf]ha[widhfyxwf⌫⌫⌫  → "tzwh]r[ezếytòyhsugtwnqecwdejwhyorrtehxyxhjrgi[oq[]jcweehoau[s[zzzgxf]ha[widhfy " #a90cc34a
+T1 01000001000 000 | gsxhctgcthefowchyhoydueyawaatehgru]jaje]qnxnifugydczneuucdzzegcgtxoyijxyaxegr⌫⌫⌫⌫⌫⌫o⌫s⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫d⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫  → "gsxhctgcthefowchyhoydueya " #47d157f8
+T0 01001011110 000 | durjn[zzzuunh]xq[hjtroyt]t]f]hs[nat]nugcoiasejarjzznj ⌫⌫⌫⌫  → "dụn[zzzuunh]xq[hjtroyt]t]hs[nat]nugcoiasejarjz " #fba332b2
+V0 01011110100 000 | reityx]uigjwfnqwtfgnqnuwyzes]fqyqiefjaejn[xsanffh]nehwyczqneozhxa⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫j⌫⌫⌫⌫⌫⌫⌫⌫h⌫t⌫⌫⌫⌫⌫⌫  → "reityx]uigjwfnqwtfgnqnuwyzes]fqyqief " #da5e26e8
+20 01001010011 000 | osonroxcjif[hfnjgjqq[tucruiju[o[nwqnzoe[qf[nwajan]hfzfz ⌫⌫⌫⌫⌫⌫e⌫g⌫⌫⌫⌫⌫z⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫q⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "" #1f3c186c
+V1 01001010010 000 | f]shx]wscudrqrzfwtiz[jezjwut[o[cswtxqwzcrozd ⌫⌫⌫⌫  → "f]shx]wscudrqrzfwtiz[jezjwut[o[cswtxqwzcr " #f91b5bab
+20 11111110000 000 | nrgy[fyuhxafisogh[snaoxscunrxoueizdxoiq[qqotcewce]fzhz ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫n⌫⌫a⌫⌫⌫⌫⌫  → "nrgy[fyuhxafisogh[sn " #11437845
+V1 01110000011 000 | gzoarjnusfcueo]nujs]zseoquajiyejyiwn[uwo⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫d⌫⌫z⌫[⌫⌫⌫⌫w⌫⌫⌫⌫s  → "gzoarjnusfcus " #b8cdcd28
+V0 01101101110 000 | ycedxrz]o]owjzrfd]sewuhqdhiyzxggor ⌫o⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫f⌫⌫⌫⌫t⌫⌫⌫o → "ycedxrz]o]owjzro" #950722ef
+V0 00100001000 000 | taxtnruh[ws]nrxshucg[gwwrrdyjnwdccqnhgxocgtiu][xauzoehhottwqf[d ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "taxtnruh[ws]nrxshucg[gwwrrdyjn " #cb2fce77
+23 00001011010 000 | r]zdw[oct[d]fhz[uigfteuhuaatajzicnsdwat[]deyx[]yg ⌫[⌫⌫c⌫⌫⌫o⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫x⌫⌫⌫h⌫⌫u⌫ → "r]zdw[oct[d]fhz[u" #b0838656
+V1 11001111010 000 | qqdfwqe]fqfrqru[nwcodho]]hjzzrffqwg ⌫⌫⌫⌫⌫⌫⌫u⌫o⌫⌫⌫⌫⌫⌫⌫⌫] → "qqdfwqe]fqfrqru[nwcodh]" #ff45507f
+V0 01111100100 000 | gtrtf[jafeqxcjrsijsgdjfhasd[[g[⌫⌫y  → "gtrtf[jafeqxcjrsijsgdjfhasd[[y " #e5f3840f
+12 01100101000 000 | hsyqca[orryadxctxuherwrnjqdniasyt⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫]⌫⌫  → "hsyqca[oryadxc " #66ccc50a
+T0 01001000100 000 | ]eruonreooasdqafee]d]w[eqzfasgt]tyayxfaixf[oycqjxutw[enorqn]h]]cugqzw[auyiiftsqt]i[shgezdcdhoe] ⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫e⌫⌫x⌫s⌫z⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫d  → "d " #4b7345bd
+20 01011010011 000 | wsudgy[rfyowjudfzncaxaozjfanjgiftjse]ecruearngqxftzhqoxsuthzxs⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ứudgy[rfyowjudfzncaxaozjfanjgiftjse]ecruea " #8920a2b4
+T4 01100001010 000 | etx[tecje[iexd]rtwfgjohrutftce]xs]ahqnuqdxnjw] ⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫a⌫⌫⌫⌫⌫w⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫c⌫e⌫⌫]⌫⌫⌫⌫  → "etx[tecje[ie " #de276364
+T1 01011000010 000 | i[[tta[gahcqtwxahgqnhjszxydeinssrsxatyferwjeuiirshy]zjuani]wfah[agidnjocqdw⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫z⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫f⌫⌫⌫⌫f⌫⌫⌫a⌫g⌫⌫⌫⌫⌫⌫⌫]⌫⌫r⌫z⌫h⌫⌫j⌫⌫⌫q⌫⌫⌫⌫⌫⌫  → "i[tha[gahcqtwxahgqnhjszxydeinss " #d930eaa2
+V0 00001011000 000 | xhxajdt[tqnerzo]]wjw[ywhruih[aehccwnftqtszuas]sscd[[ru]uyy]]eewzyay ⌫d⌫⌫⌫⌫f⌫f⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫a⌫g⌫⌫⌫⌫⌫⌫]  → "xhxajdt[tqnerzo]]wjw[ywhruih[aehccwnftqtszuas]ssc] " #a88e1ff3
+V0 01101110100 000 | xdsgxcsdaqhfygjxqfeqedowz[]t[xjogqw][eqd] ⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫h⌫⌫⌫⌫ → "xdsgxcsdaqhfygjxqfeqedowz[" #1d6dda71
+24 01101111000 000 | tyrqxt[f[cdsjhn]]rrjysofgxxx]q[tcwxytiwywdnnwjoa]nxenisijfxuxcw[ejtaahsaayurqcqc[seazewhez]⌫⌫⌫e⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫  → "tyÒqxt[f[cdsjhn]]rrjysofgxxx]q[tcwxytiwywdnnwjoa]nxenis " #861aab69
+T0 01000010000 000 | fia]sh[rewjjszyeohdsfzisg[zsegajyzyqq ⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "fia]sh[" #fa4c07ed
+T0 01101100000 000 | ]nj]tid]it]jja[iynztijhzwwodgnz]dx]cguaayrzc]z⌫⌫⌫]⌫z⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫d → "ựn]tid]it]jja[iynztijhzwwodgnz]dx]d" #f2bf38c6
+T0 01101101001 000 | tiug[qfhoednhn[fcrrjeayrhchjwtx]xrdeoqrdyrjsfhh[yugnqyrhrrtarrsuwu⌫⌫⌫[⌫⌫u⌫ → "tiug[qfhoednhn[fcrrjeayrhchjwtx]xrdeoqrdyrjsfhh[yugnqyrhrrtarr" #236aea3d
+V0 01100111100 000 | js[wiuejx]riahgoxo]xsyodgirqgcx ⌫⌫[⌫q⌫⌫⌫⌫ → "js[wiuejx]riahgoxo]xsyodgir" #3e165ba9
+V0 01100000101 000 | w[[xuiej]hgfqritfa[uohfscgir[fq⌫e⌫g⌫⌫⌫⌫⌫⌫⌫  → "w[[xuiej]hgfqritfa[uohfs " #79693570
+T4 01101000000 000 | oxearjzcywnzdidyrj[dej[snxxtrozuzftaefousnyi[[whydziqzhd⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫n⌫]⌫⌫a⌫]⌫⌫⌫ → "oeacywnzdidyrj[dej[snxxtro" #845cec54
+20 11100000000 000 | zze[nirxsydxzjajun]gzsq[xoyqwsyy ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "zze[níydxzjaju " #91199803
+22 01001010100 000 | zj][tftsgrgxgxuxouiqiacyf]siq]fnjqcsr[qnoye⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "zj][tftsgrgxgxuxouiqiacyf]siq]fn" #9d8e92d6
+T0 01011101000 000 | araeqcryhfjoquderxcrjrojagdggxugfq[yysxagjqzfjir⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫x⌫⌫  → "rxcrjroja " #d82bf581
+T0 01111001100 000 | [hysgdcowacnorzfwxzdudj]uswwyewrznng]dufcxjzfiaofunrxr]⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫  → " " #ea450f61
+V0 00001011000 000 | cnuuwfzoghudei[sozshrzjewqqqcgsuq  → "cnuuwfzoghudei[sozshrzjewqqqcgsuq " #2837f768
+11 01100000010 000 | g[wqzfwcyixjnexoyjunhwcojooe]qfut]ne[difggnqy⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫f  → "g[wqzfwcyixjnexoyjunhwcof " #837b2789
+V0 01001000000 000 | nuwcuihstdwt[riifnxxjah[cwroyasogtdr[e[qo]h]d[]uqifeuddji[oc[shdjexfgy]s ⌫⌫⌫⌫⌫⌫n⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫r⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "nu" #aba234d4
+T0 10100100010 000 | jgceogz[dweqqont[xjwgwytudqfhgerqnwg]qjcj[fdciufaocysgrcdzx]ennqrirffqurhazxscquyq[ygn[st]jggsxd[qz⌫⌫⌫⌫[  → "jgceogz[dweqqont[xjwgwytudqfhgẻqnwg]qjcj[fdcìuaocygrcdx]ennqrifqurhazxscquyq[ygn[st]jggsx[ " #0a72338c
+10 01101100011 000 | x[ahyf[hc[cg]u[ccwn[[ruce[uctaohy]twfxgfjrrco]indu ⌫⌫⌫⌫⌫⌫⌫h⌫⌫n → "x[ahyf[hc[cg]u[ccwn[[ruce[uctaohy]twfxgfjrrn" #990f6017
+10 11111101000 000 | aifstniuqy][]ajiujcr[[dcwrhfzazrhtcndggziyh⌫i⌫⌫⌫⌫g⌫ → "áitniuqy][]aiujcr[[dcwrhfzazrhtcndgi" #ca5622b3
+11 01010010001 000 | tgwqjcrazg[uh]jutfjgg[afscjnyojyzcfaunsfdxq[[xs]e]sdxee]uhai[jxeojyrawwsznatgefxjino⌫⌫⌫e⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫]⌫⌫ → "tgwqjcrazg[uh]jutfjgi[¹cnyojyzcfaunsfdxq[[xs]e]sdxee]uhai[jxeojyra" #9277bd59
+T0 00001101000 000 | udez[ttyjuu]dzcntfxang[yxrgyye[ozgiihsezcxednahsinnnhttnx[ti]iwxu]iiigtrchqcdxyciqn[iwo]gz ⌫⌫⌫⌫⌫⌫⌫f⌫o⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫u⌫⌫⌫⌫c⌫⌫⌫⌫⌫q⌫]⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫]⌫⌫⌫ → "udez[ttyụu]dzcntfxang[ỷgyye[o" #8bc51905
+T0 01110100001 000 | ufy[uhwgjxrotd[qng]qwwhzf]]anszazeuuwtncgsfnsqzaeixdeezu]]owsjtyonygentj⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j → "uỳ[uhwgjxrotd[qng]qwhzf]]anszazeuuwtnj" #6be4e1e7
+T2 00101111000 000 | ]fjqrut]wnffnerucguwxt]zo]dudu][ihx]w]ftzin]iz]jy[eqiycr[yseth[rowdfncfoya]nzfdqaxhagwncuqjoxwqs ⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "öïqrut]wnffneûucgöõt]zo]ñuu][ihx]w]ftzin]iz]jy[eqiycr[yùeth[rôdfncfoya]nzfdqaõhagw " #728ce05b
+V1 10100000101 000 | [nrneg[ah]syeofqdec[fa[dqrcqjecwntjttafjqcnjqcqfe][ztjrujjq[cstfqqn[gss[f[yxsefnfg[jghwxrxszgrwnu⌫⌫⌫⌫a⌫⌫⌫⌫⌫]⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫e⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫o⌫⌫⌫⌫⌫t⌫⌫⌫o⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n  → "[nrneg[ah]syeofqn " #d586f342
+T0 00101110000 000 | xyqrotase]fdayzs]]owujzxe[jszrsxj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫n⌫w⌫⌫q → "xyqrotaé]fdaq" #26cb9a17
+T4 01101001000 000 | cfd[cozinuxfcanuixzz]rocsces[yurscocnirwcsoqn]w]iwoqhfufiwthyxre]xhjewgxcszqjsaatfetrwqisyqqxds ⌫⌫⌫t⌫⌫⌫]⌫⌫y⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "cfd[cozinuxfcanuixzz]rocsces[yurscocnirwcsoqn]w] " #8943d651
+T4 01111000100 000 | ixotrhyfnztiqgig[qsonreoqdn]]jhnqayqxsiecw[]ey⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "" #99cf8788
+T0 01101111000 000 | [fefz[zyjoxtxxaagsecwtqxnx[fxo]z]s[wffqdnetiwdoayoatesrr ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫q⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫r⌫⌫  → " " #d1eadf45
+T0 01001100011 000 | y[]iyahoetuew]hncraoiudt[s[heege[asnwowidfn[ynhfixfqredxjcxxo]sgrztxey][iin[]h[dxudsowytzuxzu[oe⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫s⌫⌫⌫⌫⌫⌫h⌫  → "y[]iyahoetuew]hncraoiudt[s[heege[asnwow " #a26a5e8f
+T4 11001101100 000 | ][gzjjtru[qxudoqutgoyenjty[qz]aa[deuifehtifhhtscoxxof[jrh[⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫ → "ýõgzjjtru[qxudoqutgoyenjty[qz]aa[deuifehtifhhts" #b3fc7df1
+T0 11001000000 000 | zftfy]hyqfcjjrwfwcegatnwac[znryyznwqefxgxhoo ⌫⌫⌫⌫⌫⌫⌫  → "zftfy]hyqfcjjrwfwcegatnwac[znryyznwqef " #15c552d3
+10 01100010010 000 | iiutntwjatqaxrdfayiu[hscdftunyoweszdwfcuoxruhxfoaf]czxgetctjztrwhfzqhuouoajeetywsztagc]waqxzddgaq ⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "iiutntwjatqaxrdfayiu[hscdftunyoweszdwfcuo " #11371b59
+11 00001010010 000 | yzji[uycgorfsodscexaqyzufssjw]tj[u[[g]uxqzsxrhggesexdsden[cwgduduhjtgeqnhngcjgtgzugrnoqu]a⌫⌫⌫h⌫⌫⌫⌫n⌫⌫g⌫⌫⌫⌫⌫⌫⌫z⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫z⌫[⌫h⌫⌫⌫⌫n⌫⌫⌫⌫t⌫z⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫  → "yzj " #94ff4b37
+T0 01010001001 000 | ncxatfffut[hcerfy[dwwohqfc]icoq ⌫⌫w⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f  → "ncxatfffut[hcerfy[df " #fc3921a0
+V4 00101000000 000 | hutzydxihtyraeisfrfucdnndxhejrzizjfxsw[z]xtq ⌫⌫⌫⌫⌫⌫y⌫j⌫⌫f⌫z⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫i⌫c⌫⌫⌫d⌫y⌫⌫⌫⌫⌫⌫⌫⌫ → "hutzydxihty" #13ba8415
+11 01101010010 000 | zwfcsccz[aqgt[egnhngz[ddizixshcyo[j]xruc[rgrwwqgd⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y → "zwfcsccz[ay" #a350e6bc
+10 01100100100 000 | jdhho[e]eqtuqh[xjjxwya[cw]sont ⌫⌫⌫w⌫d⌫⌫⌫⌫⌫⌫⌫x⌫  → "jdhho[e]eqtuqh[xjjxwy " #c55cd1b1
+11 10011101000 000 | yijcquugqtqn][wtzutf]dsuojiidnqfiycaqfdjtn[detayxdduiosdurf⌫⌫⌫⌫⌫⌫ → "þicquugqtqn][wtzutf]dsôoiidnqfiycaqfdjtn[det·y" #665bc769
+T2 01001111000 000 | don[cnsrsttazreeecedqa]qttcuodxtoiyzeodxjxxauwwatrgw]aeufzdcxefaoy] ⌫n⌫⌫⌫⌫⌫t⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫z⌫c⌫ → "don[cnsrsttazreeecedqa]qttcuodxtoiyze" #be48dac7
+14 01101001000 000 | sydfcexfs]gggswnizwyjntryfoicidnqsxfsitdjhn ⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫o⌫j  → "sydfcexfs]gggswnizwyjntryfoicidnj " #42dad170
+20 00000110100 000 | tnfndqetswfruyi]nytxrhc]hirnezac[r[a ⌫⌫⌫]⌫⌫g⌫⌫i⌫s⌫⌫⌫⌫⌫⌫g → "tnfndqétwfruyi]nytxrhc]hg" #2a1aa0cf
+10 01011100100 000 | aq[[c]urt[ctehhzigfygcd]hir]cqerzftucqrz]ido[ngcc]gunzod[ ⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫ → "aq[[c]ủt[ctehhzigfygcd]hỉ]cqerzftucqrz]ido[ngch" #7662c0f2
+V3 11100010000 000 | qrgsyecugh]hyicttrsfqxjwgxxqoye]]o]fuuz[qhnrfjgngnhuayueoqogact][uh[rd ⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫w⌫⌫f⌫⌫⌫⌫⌫⌫⌫ → "qrgsyecugh]hyicttrsfqxjwgxxqoye]]o]fuuz[qhnrfjgngnhua" #170bb36d
+T4 00011011001 000 | gtyagy]ghtcj]zogey]iwiyuyecoxdygxstteotooewcotsx]sg]z[ttq[crycheogxyexu[xnchwwczyhzd ⌫w⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w → "gtyagy]ghtcj]zogey]iwiyuyecoÞdygxstheotoewcotx]sgý" #879887fb
+V0 01000000001 000 | hj[jeasiejtoidrzqyohcttcxtonxatj[t]yx⌫⌫d⌫⌫⌫⌫⌫⌫y⌫[⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "h" #95df8078
+T0 01101100010 000 | erfedoidyhoygyzg]ryedxedoyrsycffsn][jfgtgsxsfusaahsjxxhddjnrii]jrxcsyienhtz][uatsosiofyqjuewfqu ⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫f⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫e⌫x⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫u⌫⌫]⌫ → "ềdoidyhoygyzg]ryedxedoyrsycffsn][" #51f91f61
+T1 01111110000 000 | z]riajszcg[dgiyneyixjqdjuisetnoiiuiyduxgexewjfitjuzttohziue[cwfdghzfgtgwt] ⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫g⌫⌫⌫x⌫h⌫⌫ → "z]riajszcg[dgiyneyixjqdj" #04c0c95a
+10 01101110001 000 | suenexzqntrecyfd]wtwa[hriiitjdzredwaccejor[ydjdn]hiqg]gsowxfht[acxhgj[]frwyiygxoaisarroirycuoseq⌫⌫⌫⌫⌫⌫n⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "suênqntrecyfd]wtwa[hriiitjdzredwacc " #2ba95a14
+22 01001000000 000 | [fqhtjnj[ox[n[xntgcft[awwjgjouoyurwdjxh[iedcedhescj[es]fgurcejjghnrduy]qqwqtnorogtquaxzdd ⌫⌫⌫a⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫j⌫⌫⌫⌫e⌫⌫⌫⌫i⌫x⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫w⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "[fqhtjn" #359948f7
+10 00001001100 000 | [sotjadix[zinwgrsww]fwiiwtq[hh[rioshtosgzwgwaeiwtoy[jwc]jnsfrsyezhngenayrqoc]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫y⌫⌫⌫⌫]⌫⌫⌫⌫u⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫z⌫⌫d⌫⌫o⌫g⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫  → "[sọtadĩ[zinwgrsw " #53423acb
+V0 01101101100 000 | ]rncxquqifnyjutzgrjosdoga]gd]oh]⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫ → "" #a66de5a2
+20 11110010100 000 | hs[[zrr]nyeu]rrjssustazujxxidzn[ejtzucifayatfuj[yen[]qiu]scsur[dihrjzyjzjj[dojgdf[dt[ ⌫n⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫j⌫t⌫⌫d⌫⌫⌫⌫  → "hs[[zrr]nyeu]rrjssustazujxxidzn[etucifayatfuj[y " #17c572e9
+V0 01101000100 000 | wxc[ixrx]jhzturtuangar[][wycfzggirasger[oxzdxtq]o ⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫y⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫d⌫⌫⌫  → "wxc[ixrx]jhzturtuanga " #c3ccbfc9
+10 01001111010 000 | [cexorfiyoh]hhqfz[orasegushc[wggcqwqyn[fqncc]eqwrntdzchwxj[yhgrjx⌫⌫⌫⌫⌫⌫⌫⌫r⌫a⌫⌫a⌫s⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫s⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫  → "[cèoiyoh]hhqfz[oáegushc[wggcqwqyn " #936c7d45
+T0 01101000000 000 | cojtweqstztdnhosstcezffhz]jt]jcsiagsxtx[zuxofg]ar[ijs[uygqi]uixrfq[jz[c ⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫x⌫⌫⌫⌫r⌫⌫d⌫⌫ → "cợteqstztdnhosstcezffhz]jt]jcsiagsxtx[zuxofg]ar[ij" #2ccad935
+23 01101001011 000 | yftu]erg]gzwgry]ujehcfg]wutuscr ⌫⌫⌫⌫⌫⌫⌫c⌫i⌫e⌫r⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫  → " " #638b06d4
+T2 11011111000 000 | g]][zqndzuxi]ddt[tfssydzfeiinogxnrxgtw[dijtaxiq]ifhr[tf]aoowu]eu]xet[gin]fagowwsfoagxyig⌫⌫⌫n⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "g]ôzqndzuxi]ñt[tfssydzfeiinogxnrxgtw[dijtaxiq]ifhr" #96e292fc
+11 01010010000 000 | ]x[idrgyes]ssxxytnagyxddxxxyocfx][nh[syi]u]n[wrngc]etotohtgjagijfyfiddjffjj]fzna ⌫ → "]x[idrgyes]ssxxytnagyx®xxxyocfx][nh[syi]u]n[wrngc]etotohtgjagijfyfiddjffjj]fzna" #fba2f534
+T0 11101110001 000 | uaqqxdzhy]neucyinnafigzyqosyhjdighondfjxycsax[ijuux]f]ndyf ⌫i⌫y⌫⌫⌫⌫⌫⌫⌫i⌫⌫n⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫x⌫ → "uaqqxdzhy]neucyinnafigzyq" #7b41a802
+V1 01101100000 000 | tszhogjxqggcxq]dtq]ij[aryretdaus]hesfefacyaxuwhj⌫⌫  → "tszhogjxqggcxq]dtq]ij[aryretdaus]hesfefacyaxuw " #9f929208
+13 01100100000 000 | e[u[qsuiyordrfntrdcsanfzdif[rstw]dajyorysfzyjciywho]]zfhifxh[weer ⌫⌫⌫⌫⌫r⌫⌫⌫f⌫⌫⌫⌫  → "e[u[qsuiyordrfntrdcsanfzdif[rstw]dayoy\u{309}sfzyjciywho]]zfh " #0fda04b6
+10 11101001000 000 | xieezzxxhuwxh]jetgqzqnsqyz]ugtnexrfh[s[qinhfxcrfxoz ⌫⌫j⌫⌫⌫c⌫⌫⌫⌫⌫⌫[⌫h⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫ → "xiêzzxxhuwxh]jetgqzqns" #8375e24e
+10 01100001001 000 | s]ajhzjxjtzhoztt[isjzssqxiszszjf[cyq[uxagrf]ns]yexycqoansyrtes[uissgfozr[swua]za⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫w⌫⌫⌫ → "s]ạhtzhoztt[isqxiszszjf[cyq[uàg]ns]yeỹcqoa" #585fa1d8
+10 00101000110 000 | xe[xfywxrqoqeutegq]eoiwfyyd]czfuqeofdaytss[tsaezwueqwid]zgrijg[nd]aqu[sqrswdnqoraufefrndaur[s]]ne]f⌫⌫⌫⌫⌫]⌫⌫⌫f⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫n⌫r⌫d⌫u⌫⌫q⌫s⌫⌫⌫d⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫[⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫d⌫q⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫c → "xe[xfywxrqoqeutegq]ec" #cf7fb89c
+T0 00000000010 000 | gnsgzhgdctr]onti]qqyss]dtsrzgoieonansjjjcnwquu]inxyzsjundgfsjewfeisournroh ⌫⌫⌫e⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫d⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫ → "gnsgzhgdctr]onti]qqys]dtsrzgoieonanjjcnwquu]inx" #1f0640b9
+10 01001000011 000 | hgoagjzgr[[iyoz[e[o[wzx[dtcjc[gce]oecezgizhi]aisejaaegsginonwfywicizqucdtweet]xreiqgguhogsrwfyefu⌫⌫⌫⌫o⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫a⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫j⌫⌫e⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫e⌫⌫u⌫⌫⌫⌫  → "hgoagjz " #ed94391f
+V2 11001111110 000 | ofwjzaonzseerjaohasz]uifnwq]njgnndwqrn]fayzwddwtjznucwr[rangioyrzgfxeawy ⌫⌫⌫a⌫z⌫q⌫⌫⌫i⌫⌫⌫a⌫⌫⌫⌫g⌫s⌫h⌫⌫f⌫⌫w⌫a⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫y⌫⌫⌫⌫ → "ofwjzaonzs" #2b4ea1f0
+10 01111000001 000 | yjizgerddinhcqzfoarxftsctfzwwoxecwcwsjwgeqftxc[yeordhuyzuzourjjo]cxfic]gyenxaq]dqdeuoqq ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫i⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫q⌫[⌫⌫r⌫⌫⌫f⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫h⌫⌫⌫⌫⌫i⌫  → "yigerđinhcqzfoar " #0615abcd
+V0 01000110000 000 | xij[dsfee]]hcgzw[fzannhxejtyeyzyzuhwed[tsacxghatnhzsqaazsr[fwfdj⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫g⌫⌫⌫⌫f⌫[⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "xij[ds " #91cb440a
+10 00001000001 000 | reozhrgtrhwaontyuqejccrruaaofztwxu]jxyeihdzd[rqtirzygtunzrfgj[zq[nrquz[sfqhyt[jxrsqz[[cfqoaefdwwet ⌫a⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫z⌫⌫⌫  → "reozhrgtrhwaontyuqẹccrrưaotxu]jxyeihdzd[rqtiygtunzrfgj[zq[nrquz[sfqhyt[jx " #c3e6a456
+V2 00100000100 000 | tndwqwu[soejuytaawxhqqrnqquofhz]ohetz]sjg[]i[qqssrje]enn]jxud[ggzzyfjghrdj]hxauefqjifg⌫⌫⌫⌫⌫w⌫ → "tndwqwu[soejuytaawxhqqrnqquofhz]ohetz]sjg[]i[qqssrje]enn]jxud[ggzzyfjghrdj]hxauef" #393d9aa8
+T2 01010100000 000 | ]czhesijo]qrwz[xuy[x]jo]ftrhcgirwqycf[cy[q]x[r[y ⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫c⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫x⌫⌫a⌫⌫⌫⌫⌫⌫]⌫ → "öczhes" #7071606e
+V0 01001000100 000 | ciodwsjcxfi[[ayht]ueufojxyefdrijsdcrwicnnqrqzqchga]cwtw]wuqcgocn[ggeiacg]e[gsj⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫e⌫  → "ciodwsjcxfi[[ayht]ueufojxyef " #28db15bb
+20 01100001000 000 | quftiuayyjswanfthgrzzexjxddyzafxfgizdydtwwiezarntdhqnfq ⌫⌫⌫ → "quftiuayyjswanfthgrzzexjxđyzafxfgizdydtwwiezarntdhqn" #90ae5b26
+V0 01010010000 000 | ngiocojzghud]xfaj]gs[usr][]zny]rtghdgt⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫j⌫f⌫⌫⌫⌫⌫⌫r⌫s⌫y⌫ → "ngiocojzghud" #3f8d1d54
+T0 01001001000 000 | zjt]nn]s]dhccj[[ury]uqudaexexodnrhfhgrsyuxsrqnzgghyqs]y[urrewhseogiqzcneshewj]jyrcyyfway]xfi]ue[ ⌫u⌫  → "zjt]nn]s]dhccj[[ury]uqudaexexodnrhfhgrsyuxsrqnzgghyqs]y[urrewhseogiqzcneshewj]jyrcyyfway]xfi]ue[ " #cdf092da
+13 00011001110 000 | stuzoc[i][dqrathwj[ou]yfigoqqsnf[qjaqfgqjynfcisduirsh[dhshxfxqxyhgnroaeqferrc⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫e⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "stuzoc[i][dqrathw" #e3717ab8
+21 11111100000 000 | xnqqjsgq[o]jt[]ggqcezqzcaahjjtdqrajwyencsujsihoxwwsrisgiafso]owodje[[utr ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "xnqujsgq[o]jt[]giqcezqz " #19627d2a
+T0 01011011000 000 | [dhox[uf]zqyuxsgejgrhfyqyz[xfcyjufureisteyqnozjofqsufzwzythaxgojtzowuwazdioundgdxeeadg[⌫⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫x⌫⌫⌫⌫⌫s⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫t⌫⌫t⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "ơdhox[" #3f364f49
+T0 00101100010 000 | qitsdow]cjuaq[[dnwgceuuj[fetuhhdoaqutynxcyqqhxdgoshrytdnhgqaxozzncnntgyg]jfc]]qgd ⌫⌫⌫z  → "qítdơ]cjuaq[[dnwgeuuờetuhhdoaqutynxcyqqhxdgóhrytdnhgqaozncnntgyg]jfc]]qz " #238519b9
+V0 01101101000 000 | [znfizcstarotgsneosifnyjcwwtisccuft]zjxagdhutzjxnwto⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫o⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫c⌫⌫⌫j⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫  → " " #fcb9d034
+20 11001010100 000 | jhxszd[tyjyjcniqutqarrqigcddxqzatugeatcnnig]wudffrdyiaazrydxqe]r]fnhezfry]sxajariuj[j ⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "jhxszd[tỵyjcniqutqarrqigcđxqzatugeatcnnig]ưudffrdyiaazrydxqe]r]fnhezfry]sxa " #ced9a3c9
+10 01111110001 000 | nss[xyuwrfrjjfuewrdohnrusiocfch[fzxzcnd[rsdcxahiedxdzwn]cgesfaw]hucywxiyjc[znrnuuwdssayydj ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫o⌫⌫⌫⌫⌫]⌫s⌫⌫  → "nss[xyuwrfrjjfuewrdohnrusiocfch[fzxzcnd[rsdcxahiedxdzwn]cges " #de843cb9
+T2 00001100100 000 | ]jxohs[i[awuonwhtqaeecy]yfnd[yo]trrjzysstyydes]e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫]⌫⌫ → "öõohs[iôauonhtqaeâcy]yøn" #9f077360
+10 01000000100 000 | uun]unuhjfgdtas]]h]octexhysanawxfqucuhfjedurnzcgwrgdere]dyzywsciftjz]yyqh ⌫⌫⌫⌫⌫y⌫⌫f⌫a⌫⌫⌫⌫⌫u⌫f⌫⌫⌫⌫⌫⌫⌫⌫f⌫q⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫f⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "uun]unuhjfgdtas]]h]octexhysanawxf " #52335ee2
+12 11001100110 000 | hsohuqgws[rou]jex]renzcc]zcaaqe ⌫i⌫⌫d⌫⌫⌫w⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i  → "hsohuqgi " #ec0674e6
+21 00000101000 000 | fizergnsihscxgsanoj]zoshwiyaojnie[rrqghxzrdunref]uqgafein]h]zfoef⌫⌫⌫⌫z⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫y⌫⌫⌫⌫⌫j⌫⌫⌫⌫h⌫⌫o⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫w⌫⌫⌫⌫⌫⌫⌫ → "" #9bc7568e
+T0 01000001000 000 | yts[fi]nqrththahntjuqwshrdtf[oah]qwh[yn[cnuayyhc]ry[qidgcnt]xjdijtwax]wctwfeqij ⌫⌫h⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫n⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫j⌫⌫⌫⌫⌫⌫  → "yts[fi]nqrththahntjuqwshrdtf[oah]qwh[yn " #8c0a4a7b
+11 11001000010 000 | a]d[nsgiej[gox]sexazgrrjggixw[wa[ztftycejwdqyzuouxucf[]qwgjs]riuefxajitqd⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫d⌫⌫⌫q⌫⌫⌫f⌫⌫o → "a]d[nsgiej[gâ]seagrrjggixw[wa[ztftycejwdo" #3a7d5d90
+20 01011101101 000 | n[srtydxhadyxaiufhxgydcrdwxiexsxhcjwtaqfeusrahao[qi][gcrdojdrodaqciunzjiiznynsdf[unueawajfxd   → "n[srtydxhadyxaiufhxgydcrdwxiexsxhcjwtaqfeusrahao[qi][gcrdojdrodaqciunzjiiznynsdf[unueawajfxd  " #4e1f11e1
+10 01100110100 000 | cqgfcrqrq[cxooyqcu[ueehn]yfnegfhdyzzdq⌫r⌫⌫⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫n⌫⌫⌫  → "cqgfcrqrq[cxooyqcu[uêhn " #6aa77691
+20 01011100000 000 | aff[u[ituctxsoazjnschxrnjcrjagxgrdhwoyty]cxtcdxdsfdwfh]cxoa]xi[utf]rwitwtwzafneddtcwys⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫⌫w⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫⌫f⌫x⌫⌫r⌫⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫h⌫⌫⌫⌫⌫⌫ → "af[u[ituctxsoazjnschxrnjcrjagxgrdhwoyty" #9c1f652a
+22 00001000011 000 | gghryn[ti]hjicawayufggjeftjaaituwwyzyfejsniywfhjyg⌫j⌫⌫e⌫⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫r⌫⌫⌫⌫⌫⌫ → "gghryn[ti]hjicaâyøugg" #e46e0fb2
+12 01011101010 000 | cetjqxssdohznuaxtrdywiqedaainxidqnnw]oy[]f[zxf⌫o⌫⌫⌫⌫⌫⌫⌫⌫  → "ceïtqxssdohznuaxtrdywiqedaainxidqngw]o " #7338bc76
+V4 01101001000 000 | ozgcttsuyos[]acyxxeo[zyrydoyasriufosy]dtj[gfjdcqaqtd[xjwscsxzunrxf[nf]scdhga ⌫⌫⌫⌫⌫⌫⌫  → "ozgcttsuyos[]acyxxeo[zyrydoyasriufosy]dtj[gfjdcqaqtd[xjwscsxzunrxf[nf] " #eae0d339
+V0 01011001000 000 | u]fsztgnxcegheesywzuftgeudjyor]ic[[t]sd[fr]afsyrjjhdq]wjnquonnsxh[dj[rqequzndayccuwfjqwcshwf ⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫⌫x⌫g⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫⌫f⌫⌫⌫  → "u]fsztgnxcegheesywzuft " #79ea7962
+13 01000100100 000 | iuygj[cinthtfoaiawohoegw[[xhwoo[ ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "iuygj[ci" #5337d7cc
+22 01000000000 000 | nsuuqyandiiyjzatjzxwxigjs]ncjnzsaxtyrurijytsosuyts]aywdxngcnxyuohewucesnz]xyhd[h[rhhsxirtn[ccny⌫⌫⌫⌫⌫i⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫[⌫⌫⌫⌫⌫f → "nsuuqyandiiyjzatjzxwxigjs]ncjnzsaxtyrurijytsosuyts]aywdxngcnxyf" #d49b7ddb
+10 00011111010 000 | snzsjhssttcxjafj[ayxditnnhttc]qts[xwghtrgis⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫a⌫⌫w⌫⌫⌫⌫⌫a⌫⌫⌫c⌫⌫⌫⌫⌫e⌫⌫⌫⌫c⌫n⌫⌫⌫⌫⌫  → "snzsjhs " #8b34c011
+10 01101110000 000 | jwenctna[ri[z[uoxw]a]iihnih]qacadi]eoieohq[nzsrifxi]no⌫⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫u⌫⌫]⌫⌫c⌫⌫⌫⌫⌫  → " " #42277ad9
+10 11101010001 000 | ooxj[to[cicady[qhiadsrnxnrzweuogzj[cnxaf[gdsudezweggfexrnzzosxjx[onh]xgdxthg[yuhiweugoeczhscfjgcsir⌫⌫r⌫⌫⌫⌫⌫⌫⌫⌫q⌫]⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫h⌫⌫q⌫⌫ → "ộ[to[cicady[qhiadsrnxnrzweuogzj[cnx" #e7a4b802
+T4 00001100000 000 | giyquujussnfoyonj[z[unoqaic[snn ⌫q⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "giyquuòussnfoyòon[z[un" #cf1621ad
+20 00001010000 000 | icuthccufaiae[]rnjiraejuieuafhn]cn] ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫ → "icuthccuài" #77c7dcf1
+T0 01000010000 000 | ica]xeannngtf]udwfsaye[fooh]]jxyfuyhhro]asyheftnuaxawanrrus] ⌫⌫r⌫⌫⌫o⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫n⌫⌫⌫⌫q⌫  → "ica]xeannngtf]udwfsaye[fooh]]jxyfuyhh " #3fe49535
+T2 00111000010 000 | rdgoxwf[cccchix[uyu[t]icuofyfhqc]fqteyjssxyc ⌫⌫q⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫⌫⌫⌫x⌫⌫⌫  → "rdg[chchhó[uyu[t]icuofy " #08a8dbc2
+10 11110101010 000 | dcyigcc]w]aaaxzzyaxys]zcnjysx]yqjefucqujnnywd]qa]tqfzazctrn[rz[wxghrrafjozdczhhwcz⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫ → "dcyigch]w]aaxzzyaxys]zcnjysx]yqjefucqujngywd]qa" #04a61eba
+V0 01001010100 000 | dwdgidfexfezwaodhqayuyd]egwaxayhzore[wext]eycxr[s]fhnedzti[idewqcsz⌫⌫⌫⌫⌫r⌫r⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫d⌫⌫⌫⌫y⌫⌫⌫⌫y⌫⌫⌫⌫⌫⌫⌫⌫⌫g⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫ → "dwdgidfexfezwaodhqayuyd]eg" #b0972901
+T0 01101001000 000 | saiaygugjcyyxiugtuxarwzjayff[y⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫⌫⌫⌫⌫⌫ → "saiaygugjcyyxiu" #64feaf2e
+T0 10101110010 000 | o]fzyyrsnixcoiyf]gj]djeufjoacwo[i[yufczdxstahafsgaiihrtsgttnqxqxnotuggj[qutur]fgd]xoznaea ⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫u⌫⌫⌫⌫⌫u⌫⌫⌫⌫⌫⌫⌫⌫⌫c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫[⌫o⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫⌫o⌫⌫ → "" #3e0a7de0
+V1 01101000101 000 | [ajdjw[f[uhyjxr[ogii]gnt[gj[irxoffhxifrqise]]cowuzzgshhidyfw]ianjntgigsjj]dgrxwrn⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫f⌫e⌫⌫j⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫⌫e⌫⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫f⌫⌫⌫⌫⌫⌫  → "[ajdjw[f[uhyjxr[ogii]gnt[gj[irxoff " #2bfb612d
+22 00010100000 000 | c[unheizhdsxun[qi]jufae]fginqxgj[tja⌫⌫⌫[⌫⌫⌫h⌫⌫⌫⌫  → "c[unheizhdsxun[qi]juaøe]fgin " #fe38431a
+T0 00111010101 000 | yftheiihyncsgdhhynrxo]uyurty[oriei]yfzcycojcouwerdrxxsoffo[]de ⌫⌫⌫o⌫⌫⌫⌫⌫h⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "ỳtheiihyncsgdhhynrxo]uỷuty[ỏiei] " #55fbd397
+T2 01000110100 000 | sjoqgjgjnfh[dyxciwhcwzga[qaezsysaitwnge[[fqrdjyuonstysz[uwnht]qtc[f⌫⌫⌫⌫⌫⌫e⌫⌫⌫u⌫  → "sjoqgjgjnfh[dyxciwhcwzga[qaezsysaitwnge[[fqrdjyuonstysz[uwn " #7cb6f584
+T0 01001000000 000 | fwutaojtxfcaxu[zwdgqqwgfii]oyz[ciwhxij]uuzjqohawgudfeighjxuhywouzzc⌫⌫⌫⌫s⌫w⌫o⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫o⌫⌫a⌫⌫⌫⌫[⌫⌫⌫ → "fwutaojtxfcaxu[zwdgqqwgfii]oyz[ciwhxij]uuz" #4eb435f0
+V0 01101101001 000 | odshs[yx]jz]c[gtoeeyo]wjec]dtxcynnfwxftzauq]ssefxatdt⌫⌫⌫[⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "odshs[yx]jz]c[gtoeeyo]wjec]dtxcynnfwx" #e49cdb24
+10 01001000101 000 | tfeiyewgfxdqf]igohafzuiahxddri⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫e⌫⌫⌫⌫⌫c⌫f⌫⌫⌫⌫[⌫⌫y⌫⌫u⌫ → "tfeiy" #28d16b51
+V4 10010010100 000 | iy[o]j[ywjt]gftwieiehcryysoqsraw⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫y⌫⌫⌫⌫⌫c → "iy[o]j[ywjt]gc" #5da6104f
+V1 00101000000 000 | xtdaouf[ejfwqrr[grrgcnjwghxehc ⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫a⌫n⌫⌫j⌫⌫⌫⌫⌫]⌫⌫⌫⌫⌫⌫s⌫⌫c⌫  → "xtdaouf[ej " #33067fec
+20 00011100100 000 | orhofjaci]jq[huo]d]gejqfdhacfj[xardtraeeox]rqgzweqrds]ctfq]qengxs]rnstqiihqecihrjjqwfxw⌫⌫s⌫⌫⌫⌫⌫⌫⌫n⌫d⌫⌫⌫⌫[⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫]⌫d⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫⌫w⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫t⌫⌫⌫⌫⌫⌫⌫⌫q⌫⌫⌫⌫⌫⌫] → "ỏhoạci]jq[h]" #574bcd66
+V0 01010110100 000 | rgyznoqzcwzzurwooyhnfoqqeras]oxawuxaiz[ngaxwya[ehi[qwnihrotdqt ⌫w⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫ → "rgyznoqzcwzzurwooyhnfoqueras]oxawuxaiz[ngaxwya[ehi[qwn" #e0bd7791
+V0 00101001000 000 | qdy[rqtwsnhjyucdsdhrhhxdsufoftyhnr[jaejtu[agzhryogedugeugxh[ndca ⌫⌫⌫ → "qdy[rqtwsnhjyucdsdhrhhxdsufoftyhnr[jaejtu[agzhryogedugeugxh[nd" #de1c7510
+T0 01011010111 000 | niwhxoicuoshjsixdajtyhtzyceunogoiyy]dzhdjaqfdgusnrr]]xe[r ⌫⌫⌫⌫⌫⌫o⌫e⌫⌫⌫⌫⌫⌫  → "niwhxoicuoshjsixdajtyhtzyceunogoiyy]dzhdjaqfdgu " #1b0585da
+22 01001110001 000 | oiohqaiszwa[igent[]efurt]ehjzsgcyxhidssuc]]ix[ozhuruhjfizaj ⌫⌫⌫⌫u⌫⌫[⌫⌫a⌫⌫  → "oâihqaiszwa[igent[]eûut]eùhgcyxhidssuc]]ó[ozhuruh " #30dfaff8
+V1 01101000000 000 | nejdfxg]carjx[o[undstzc[dtjrrwziwu[dczxfzdguaysccszhwzxreojfaqzi]c⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫d⌫⌫⌫⌫⌫s⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫  → "nejdfxg]carjx[o[un " #70a97278
+T0 01001010000 000 | osgurufcjtrj]exchqjjeaazxrqncedcsonquw[wszfntwz[fooxycsccuxx⌫⌫⌫c⌫r⌫⌫⌫i⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫z⌫⌫⌫⌫n⌫⌫⌫⌫⌫⌫y⌫⌫  → " " #86fb485c
+20 01110101001 000 | ncixstnwjoyrcrxanofrojhzfh]]ng[zugiw[tnaqsn[o]dahsidchsezusxex[urd⌫⌫⌫⌫⌫⌫a⌫j⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫e⌫e⌫⌫w⌫⌫⌫o⌫e⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫⌫⌫⌫⌫⌫⌫⌫x⌫⌫⌫[⌫q⌫⌫⌫⌫⌫i⌫⌫⌫x⌫⌫  → "ncixs " #17eb5f82

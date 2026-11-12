@@ -1,0 +1,14 @@
+[package]
+name = "nvrkey-settings"
+description = "NVRKey's settings window (Slint), shared by every platform; runs in its own process"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+nvrkey-app.workspace = true
+nvrkey-engine.workspace = true
+slint = "1.18"
+
+[build-dependencies]
+slint-build = "1.18"

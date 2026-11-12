@@ -1,0 +1,22 @@
+[package]
+name = "nvrkey-macos"
+description = "NVRKey for macOS: an event tap and a menu bar item around nvrkey-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "nvrkey"
+path = "src/main.rs"
+
+[dependencies]
+nvrkey-app.workspace = true
+nvrkey-engine.workspace = true
+nvrkey-settings.workspace = true
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-app-kit = "0.3"
+objc2-core-foundation = "0.3"
+objc2-core-graphics = "0.3"
+dispatch2 = "0.3"
+objc2-service-management = "0.3"

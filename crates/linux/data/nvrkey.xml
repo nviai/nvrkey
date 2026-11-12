@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IBus component for NVRKey: install to /usr/share/ibus/component/nvrkey.xml.
+     ibus-daemon runs <exec> when the engine is first used, then waits for <name> on its bus. -->
+<component>
+  <name>org.freedesktop.IBus.NVRKey</name>
+  <description>NVRKey (NVIAI Vietnamese Rust Key) Vietnamese input method</description>
+  <exec>/usr/lib/ibus/ibus-engine-nvrkey --ibus</exec>
+  <version>0.1.0</version>
+  <author>NVIAI</author>
+  <license>GPL-3.0-only</license>
+  <textdomain>nvrkey</textdomain>
+  <engines>
+    <engine>
+      <name>nvrkey</name>
+      <language>vi</language>
+      <license>GPL-3.0-only</license>
+      <author>NVIAI</author>
+      <icon>/usr/share/icons/hicolor/128x128/apps/nvrkey.png</icon>
+      <layout>us</layout>
+      <longname>NVRKey</longname>
+      <description>Vietnamese: Telex, VNI (NVRKey)</description>
+      <rank>80</rank>
+      <symbol>V</symbol>
+      <setup>/usr/lib/ibus/ibus-engine-nvrkey --settings</setup>
+    </engine>
+  </engines>
+</component>

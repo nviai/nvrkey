@@ -1,0 +1,7 @@
+[package]
+name = "nvrkey-engine"
+description = "NVRKey's Vietnamese input engine, ported from OpenKey"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
