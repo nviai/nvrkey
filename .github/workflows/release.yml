@@ -28,7 +28,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - run: sudo apt-get update && sudo apt-get install -y libfontconfig1-dev
       - uses: Swatinem/rust-cache@v2
-      - run: cargo test --workspace
+      # the macOS crate needs Apple's frameworks; it is built and tested on the Mac
+      - run: cargo test --workspace --exclude nvrkey-macos
 
   windows:
     strategy:
