@@ -115,6 +115,25 @@ const UNICODE_COMPOUND_APPS: &[&str] = &[
 ];
 /// Apps without the browser workaround (they replace by selecting).
 const NO_RECOMMEND_WORKAROUND_APPS: &[&str] = &["com.apple.Spotlight"];
+/// Terminals, by prefix: no suggestion list eats backspaces there, and the invisible character
+/// does harm. A shell without a UTF-8 locale (common over ssh, when the server lacks the Mac's
+/// locale) reads its bytes as Meta keys: U+202F starts with 0xE2, Meta-b, "backward word", so
+/// the cursor jumps to the start of the word and the rest lands there ("clear" → "aclea").
+const TERMINAL_APPS: &[&str] = &[
+    "com.apple.Terminal",
+    "com.googlecode.iterm2",
+    "com.mitchellh.ghostty",
+    "net.kovidgoyal.kitty",
+    "org.alacritty",
+    "io.alacritty",
+    "com.github.wez.wezterm",
+    "dev.warp.Warp",
+    "co.zeit.hyper",
+    "org.tabby",
+    "com.termius",
+    "com.raphaelamorim.rio",
+    "dev.commandline.waveterm",
+];
 /// OpenKey's `_unicodeCompoundMark`.
 const UNICODE_COMPOUND_MARKS: [u16; 5] = [0x0301, 0x0300, 0x0309, 0x0303, 0x0323];
 
@@ -460,6 +479,7 @@ impl Driver {
 
     fn use_recommend_workaround(&self, app: &str, host: &mut dyn Host) -> bool {
         self.settings.fix_recommend_browser
+            && !is_terminal(app)
             && !host.spotlight_visible()
             && !NO_RECOMMEND_WORKAROUND_APPS.contains(&app)
     }
@@ -622,6 +642,10 @@ impl Driver {
             shift: data & CAPS_MASK != 0,
         });
     }
+}
+
+fn is_terminal(app: &str) -> bool {
+    TERMINAL_APPS.iter().any(|p| app.starts_with(p))
 }
 
 fn is_unicode_compound_app(app: &str) -> bool {

@@ -1,5 +1,5 @@
 # Common English words typed with Telex (default settings), then space.
-# Only the words that don't come out as typed: 42 of 183.
+# Only the words that don't come out as typed: 45 of 183.
 this  → "thí " #6b4060b6
 was  → "ứa " #77707881
 were  → "uể " #034547ae
@@ -31,6 +31,9 @@ post  → "pót " #fa9c2ba0
 host  → "hót " #fa9c2ba0
 cost  → "cót " #fa9c2ba0
 most  → "mót " #fa9c2ba0
+offline  → "ofline " #43193b00
+office  → "ofice " #44ae2cc9
+coffee  → "cofee " #c6346bc9
 tree  → "trê " #4d00b360
 see  → "sê " #05443cce
 seen  → "sên " #df8e4551

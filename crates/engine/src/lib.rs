@@ -151,20 +151,23 @@ mod tests {
 
     #[test]
     fn restores_keys_undone_by_accident() {
-        assert_eq!(
-            telex("coffee office offline tests affair "),
-            "coffee office offline tests affair "
-        );
-        // (OpenKey: "cofee tets")
+        // the undoing key was typed earlier in the word, not right before
+        assert_eq!(telex("tests "), "tests ");
+        // (OpenKey: "tets")
     }
 
     #[test]
     fn keeps_deliberate_telex_undo() {
-        // a doubled key at the end of a word types its letter: "ass" → "as", "passs" → "pass"
+        // a doubled key undoes its transformation and types its letter once: "ass" → "as",
+        // "passs" → "pass"
         assert_eq!(telex("ass "), "as ");
         assert_eq!(telex("pass "), "pas ");
         assert_eq!(telex("passs "), "pass ");
         assert_eq!(telex("dd ddd "), "đ dd ");
+        // inside the word too: the word shown before the space stays ("serrver" was typed back
+        // as it was keyed, once the space ended the word)
+        assert_eq!(telex("serrver lisst tesst "), "server list test ");
+        assert_eq!(telex("cofffee "), "coffee ");
     }
 
     #[test]

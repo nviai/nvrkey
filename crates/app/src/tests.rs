@@ -189,9 +189,9 @@ fn browser_workarounds_give_the_same_text() {
         let mut s = Setup::new(settings);
         s.host.app = app.to_owned();
         s.host.spotlight = spotlight;
-        s.type_text("Tieengs Vieetj coffee ");
+        s.type_text("Tieengs Vieetj tests ");
         let text = s.text().replace(['\u{202f}', '\u{200c}'], "");
-        assert_eq!(text, "Tiếng Việt coffee ", "{app}");
+        assert_eq!(text, "Tiếng Việt tests ", "{app}");
     }
 }
 
@@ -234,8 +234,8 @@ fn legacy_code_tables() {
 #[test]
 fn restore_then_control_key() {
     let mut s = Setup::new(Settings::default());
-    s.type_text("coffee\tvieetj\t");
-    assert_eq!(s.text().replace('\u{202f}', ""), "coffee\tviệt\t");
+    s.type_text("tests\tvieetj\t");
+    assert_eq!(s.text().replace('\u{202f}', ""), "tests\tviệt\t");
 }
 
 #[test]
@@ -245,10 +245,10 @@ fn step_by_step_gives_the_same_text() {
         settings.send_key_step_by_step = true;
         settings.fix_recommend_browser = false;
         let mut s = Setup::new(settings);
-        s.type_text("Tieengs Vieetj coffee nguowif\u{8}\u{8}");
+        s.type_text("Tieengs Vieetj tests nguowif\u{8}\u{8}");
         assert_eq!(
             s.text(),
-            encoded("Tiếng Việt coffee ngư", table),
+            encoded("Tiếng Việt tests ngư", table),
             "{table:?}"
         );
     }
@@ -438,6 +438,43 @@ fn random_typing_in_every_code_table() {
                     "{table:?} graphemes {graphemes}: {input:?}"
                 );
             }
+        }
+    }
+}
+
+#[test]
+fn terminals_get_no_invisible_character() {
+    // over ssh, a shell without a UTF-8 locale reads U+202F as Meta-b and moves the cursor
+    for app in [
+        "com.apple.Terminal",
+        "com.googlecode.iterm2",
+        "dev.warp.Warp-Stable",
+    ] {
+        for (spelling, input, expected) in [
+            (false, "clear ", "cleả "),
+            (true, "clear server Tieengs ", "clear server Tiếng "),
+        ] {
+            let mut settings = Settings::default();
+            settings.engine.check_spelling = spelling;
+            settings.engine.restore_if_wrong_spelling = spelling;
+            let mut s = Setup::new(settings);
+            s.host.app = app.to_owned();
+            for ch in input.chars() {
+                let k = key_for_char(ch).expect("typable");
+                let out = s.key(
+                    k & CHAR_MASK,
+                    if k & CAPS_MASK != 0 {
+                        modifiers::SHIFT
+                    } else {
+                        0
+                    },
+                );
+                let invisible = out.actions.iter().any(
+                    |a| matches!(a, Action::Text(t) if t.contains(&0x202F) || t.contains(&0x200C)),
+                );
+                assert!(!invisible, "{app}: {:?}", out.actions);
+            }
+            assert_eq!(s.text(), expected, "{app}");
         }
     }
 }

@@ -639,7 +639,7 @@ T4 01100010000 000 | D[twky1:!l  .avy ⌤b🖱i → "Dotwky1:!l  .avy ⏎b|i" #4
 V0 01100001100 000 | ⌃n r9[en:n]rrp ⌫S⌫xr 7q!⌫⌫6gs⌫u⌫3ve3 → " r9nrrpxr 76g3ve3" #21d572c2
 10 01000000000 000 | 🖱waeiu[aSem[en:o] → "|waeiu[áemo" #3e744191
 20 01111110000 9cc | [spell-off]Y9f⌫hhg7 g [ 9⌫X ee [new-word]x🖱⌫nojo gJ[c⌫to🖱  → "Y9hhg7 g [ X ê xnộ gJ[to| " #deb4350d
-20 00011001100 000 | ovgIR ulb2essod.w alu'xk ym [en:s][⌫e ←;j) → "ovgỈ ulb2essod.ư alu'xk ym se ;j)" #fe947076
+20 00011001100 000 | ovgIR ulb2essod.w alu'xk ym [en:s][⌫e ←;j) → "ovgỈ ulb2esod.ư alu'xk ym se ;j)" #60a9a2c6
 23 01101100100 bb0 | ⌫dS[engine-off:false]↓ ⌫[new-word]x:m⇪k⇪o ⇪sO⇪c⇪v⌫⇪x⇪t⇪c\⇪t ⇪t↑⇪y7 → "dSx:mKO SOCXTC\\T TY7" #991b7879
 12 01101101011 be9 |  oaq⌃hrrlmrao k[en:T]s  x⌫jfzrv;k f → " oaqrrlmrao kTs  jfzrv;k f" #1f42c1c9
 20 00101101111 22b | eb⇪k ⇪s⌫⇪d⇪r ⇪r⌫⌃r⌫⇪z ⇪w⇪p⇪wJ🖱 ⇪w G  ⇪b⇪d⇪f → "ebK DRZ ƯPWJ| Ư G  BDF" #2b741fb6
@@ -1402,7 +1402,7 @@ V0 01111000100 000 | hlc6o7🖱9db⌫t ⇪h⇪c0 ⇪l!/⇪e⇪p " .⇪u6 → "hl
 10 01100000011 000 | ixxa]⌫y⌃y  Bk)5k5⌃c⎋p ER⌫g⌫j lpq → "ixay  Bk)5k5p j lpq" #372dc818
 24 01100100100 f3a | nnskIsoo8K ⌫]bs[en:u]5⌫kd⌫ymg → "nnskIsoo8K]bsukymg" #3163ca72
 V0 00101101000 fb3 | x←⇪e8⇪q3⇪l⌫4 ⇪d ⇪u → "xE8Q34 D U" #8946970a
-10 00001111100 d3d | h ofak eu🖱r!tg [en:a][spell-off]oWws; → "h oàk eu|r!tg aoWws;" #aa74baf5
+10 00001111100 d3d | h ofak eu🖱r!tg [en:a][spell-off]oWws; → "h oàk eu|r!tg aows;" #0d143363
 V0 11001001000 000 | \⏎C 1a7[en:o]e Oq v[spell-off]a-Y → "\\⏎C 1a7oe Oq va-Y" #391bf19c
 V3 01111011001 000 | S)c LGb 3drR g86H'ixt b6Pi → "S)c LGb 3drR g86H'ixt b6Pi" #0cf04ad2
 10 01101000110 000 | ;r[ q[engine-off:true]pk ⌫bcpxpY[new-word]gleV ;j[ → ";r[ qpkbcpxpYgleV ;j[" #58647a87
@@ -1985,7 +1985,7 @@ V4 01100100000 110 | [new-word][en:r];e → "r;e" #0c153716
 V0 01000000000 000 | 4🖱[spell-off]⇪o ⇪d:⇪v⇪d⇪h⇪h⇪k⇪e⇪q5⇪c⌫L[new-word]⇪h⇪o 5⇪i2⌃c ⇪g ⌫1 1⇪lU 9⌫ → "4|O D:VDHHKEQ5LHO 5I2 G1 1LU " #94d08f3b
 V0 00111100001 eb3 | ⌫nu3Md⌫gp⌃d → "nủMgp" #67c29202
 T0 00011110000 5ce | ex⌫(   ⏎⇪r⌫⇪y⇪n⇪p⇪i]⌫⇪y⇪a⇪o ⇪z(←⇪r  → "(   ⏎YNPIYAO Z(R " #652c46fc
-13 01101100010 56d | s⌫⌫iaj [en:q]ExxldNHW 🖱🖱D → "i\u{323}a qExxldNHW ||D" #fb03ee9e
+13 01101100010 56d | s⌫⌫iaj [en:q]ExxldNHW 🖱🖱D → "i\u{323}a qExldNHW ||D" #b4b0e204
 20 01101000000 000 | =s[spell-off]⌃gI⌫ alzgh [`m mE xb⇪z⇪k⇪r⇪q⇪e⇪d⇪r⇪d⇪g⌫⇪y → "=s alzgh [`m mE xbZKRQEDRDY" #00c2ec96
 10 01000000010 000 | w[kk⌫(n7oa → "w[k(n7oa" #f18d05e0
 T0 00001000010 000 | o f sw9rq⎋P[en:g]wjhllouog mlqPr⌃oPq  → "o f sư9rqPgựhllouog mlqPrPq " #92677abf
@@ -2771,7 +2771,7 @@ V0 01101010010 000 | v⌫hyya hhn⌫66vlx⌃q3o a  \3t x6⌫bs → "hyya hh66vlx
 T3 01010110000 5bd | oa → "oa" #513891b7
 20 00100100100 7cf | vrT🖱 xmlop sDsv⌫cu↑Ef']x←[new-word] → "vrT| xmlop sDscuÈ']x" #9d4d3f34
 10 11001110010 e44 |  eo7[new-word]d[new-word]Zd⌫ns🖱dbo o9  → " eo7dZns|dbo o9 " #67cad087
-12 00101010000 000 | !irrp.)6⌤ k ⌫d u⌫smxeSA⌫ [yuRg-⇪a⌃s[engine-off:false]⇪i⇪v⇪g⇪u⌫⇪p9⇪tE⇪n- → "!irrp.)6⏎ kd smxe [yûug-AIVGP9TEN-" #8a02528c
+12 00101010000 000 | !irrp.)6⌤ k ⌫d u⌫smxeSA⌫ [yuRg-⇪a⌃s[engine-off:false]⇪i⇪v⇪g⇪u⌫⇪p9⇪tE⇪n- → "!irp.)6⏎ kd smxe [yûug-AIVGP9TEN-" #b7fd6eab
 V0 00011100110 afc | gtems '  63 5k[engine-off:false]⌫tvvyl/q2=a ⌫6o⌃np 4-⌫q ←  → "gtems '  63 5tvvyl/q2=âop 4q  " #32ccf42f
 T0 00000010000 000 | ⌫b⌫ → "" #13f60109
 V0 00001000000 000 | e⌫G.6 → "G.6" #3e50c4cf
@@ -2962,7 +2962,7 @@ T0 01100011100 000 | flm⌫ ]l \ → "fl ưl \\" #3b1cc14a
 13 00001010000 000 | jqezu qe[⌫V ([d → "jqezu qeV ([d" #fc7ca3dc
 20 01101000001 000 | xx sbhK!xaw⌫a9 → "xx sbhK!xa9" #267b1342
 V3 00100101011 f37 | ⌫ → "" #c57faa4d
-10 01001100011 d64 | d  eRru8qb [engine-off:false]lraaxhw`g  uaPq → "d  eRru8qb lraaxhw`g  uaPq" #ae651cb0
+10 01001100011 d64 | d  eRru8qb [engine-off:false]lraaxhw`g  uaPq → "d  eru8qb lraaxhw`g  uaPq" #3c16e6e1
 10 01101000010 000 | ]epzc⌫uc/tmroqwv e⌫o q  Ym → "]epzuc/tmroqwv o q  Ym" #ee9b4f11
 T0 01101101000 703 | S⇥⌫x[jCq⌫ejddr⎋xer⇪i⏎ ⇪s[⇪qdU[c⌫⌃eX⌫q⌫xtQ → "x[jCejddrxerI⏎ SơQdU[xtQ" #999432d3
 V0 01111111000 b19 | t  🖱 y37 leh⌫ v1h⌤0⌫ 00,7 → "t  | y37 le v1h⏎ 00,7" #7e28c013
@@ -3029,7 +3029,7 @@ V4 01011010001 000 | ↑d [en:P]⌫  vd260ka34o3m🖱l2d4⌫⌫ 🖱⌫8q⌫←l
 20 01000101100 f7d | en?ro v⌃lddbaj8grz⌫no7h[new-word]y ⌫rc → "en?ro vđbaj8grno7hỷc" #bfc3e720
 11 10100000001 000 | K rS  phdmqr[en:s]h ydSa ]fp ↑u8 → "K rS  phdmqrsh ydSa ]fp u8" #157861f1
 T0 01001000100 000 |  qolxrm → " qolxrm" #91abc8ff
-10 11101100001 ef0 | p⌫ ⌫]rj kqJoEf⌃murrno ⌫; xx "tk⇪a⇪nS⇪r⇪i⌫⇪c⇪o ⇪m⇪h⌃q⇪d⇪p⇪o⇪f⇪s⇪q⇪q⌫[en:m]⇪a⌫!⎋⇪d⇪z⇪r⇪h⌫ → "]rj kqJoEfurrno; xx \"tkANSRCO MHDPOFSQm!DZR" #6be803b8
+10 11101100001 ef0 | p⌫ ⌫]rj kqJoEf⌃murrno ⌫; xx "tk⇪a⇪nS⇪r⇪i⌫⇪c⇪o ⇪m⇪h⌃q⇪d⇪p⇪o⇪f⇪s⇪q⇪q⌫[en:m]⇪a⌫!⎋⇪d⇪z⇪r⇪h⌫ → "]rj kqJoEfurno; xx \"tkANSRCO MHDPOFSQm!DZR" #9a23cca7
 T4 00001000011 000 | e → "e" #9f2feb37
 20 00001010010 000 |   x [⌫[spell-off]cvGD;m [new-word]⌫ ⌃m 0[pesxe"↑gVv → "  x cvGD;m  0[pễ\"gVv" #a44011e8
 V0 01001000000 000 | 56qUs 🖱⌫svg` [en:G] [new-word]1in→d[en:m]i 5 R → "56qUs svg` G 1indmi 5 R" #c9511bb8
@@ -3068,7 +3068,7 @@ T0 00101100010 e02 | aiDf⌫ hol dc e[new-word]oa y[en:r]zkvdsnguYw → "aiD hol
 T1 01101010000 000 | j → "j" #9f2feb37
 10 01001000000 000 | ⌤fio → "⏎fio" #03264d5e
 20 01001100000 e2b | 🖱DY🖱c bf⌫d⌫[new-word]↑s🖱]a → "|DY|c bs|]a" #ca377178
-T2 01001000000 000 | gdDdv wBs⌫Q⌫[  → "gdDdv wB[ " #9157e155
+T2 01001000000 000 | gdDdv wBs⌫Q⌫[  → "gddv wB[ " #0ad663bc
 14 01001010000 000 | d → "d" #9f2feb37
 10 00001000100 000 | [engine-off:true][new-word]z"k/d⌫ wn] ⌫ge  → "z\"k/ wn]ge " #43e031b6
 V0 00001001000 000 | q872s⌫ri9 33xiq66⌫yq5m⌃m0  ⇪s ⇪p4⇪l⇪u⇪r4⇪p → "q872ri9 33xiq6yq5m0  S P4LUR4P" #5755d497
@@ -4129,7 +4129,7 @@ V4 01001101000 255 | i5ARm\⌃uems1ik5pvP⌫9B pK v y6p → "i5ARm\\ems1ik5pv9B 
 23 00001010100 000 | ⌫Dq nU Akq[?3vs'5Wrp[[⌫  Srac l → "Dq nU Akq[?3vs'5Ư\u{309}p[  Srac l" #0ef871a5
 V3 01001111010 beb | s,2lsy pImgvdr ⌤u⌫s[en:m][en:c]Kkpqvci5o[engine-off:true].3y.y⎋k:g1 7316⌫c7e⏎ lhal → "s,2lsy pImgvdr ⏎smcKkpqvci5o.3y.yk:g1 731c7e⏎ Lhal" #ed3c75e2
 V4 11111110000 6f4 | y⌫2l   y⌫7 → "2l   7" #f74e5eff
-10 11101000010 000 | Offc dg t → "Offc dg t" #6d5d8e83
+10 11101000010 000 | Offc dg t → "Ofc dg t" #1cb292d1
 20 01010110000 ef2 | q⌫el⎋aCrD↑xdsZ p🖱 exdy⌫⇪e → "elaCrDxdsZ p| ẽdE" #3c928f38
 10 01111100110 677 | []🖱l⌫pr[mvaqK⇪p⇪o/⇪y ⇪d← ⇪mXC ,⇪d⇪d⇪c⇪o⌫⇪k⇪o⇪s⇪s⇪a⇪n⇪y⇪x[spell-off][⇪e[spell-off]⇪j⌫⌫)Jfxrzus → "[]|pr[mvaqKPO/Y D MXC ,ĐCKOSSANYX)Jfxrzus" #c143f449
 V0 00010000001 000 | )xi34r3⌫S🖱7⇪t⌫ [en:k]⇪y9  m8⌫x14 → ")xĩrS|7 kY9  mx14" #a6e4ac29
@@ -4283,7 +4283,7 @@ T2 01100001100 000 | anqzt⌫s ? [⌫b lq nfqo[dL ⇪a⇪e ⇪a⌫⇪k[engine-of
 24 01001000110 000 | ⌫cfa 7)xrGrbU⌫MO]b9Gm g⌃rUh⏎sc5 ⌫⌫⌫ k → "cfa 7)xrGrbMO]b9Gm gUh⏎s k" #915c96ad
 20 01011010101 000 |  →og⌫⌫x [spell-off]][spell-off] lc(ccdecqt⇥jo⌫[oao]gx r⇪pX⇪g⇪s → " x ] lc(chdecqtj[oao]gx rPXGS" #05666e22
 V0 11000000001 000 | 0uq6⌫eig,Xuo⌫g7⌫rx 4I⌃x⌫→27h 1 → "0uqeig,Xưrx 427h 1" #0f6cdd22
-V0 01001000001 000 | D99ibkp7   qaex4🖱h oi⌫⌫[spell-off]t63⌫s E → "D99ibkp7   qaex4|h t6s E" #f5b03966
+V0 01001000001 000 | D99ibkp7   qaex4🖱h oi⌫⌫[spell-off]t63⌫s E → "D9ibkp7   qaex4|h t6s E" #90cd0959
 V0 11110000110 000 | q/m🖱o=I 01d u → "q/m|o=I 01d u" #664847bc
 T4 01001010000 000 | xyj; Cz  z]j j⌫ jmng[Aa  j. (lmxq a Ay⌫syX l [en:s]oak[h]2QP[spell-off] H1:fc⌫K  → "xyò; Cz  z]j  jmng[Aa  j. (lmxq a AÞy l soak[h]2QP H1:fK " #cfe2c9cb
 V2 01100011000 000 | [en:s]🖱iV → "s|iV" #ce5b641d
@@ -4629,7 +4629,7 @@ T2 11100110000 bf7 | =l7A]n k⌫l⌫necflokltajpr → "=l7A]n necflokltajpr" #91
 20 01001101000 3a7 | 0hh beaj⌤ibvp=k → "0hh beaj⏎Ibvp=k" #7f335da1
 10 01110000000 000 |  Er⌫ boo8dq⌫Ix] → "  bô8dIx]" #62999600
 12 01010010000 000 | pwr⌫n → "pwn" #8c8dfabc
-23 01101110000 71e | yoxxsy8 ⌫(kdppq←[lad  → "yoxxsy8(kdppq[lad " #ce332724
+23 01101110000 71e | yoxxsy8 ⌫(kdppq←[lad  → "yoxsy8(kdppq[lad " #7b055fab
 T3 01000100100 165 | ⌫[f4'eaxrs⌫le) o⌃ngwgt[l⌫o → "ơ\u{300}4'e\u{301}le) ogưgt[o" #f3a87868
 V1 01000000000 000 | s Ussq2 b⌫⌫2 n0aem[en:s]U🖱⎋ppe57⌫v4[en:⌃O]3T k←3S  → "s Ussq22 n0aemsU|ppe5v43T k3S " #d4d79579
 10 11111000010 000 | r⌃u → "r" #45515365
@@ -5124,7 +5124,7 @@ T0 01101000000 000 | uado → "uado" #05d3e807
 24 01010100000 f0b | a → "a" #9f2feb37
 20 11001001000 000 | [en:h]bi]  ⌫[spell-off]N`az! :gtacthb → "hbi] N`az! :gtacthb" #744550b2
 20 01100110111 ff6 | y[R ⌫⇪o⇪d⇪c⇪kK[new-word] → "y[RODCKK" #f18d05e0
-V0 00101110000 1ec | 7Rm⌫⌫kpdl(o[spell-off]773h 97d4bp3 → "7kpdl(o773h 97d4bp3" #8cb7bc5f
+V0 00101110000 1ec | 7Rm⌫⌫kpdl(o[spell-off]773h 97d4bp3 → "7kpdl(o73h 97d4bp3" #0abefeaa
 T2 10011010001 000 | swedka]0k⌫f⌫lqeyv LQI⌫⌃ql n → "söedka]0lqeyv LQl n" #de0d9ee1
 10 00000000001 000 | x  → "x " #513891b7
 10 01001010001 000 | ⌫⌫pgxeo; enpehqai⌫d⌫kotd → "pgxeo; enpehqakotd" #79d1e01f
@@ -5277,7 +5277,7 @@ T0 00111001000 000 | l7[erSld → "l7[éld" #9b26bf42
 10 01001000010 000 |  cpSD i⌫ o⌫y m 8⌫k⌫zehbkr6Gp⌫ v → " cpSD  y m zehbkr6G v" #3443f16d
 V2 01001000000 000 | 0icbn1q6h⌫ l 🖱q⌫3\h  → "0icbn1q6 l |3\\h " #464d2058
 12 01101011111 000 | ]gzga → "]gzga" #4d28963a
-10 01001010110 000 | oxxaxywoy onae eb⇥ r[ n → "oxxaxywoy onae eb r[ n" #e57ecda5
+10 01001010110 000 | oxxaxywoy onae eb⇥ r[ n → "oxaxywoy onae eb r[ n" #7907d021
 T2 11111010011 000 | dc tkjsehz⌫?⌫[en:x]axqo e[Y]IQakIpUvnjjOe b → "dc tkjsehxaxqo e[Y]IQakIpUvnjjOe b" #8d62d1ba
 10 01101110000 b57 | hoeeym [engine-off:true]2no5g[new-word]kf⌫o⌫[en:o]⌫⌫⌫z  → "hoeeym 2no5z " #478f559f
 23 00101010000 000 | Sol⌫adSb[jmtl[en:k]h⌫o⌫[en:b]aamxsp`obSj4G eoy[engine-off:true] → "SoadSb[jmtlkbâ\u{301}mp`obSj4G eoy" #021a0656
@@ -6111,7 +6111,7 @@ T4 01111000010 000 | ujvwe t⌫omdc⌫fhb⌫p → "ujvwe omdfhp" #f83dcfae
 20 01100000000 000 | a⌫⌫toxiRUy⌫[6ebOst! → "tỏiU[6ebOst!" #c845fd0c
 T0 01100000100 000 |  !qD vyh4isilz d⇪g⌫⇪c⇪h🖱⇪j⌫⇪l⇪tS⌫⇪x[spell-off] → " !qD vyh4isilz dCH|LTX" #2696ae0d
 12 00000010000 000 | cqskok🖱d t[en:h]⌫Cy  → "cqskok|d tCy " #dca75e30
-T0 01001010000 000 | s[spell-off]vo[en:L]s⇪s⇪jX⇪a [en:⌃b]⇪q⇪z ⇪h[⇪qK⇪c⇪e⇪t⌫⇪g⇪n ⌫⌫⇪t⇪t]⇪u⇪s⌫ → "ssvosSJXA QZ H[QKCEGTT]U" #1c1c830b
+T0 01001010000 000 | s[spell-off]vo[en:L]s⇪s⇪jX⇪a [en:⌃b]⇪q⇪z ⇪h[⇪qK⇪c⇪e⇪t⌫⇪g⇪n ⌫⌫⇪t⇪t]⇪u⇪s⌫ → "svooSJXA QZ H[QKCEGTT]U" #469ddf1b
 V0 01000110010 b79 | u n r⌫ [new-word]↑04me⌫pp.lheovy → "u n  04mpp.lheovy" #d3d0fc25
 T4 01111000001 000 | 1ivD5p in [yOt[engine-off:true]sko\⏎o⇪e  [engine-off:false]jc'g([new-word]ste → "1ivD5p in õyOtsko\\⏎oE  jc'g(ste" #e9c6df6a
 10 01101010000 000 |  [ajuSDi)duv-v[s'⌫g[en:R], → " [áuDi)duv-v[sgR," #4eaa86d7
@@ -6171,7 +6171,7 @@ T3 01001001100 000 | kzr o!Xhxht → "kzr o!Xhxht" #b79ece8c
 20 01001010000 000 | ⌫[en:M]⌫sa su x [en:C]gg⌫veysg]gqw⌫e⏎e⌫JbztFfv → "sa su x Cgveysg]gqe⏎JbztFfv" #b375ca58
 20 00000000001 000 | pddf  [en:e]kbn → "pđf  ekbn" #9f7a4348
 T0 00100101000 fbb | s  j:⎋os mx dtak\0⌫hkl⌫zrd⌫kcR → "s  j:ó mx dtak\\hkzrkcR" #e1480cfc
-T0 01101001000 000 | o9ddd[ g → "o9ddd[ g" #75dfdf45
+T0 01101001000 000 | o9ddd[ g → "o9dd[ g" #d3fa6578
 10 00001100010 edd | ii⌫t⌫y⌫;sc⌫🖱\i → "i;s|\\i" #5ca65483
 V0 01000000001 000 | 8rho h⌫q2P⌫ eM ⌫  cmqx → "8rho q2 eM  cmqx" #8b55f6c7
 20 01001010110 000 | OdyUQef][spell-off]v br[engine-off:true]⌫piue⌫⇪e🖱3⇪e ⇪b → "OdyUQef]v bpiuE|3E B" #d12e96c5
@@ -7083,7 +7083,7 @@ T0 01101111101 fec |  aA[new-word]soxa73]ybh⌫Em⌫M⌫Jy←fq → " âsoã73]y
 V1 01001000100 000 | 🖱621?[engine-off:true]A⇪h⌫4⇪a⇪k⇪i🖱!17 ⇪x⇪k⇪u(⇪t05847[en:k]⇪q11⇪s⇪s 5⇪q → "|621?A4AKI|!17 XKU(T05847kQ11SS 5Q" #469e5bfa
 V4 01001010110 000 | suu0i[spell-off]⌃e n⌫gx[en:v]3k4a`[en:h]m🖱[spell-off]7⌃i ⌫🖱do3 → "suu0i gxv3k4a`hm|7|doÒ" #bc027d38
 T1 01101001000 000 | Vt⌫oFc l ta  → "Vßc l ta " #5d132d3d
-20 01111110000 b5f | essmx-9sxns x[spell-off]XZ⌫⇪k⇪y⇪x⇪g⇪a⇪mA⌫  ⇪k → "essmx-9sxns xxXKYXGAM K" #02b0aaf6
+20 01111110000 b5f | essmx-9sxns x[spell-off]XZ⌫⇪k⇪y⇪x⇪g⇪a⇪mA⌫  ⇪k → "esmx-9sxns xxXKYXGAM K" #656de90a
 20 01010011000 000 | q→ 3msv5k[=[cz⇪c🖱⇪g⌫⇪a🖱⇪y  ⇪j⇪e⇪g⇪o⇪x⇪y⌫⇪w ⇪h K⇪o⇪d⇪h⇪q[engine-off:true]⇪p⇪e⌫/⌫ ⎋⇪q ⇪j]⇪q⇪l🖱  → "q 3msv5k[=[czC|A|Y  JEGOXW H KODHQP Q J]QL| " #3c4ed43a
 10 01000110000 ec8 | ez  3 n ⌫ou[ bS[engine-off:true]⇪d → "ez  3 nou[ bSD" #1c84a028
 10 00001000000 000 | vclrrt[engine-off:true]j"⌃hgwsre ium⇪k⇪u🖱⇪h⇪r⌫⇪k → "vclrrtj\"gwsre iumKU|HK" #f66d6f00
@@ -7312,7 +7312,7 @@ T3 01001110000 65f | 7N osb⌫1op→⌃ue ae⌫⌫[↑iXorsz2le a Scq  zxjXj[eng
 T0 11100011000 000 | dlv 🖱⌃cbzfd[en:n]obogow:s🖱g[en:o][en:v]-oxpd qgo tA⌫ → "dlv |bzfdnobogow:s|gov-õpd qgo t" #5a245e44
 T0 01110000000 000 | sa wuxlo⌃o ⌫tZ[skm → "sa ữulotZ[skm" #4dcbcb06
 11 01000000000 000 | .s🖱oogjpp⌫edvs o5n[spell-off]⌫ lx3 → ".s|«gjpedvs o5 lx3" #a15e64ba
-12 01001000100 000 | →swj/b yrrc⏎lp opwixcahh ⎋ v  ⇪e⇪wP⇪a[en:b]⇪a⇪s → "swj/b yrrc⏎lp opwixcahh  v  EWPAbAS" #80b6993f
+12 01001000100 000 | →swj/b yrrc⏎lp opwixcahh ⎋ v  ⇪e⇪wP⇪a[en:b]⇪a⇪s → "swj/b yrc⏎lp opwixcahh  v  EWPAbAS" #69e8e92e
 10 11010001001 000 | oi[en:n]ril🖱d cfd xX⌫vw⌫xhot =  → "oỏiil|d cfd xvxhot = " #b5b994a4
 20 01100100001 8cd |  zb⌫qo⌫⌫qqd[dd↓l'V(od → " zqqd[đl'V(od" #870ddf5a
 V0 01111101001 321 | ⌫ hkgpo⌫ → " hkgp" #51ed8708
@@ -8182,7 +8182,7 @@ T0 01101010000 000 |  ⌫sr e⎋⌫🖱cec⌫⌫[engine-off:true]" bnv`c⌫glrw�
 V0 01101010110 000 | 🖱x⌫[engine-off:true]i ⌫6 (m7k5d⌫q9pub 1 ⌫v8 5o=⌫ → "|i6 (m7k5q9pub 1v8 5o" #d0b2e317
 T0 11000000000 000 | twleecUloPht5oeaekl⇪j⌤ → "tưleecUloPht5oeaeklJ⏎" #4c9c6122
 T0 01000011000 000 | t🖱⌃odo ozN → "t|do ozN" #ce133b9a
-21 01001111000 ff9 | Qzh ddI[en:k]e⇪s⇪s⇪h[spell-off] ⌫⌫S⇪k⇪e⌫ → "Qzh ®ddIeSSSK" #d6ef7c9a
+21 01001111000 ff9 | Qzh ddI[en:k]e⇪s⇪s⇪h[spell-off] ⌫⌫S⇪k⇪e⌫ → "Qzh ®IIeSSK" #732589b1
 T0 01101100000 ad6 | Td⌫=X mu⌫x[rpikl nkr → "T=X mx[rpikl nkr" #dc6107f7
 T0 01100000010 000 | p  [engine-off:true]"8 I🖱 ⌫cda o → "p  \"8 I|cda o" #6542feaf
 13 00100001000 000 | ⌫dj⌫qdsqawo'⌫r [en:g] → "dqdsqă\u{309}o g" #7450b8bf
@@ -8395,7 +8395,7 @@ T0 01110110001 b57 | is q 🖱mtkx⌫p → "í q |mtkp" #f574ecbc
 20 01100001101 000 | pc`l ;oe p bp⌫dr⌫ ptO i⌫x e s Mm K←]v⌃b🖱 → "pc`l ;oe p bd ptO x e s Mm K]v|" #906efc7a
 20 01101001001 000 | ⌫saS ⌫ ⇪j⇪t8[en:x]⌫ ⇪c⇪e⇪z⇪l⇪m⌫⇪u⇪w⇪a⇪d⌫⇪t⇪l⇪l.⌫←⎋⇪g[⇪g → "sá JT8 CEZLUWATLLG[G" #286f5291
 T0 01000110000 e9f | sta[f oruxIt]uvuhy ⌫⌫fd[spell-off]! → "sta[f oũIt]uvuhfd!" #aef03a2d
-T0 00101111110 78f | u!ren⌃laxxsrajgIi?bm 8 → "u!renaxxsrajgIi?bm 8" #1873f082
+T0 00101111110 78f | u!ren⌃laxxsrajgIi?bm 8 → "u!renaxsrajgIi?bm 8" #f3329a50
 V0 01111100000 827 | 7yb⌫⌫u 25 ⌫g3 y3 tes04gic⎋ unb0 → "7u 25g3 ỷ tes04gic unb0" #753f6626
 V2 01111001001 000 | 8ov → "8ov" #95ee00c8
 V0 01101110100 4ea | 71uaq⌫⌫⇪n58⇪k⌫ 1⇪t ⇪e⇪e4⇪h⇥ → "71ụN8 1T EE4H" #b67a8177
@@ -9134,7 +9134,7 @@ V0 00000110001 695 | 6 1mypg 7[engine-off:true]8,⇪t1 → "6 1mypg 78,T1" #7542
 T0 01111000100 000 |  dUsc-.aqj5 v[spell-off]⌫rrl fermr → " dÚc-.aqj5 rrl femr" #62402492
 V0 00111011000 000 | 3 '86lg S Yv → "3 '86lg S Yv" #593c5b5e
 20 01100110011 65a | ⌫shcmzxgJiUl  ⇪v⇪c⇪h⇪m )⇪w(c bEl → "shcmzxgJiUl  VCHM )Ư(c bEl" #f5432fcf
-14 01101000000 000 | 6 lqu dchdo GaRRp,f⌫gz3[2[⌫ W⎋sh ⌫x⌫  → "6 lqu dchdo GaRRp,gz3[2 Wsh " #daa5c013
+14 01101000000 000 | 6 lqu dchdo GaRRp,f⌫gz3[2[⌫ W⎋sh ⌫x⌫  → "6 lqu dchdo GaRp,gz3[2 Wsh " #7eeb8a85
 13 01101101101 4cf | ⌃dydb🖱 puy → "ydb| puy" #df32049b
 11 00001011000 000 | ⌫l⌫[en:i]z⌫n[⌫eJp⌫hwakm ↓vr⌃ijkpiy → "inÑhwakm vrjkpiy" #6fdc97c4
 V0 01011001010 000 | ⌫v⌫rmtgd → "rmtgd" #2a77bce9
@@ -9283,7 +9283,7 @@ V0 01101000100 000 | :[en:u]g08[spell-off]O ⌫⇪x-=⌃c4966:⇪g⇪n ⇪r⌫40
 V0 11001011010 000 | en  6 gse 0393⌫gyn1[engine-off:false]⌫6↑uc)5CipOEk⌫ e  r7 2o6?uhb;⌫qa⌫r → "en  6 gse 039gyn6uc)5CipOE e  r7 2o6?uhbqr" #f69cfca8
 T1 10110110000 7b7 | ahM⎋eoj⌫0q⌫m⏎S → "ahMÑ0m⏎S" #16570ea1
 T0 01001100001 5db | b zUg w c'[[engine-off:true].ym↓I[spell-off]⏎z🖱⌫🖱⌫[engine-off:true]⌃b\V r/c vFyyil → "b zUg ư c'ơ.ymI⏎z\\V r/c vFyyil" #99993bec
-11 01101001110 000 | ad🖱assx ] h[spell-off]z⌫⌫xX oo⌫oz⌫  d gs'uad nd → "ad|assx ] xX o  d gs'uad nd" #4d4bab6d
+11 01101001110 000 | ad🖱assx ] h[spell-off]z⌫⌫xX oo⌫oz⌫  d gs'uad nd → "ad|asx ] xX o  d gs'uad nd" #092ca34d
 T0 01001001000 000 | vr⇪q⇪y⇪t [↑[en:d]⌫⌫ ⇪l`E⇪rXY⌫=[spell-off]⌫⇪p ⌫[⇪w)⇪d⌫⇪l⌫⌫ → "vrQYT  L`ẼP[Ư" #ce91ce42
 20 01001100000 655 | oi ⌃v;fuB⌫9wxpu/⌫⇪s⇪a⇪u ↓⇪e⌫⇪v⇪k⇪z6 → "oi ;SAU VKZ6" #180813a3
 10 01000010101 000 | a siM⌫tcc[spell-off]r⌫ → "a sitcc" #1eb6b937
@@ -9309,7 +9309,7 @@ V2 01001000000 000 | [engine-off:false]⌫3⌫udl u7as477a⌫9sqIom5🖱⌫4 →
 24 01100100100 c8e | ui e s1uPx[engine-off:true]⌫⇥d🖱Noqer → "ui e s1uPd|Noqer" #79af3597
 T0 00111110000 1d6 | !mpa → "!mpa" #05d3e807
 T0 11110100100 1d9 | i? csuvm⌫je[engine-off:true]⌫li → "i? csuvjli" #6b26cab0
-14 01111000110 000 | hr  usjxxdeFlh doroze"dd[x  → "hr  usjxxdeFlh dôe\"ð[x " #858df1e7
+14 01111000110 000 | hr  usjxxdeFlh doroze"dd[x  → "hr  uxdeFlh dôe\"ð[x " #6be04740
 23 01000100100 bef | 5v⌫(aqpn→🖱 di🖱h ⌫o 🖱[en:m]→] x → "5(aqpn| di|ho |m] x" #8542a610
 10 00101001000 000 | oyl↑6-e⌫db tobx  → "oyl6-db tobx " #06859235
 V0 01101000001 000 | 8b⌫du [engine-off:true]b:xb[new-word]→7 173aoGon⌃r → "8du b:xb7 173aoGon" #cbb540c2
@@ -9424,7 +9424,7 @@ T1 00001011000 000 | qo]n⌫, s Kq ao  L"q[engine-off:true]⌫B⌫⇪s⇪z → "
 V0 00101010000 000 |    5i;b306→ru  dyd9t⌫5y9hv0val → "   5i;b306ru  dyđ5y9hv0val" #3baff668
 T3 11010000000 000 | [en:⌃q]dg  c → "dg  c" #d8357c8b
 10 00000110000 e52 | q⌫eHu 1at → "eHu 1at" #efba18e7
-10 01001011100 000 | v:cpNqswW)dak[en:x]ojf⌫;[tlQyxtry  9]oxxukji  → "v:cpNqswW)dakxoj;[tlQyxtry  9]oxxukji " #7abacd5c
+10 01001011100 000 | v:cpNqswW)dak[en:x]ojf⌫;[tlQyxtry  9]oxxukji  → "v:cpNqswW)dakxoj;[tlQyxtry  9]oxukji " #e7f3788a
 T0 10001000000 000 | w cyxs[spell-off]!?⌫⌫fHri⌫ → "ư cỳHr" #136eceff
 T0 00011101000 ee1 | ⌫Wh .⌫⌫  uq2  → "Ưh  Uq2 " #2eacbc9a
 21 01111100100 770 | kKvooGtd ]g[cxe[ → "KHvooGtd ]g[cxe[" #efd7d152

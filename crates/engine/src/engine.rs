@@ -287,11 +287,10 @@ pub struct Engine {
     /// Fix: `raw_keys` holds the whole word: it was typed from its first key, without
     /// backspace or coming back to it from the history.
     raw_complete: bool,
-    /// Fix: a double key undid a transformation by accident in this word ("coffee", "tests").
+    /// Fix: a key undid a transformation by accident in this word: it was typed earlier in
+    /// the word, not right before ("tests"). Doubling a key ("ss") is Telex's way to undo,
+    /// so it is deliberate: "tesst" types "test", not "tesst".
     accidental_undo: bool,
-    /// Fix: a key just undid its own transformation ("ss"); deliberate only if the word ends
-    /// here or the same key follows ("sss").
-    pending_undo: Option<u32>,
 }
 
 impl Default for Engine {
@@ -349,7 +348,6 @@ impl Engine {
             raw_keys: Vec::new(),
             raw_complete: false,
             accidental_undo: false,
-            pending_undo: None,
         };
         engine.init();
         engine
@@ -2261,11 +2259,9 @@ impl Engine {
         self.raw_keys.clear();
         self.raw_complete = false;
         self.accidental_undo = false;
-        self.pending_undo = None;
     }
 
-    /// Record a key of the current word, and decide whether the previous key's undo was
-    /// deliberate: "sss" is (it types "ss"), "ffe" is not ("coffee").
+    /// Record a key of the current word.
     fn track_raw_key(&mut self, data: u32, is_caps: bool) {
         if self.index == 0 {
             // a new word
@@ -2274,11 +2270,6 @@ impl Engine {
         }
         if !self.raw_complete {
             return;
-        }
-        if let Some(undo_key) = self.pending_undo.take() {
-            if undo_key != data {
-                self.accidental_undo = true;
-            }
         }
         self.raw_keys
             .push(data | if is_caps { CAPS_MASK } else { 0 });
@@ -2291,16 +2282,16 @@ impl Engine {
         }
         let len = self.raw_keys.len();
         let previous = len.checked_sub(2).map(|i| self.raw_keys[i] & CHAR_MASK);
-        if previous == Some(data) {
-            self.pending_undo = Some(data);
-        } else {
+        // a doubled key ("ss", "rr") is a deliberate undo, even inside the word: the user saw
+        // the word come out right ("server" typed "serrver") and must not get the raw keys back
+        if previous != Some(data) {
             // the same key earlier in the word, not right before: "tests"
             self.accidental_undo = true;
         }
     }
 
     /// Fix: at the end of a word that an accidental undo left misspelled, type back every key
-    /// ("cofee" → "coffee"). OpenKey restores from `KeyStates`, which lost the undone key.
+    /// ("tets" → "tests"). OpenKey restores from `KeyStates`, which lost the undone key.
     fn restore_raw_word(&mut self, handle_code: u8) -> bool {
         if !self.raw_complete
             || !self.accidental_undo
