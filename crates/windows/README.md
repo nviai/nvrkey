@@ -46,9 +46,7 @@ On a non-Windows OS the binary only prints that it needs Windows. That keeps
 - **Output.** `SendInput` performs the actions as one batch:
   - Backspace is `VK_BACK`.
   - SelectLeft is Shift + Left.
-  - Text is sent with `KEYEVENTF_UNICODE`, one UTF-16 unit per event. Legacy code tables carry
-    one byte per unit and are sent unchanged.
-  - Key sends the virtual key.
+  - Text is sent with `KEYEVENTF_UNICODE`, one UTF-16 unit per event.
 
   Every injected event carries a magic `dwExtraInfo`, so the hook lets it through. The original
   key is swallowed when the driver asks. If the driver returns actions without swallowing, the
@@ -62,35 +60,30 @@ On a non-Windows OS the binary only prints that it needs Windows. That keeps
     translated to them.
   - `keyboard_is_english` checks the keyboard layout of the foreground window's thread.
   - `spotlight_visible` is always false.
-- **Per-app memory.** A `SetWinEventHook(EVENT_SYSTEM_FOREGROUND)` callback starts a new word
-  and calls `active_app_changed` whenever the foreground window changes.
+- **Window changes.** A `SetWinEventHook(EVENT_SYSTEM_FOREGROUND)` callback starts a new word
+  whenever the foreground window changes.
 - **Tray.** The tray icon shows a V or E icon drawn at runtime. A left click switches language.
-  A right click opens the menu, which mirrors the macOS one. "Cài đặt…" starts
-  `nvrkey-windows --settings` as a second process, which runs `nvrkey_settings::run`.
-- **Files.** The app's files live in `%APPDATA%\NVRKey`: `settings.txt`, `macros.txt`,
-  `smart-switch.bin` and `nvrkey.log`. Changes the settings window writes there are picked up
-  within a second. The log records counts and state changes, never typed keys.
-- **Start with Windows.** This setting writes the quoted executable path to
-  `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, value `NVRKey`. The value is updated
-  whenever the setting changes, whether the change comes from the menu or from the file.
+  A right click opens the menu, which mirrors the macOS one: the language switch, Telex and
+  VNI, "Cài đặt…" and "Thoát". "Cài đặt…" starts `nvrkey-windows --settings` as a second
+  process, which runs `nvrkey_settings::run`.
+- **Files.** The app's files live in `%APPDATA%\NVRKey`: `settings.txt` and `nvrkey.log`.
+  Changes the settings window writes there are picked up within a second. The log records
+  counts and state changes, never typed keys.
+- **Start with Windows.** This setting, a checkbox in the settings window, writes the quoted
+  executable path to `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, value `NVRKey`. The
+  value is updated at startup and whenever the setting changes in the file.
 - **Single instance.** A named mutex (`Local\NVRKey`) allows one copy per session.
 
 ## Limitations
 
 - **Elevated windows.** Windows' UIPI blocks input sent to elevated (administrator) windows, so
   run NVRKey elevated to type in them. When Windows refuses a replacement, the log counts it.
-- **UWP apps.** Store apps are hosted by `ApplicationFrameHost.exe`, so the per-app memory sees
-  them all as one app.
+- **UWP apps.** Store apps are hosted by `ApplicationFrameHost.exe`, so `front_app` sees them
+  all as one app.
 - **Caps Lock.** The Caps Lock state is read once at startup and then toggled by the hook. If
   something else changes it, the hook's state can be wrong until Caps Lock is pressed again.
-- **Layout compatibility.** With this option on, the hook uses the character a key types in the
-  foreground layout (`MapVirtualKeyExW`, which leaves dead keys alone). Without it, keys follow
-  Windows' virtual keys, which already follow the layout for letters.
-- **Temporarily turn off NVRKey.** This option uses command, which is the Win key here, so
-  pressing and releasing Win both opens the Start menu and triggers the option.
+- **Keyboard layouts.** Keys follow Windows' virtual keys, which already follow the layout for
+  letters.
 - **Hook removed after sleep.** Windows can drop low-level hooks around sleep. The hooks are
   reinstalled on resume (`PBT_APMRESUMEAUTOMATIC`), but a hook dropped for being too slow at
   another time is not noticed.
-- **Clipboard conversion.** Quick conversion converts plain text (`CF_UNICODETEXT`) only. Other
-  formats such as HTML are removed from the clipboard so that pasting can't bring back the
-  unconverted text.

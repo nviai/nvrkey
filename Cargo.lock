@@ -2821,18 +2821,18 @@ dependencies = [
 
 [[package]]
 name = "nvrkey-app"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
  "nvrkey-engine",
 ]
 
 [[package]]
 name = "nvrkey-engine"
-version = "0.1.1"
+version = "1.0.0"
 
 [[package]]
 name = "nvrkey-linux"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
  "nvrkey-app",
  "nvrkey-engine",
@@ -2843,7 +2843,7 @@ dependencies = [
 
 [[package]]
 name = "nvrkey-macos"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
  "dispatch2",
  "nvrkey-app",
@@ -2859,7 +2859,7 @@ dependencies = [
 
 [[package]]
 name = "nvrkey-settings"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
  "nvrkey-app",
  "nvrkey-engine",
@@ -2869,7 +2869,7 @@ dependencies = [
 
 [[package]]
 name = "nvrkey-windows"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
  "embed-resource",
  "nvrkey-app",

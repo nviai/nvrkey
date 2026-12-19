@@ -86,14 +86,12 @@ Note which items work and which don't:
 
 - [ ] Notepad: type `tieengs vieetj` → **tiếng việt**; `nguwowif` → **người**
 - [ ] Backspace inside a word, then keep typing (`tieengs` ⌫⌫ `s`)
-- [ ] The Vietnamese/English switch, **Alt + Z** by default; try Ctrl + Shift from the menu
+- [ ] The Vietnamese/English switch, **Alt + Z** by default; try Ctrl + Shift from **Cài đặt…**
 - [ ] The address bar of Chrome or Edge (suggestions must not swallow letters)
 - [ ] Word or LibreOffice, a chat box in Zalo, Messenger or Teams
-- [ ] VNI input, the TCVN3 or VNI Windows code table (with a matching font)
+- [ ] VNI input (`tie61ng vie65t`)
 - [ ] **Cài đặt…** opens the settings window; a changed option takes effect within a second
-- [ ] Macros: add `vn` → `Việt Nam` on the Gõ tắt page, then type `vn ` in Notepad
-- [ ] Clipboard conversion: copy Unicode text, choose **Unicode → VNI Windows**, paste
-- [ ] **Khởi động cùng Windows** (start with Windows), then sign out and in again
+- [ ] **Khởi động cùng máy** in **Cài đặt…** (start with Windows), then sign out and in again
 - [ ] Typing still works after the machine wakes from sleep
 
 Known in advance: Windows blocks typing into windows that run as administrator, unless NVRKey
@@ -112,4 +110,5 @@ To start again from the default settings: quit NVRKey (menu → Thoát), delete
 
 ## Uninstall
 
-Menu → untick **Khởi động cùng Windows** → **Thoát**, then delete the exe and `%APPDATA%\NVRKey`.
+Untick **Khởi động cùng máy** in **Cài đặt…**, choose **Thoát** in the menu, then delete the exe and
+`%APPDATA%\NVRKey`.

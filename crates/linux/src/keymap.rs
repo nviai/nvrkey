@@ -1,9 +1,8 @@
 //! IBus key events (X keysyms, evdev key codes, IBus modifier states) ↔ the driver's macOS key
 //! codes and modifier bits.
 //!
-//! Keys are read by their keysym, the character the current layout types, so this layer always
-//! behaves like macOS with "layout compatibility" on. Our component asks IBus for the `us` layout,
-//! where the two agree anyway.
+//! Keys are read by their keysym, the character the current layout types, not by their position.
+//! Our component asks IBus for the `us` layout, where the two agree anyway.
 
 use nvrkey_app::{modifiers as mac, Event};
 use nvrkey_engine::keys::*;
@@ -208,16 +207,6 @@ fn mac_key(keyval: u32) -> Option<(u32, u32)> {
 /// A key event to forward: keyval, evdev code, IBus state.
 pub type KeyEvent = (u32, u32, u32);
 
-/// The press of a macOS key, with shift or without; `None` if we don't know its keysym.
-pub fn press_for_key(key: u32, shift: bool) -> Option<KeyEvent> {
-    let shift_state = if shift { state::SHIFT } else { 0 };
-    if let Some(&(_, keyval, code, _)) = SPECIAL_KEYS.iter().find(|(k, ..)| *k == key) {
-        return Some((keyval, code, shift_state));
-    }
-    let ch = char_for_key(key | if shift { CAPS_MASK } else { 0 })?;
-    Some((ch as u32, evdev_code(key), shift_state))
-}
-
 /// The press that types `ch`: its US key when there is one, else its Unicode keysym (GTK's IBus
 /// module commits the character of a forwarded keysym, `ibus_im_context_commit_event`).
 pub fn press_for_char(ch: char) -> KeyEvent {
@@ -362,19 +351,6 @@ mod tests {
 
     #[test]
     fn forwarded_keys() {
-        assert_eq!(
-            press_for_key(KEY_DELETE, false),
-            Some((keysym::BACKSPACE, evdev::BACKSPACE, 0))
-        );
-        assert_eq!(
-            press_for_key(KEY_LEFT, true),
-            Some((keysym::LEFT, evdev::LEFT, state::SHIFT))
-        );
-        assert_eq!(press_for_key(KEY_SPACE, false), Some((0x20, 57, 0)));
-        assert_eq!(
-            press_for_key(KEY_A, true),
-            Some(('A' as u32, 30, state::SHIFT))
-        );
         assert_eq!(press_for_char('a'), ('a' as u32, 30, 0));
         assert_eq!(press_for_char('?'), ('?' as u32, 53, state::SHIFT));
         assert_eq!(press_for_char('é'), (0xe9, 0, 0));

@@ -15,7 +15,6 @@ use objc2::MainThreadMarker;
 use objc2_app_kit::{NSApplication, NSApplicationActivationPolicy};
 
 use nvrkey_app::Store;
-use system::MacHost;
 
 struct State {
     driver: Driver,
@@ -23,10 +22,9 @@ struct State {
     store: Store,
     /// The process holding secure keyboard entry, while it is on.
     secure_input: Option<String>,
-    /// When the settings and macro files were last written or read by us; another stamp means
+    /// When the settings file was last written or read by us; another stamp means
     /// the settings window (or the user) changed them.
     settings_stamp: Option<SystemTime>,
-    macros_stamp: Option<SystemTime>,
     /// The settings window's process, while it runs.
     settings_window: Option<Child>,
     /// The login item state last asked of macOS.
@@ -91,57 +89,26 @@ fn handle_notices(notices: Vec<Notice>) {
                 with_state(State::save_settings);
                 refresh_menu();
             }
-            Notice::SmartSwitchChanged => {
-                with_state(|s| s.store.save_smart_switch(&s.driver));
-            }
-            Notice::Beep => objc2_app_kit::NSBeep(),
-            Notice::QuickConvert => quick_convert(),
         }
     }
 }
 
 fn toggle_language() {
-    let notices = with_state(|s| s.driver.toggle_language(&mut MacHost::default()));
-    handle_notices(notices.unwrap_or_default());
+    with_state(|s| s.driver.toggle_language());
+    handle_notices(vec![Notice::SettingsChanged]);
 }
 
 fn update_settings(change: impl FnOnce(&mut Settings)) {
-    let notices = with_state(|s| {
+    with_state(|s| {
         let mut settings = s.driver.settings().clone();
         change(&mut settings);
-        s.driver.set_settings(settings, &mut MacHost::default())
+        s.driver.set_settings(settings);
     });
-    let mut notices = notices.unwrap_or_default();
-    notices.push(Notice::SettingsChanged);
-    handle_notices(notices);
+    handle_notices(vec![Notice::SettingsChanged]);
 }
 
-fn quick_convert() {
-    let Some((converted, alert)) = with_state(|s| {
-        let driver = &s.driver;
-        (
-            system::convert_clipboard(|text| driver.convert(text)),
-            driver.settings().convert_alert,
-        )
-    }) else {
-        return;
-    };
-    if !converted {
-        system::alert(
-            "Không có dữ liệu trong clipboard!",
-            "Hãy sao chép một đoạn văn bản để chuyển mã.",
-        );
-    } else if alert {
-        system::alert(
-            "Chuyển mã thành công!",
-            "Kết quả đã được lưu trong clipboard.",
-        );
-    }
-}
-
-/// Open the settings window on `page` ("typing", "macros", "conversion", "system", "about"),
-/// or bring it to the front if it is open.
-fn open_settings(page: &str) {
+/// Open the settings window, or bring it to the front if it is open.
+fn open_settings() {
     with_state(|s| {
         if let Some(child) = &mut s.settings_window {
             if matches!(child.try_wait(), Ok(None)) {
@@ -150,24 +117,10 @@ fn open_settings(page: &str) {
             }
         }
         s.settings_window = std::env::current_exe()
-            .and_then(|exe| Command::new(exe).args(["--settings", page]).spawn())
+            .and_then(|exe| Command::new(exe).arg("--settings").spawn())
             .map_err(|e| system::log(&format!("the settings window did not start: {e}")))
             .ok();
     });
-}
-
-fn open_folder() {
-    if let Some(dir) = with_state(|s| s.store.dir().to_path_buf()) {
-        system::open_path(&dir);
-    }
-}
-
-fn app_activated() {
-    let notices = with_state(|s| {
-        s.driver.new_session();
-        s.driver.active_app_changed(&mut MacHost::default())
-    });
-    handle_notices(notices.unwrap_or_default());
 }
 
 fn new_session() {
@@ -231,40 +184,30 @@ fn watch() {
     let _ = DispatchQueue::main().after(when, watch);
 }
 
-/// Reload the settings and macros when another process (the settings window) changed them.
+/// Reload the settings when another process (the settings window) changed them.
 fn reload_changed_files() {
     let changed = with_state(|s| {
-        let mut notices = Vec::new();
+        let mut changed = false;
         let stamp = s.store.settings_stamp();
         if stamp != s.settings_stamp {
             s.settings_stamp = stamp;
             let settings = s.store.load_settings();
             if &settings != s.driver.settings() {
-                notices = s.driver.set_settings(settings, &mut MacHost::default());
+                s.driver.set_settings(settings);
                 s.apply_launch_at_login();
                 system::log("settings reloaded");
+                changed = true;
             }
-        }
-        let stamp = s.store.macros_stamp();
-        if stamp != s.macros_stamp {
-            s.macros_stamp = stamp;
-            s.store.load_macros(&mut s.driver);
-            system::log(&format!("{} macros reloaded", s.driver.macros().len()));
         }
         if let Some(child) = &mut s.settings_window {
             if !matches!(child.try_wait(), Ok(None)) {
                 s.settings_window = None;
             }
         }
-        notices
+        changed
     });
-    if let Some(notices) = changed {
-        // the language or code table may differ: show it, and save what the driver changed
-        let saves = notices.contains(&Notice::SettingsChanged);
-        handle_notices(notices);
-        if !saves {
-            refresh_menu();
-        }
+    if changed == Some(true) {
+        refresh_menu();
     }
 }
 
@@ -316,12 +259,8 @@ fn main() {
         diagnose();
         return;
     }
-    if let Some(i) = args.iter().position(|a| a == "--settings") {
-        let page = args
-            .get(i + 1)
-            .and_then(|name| nvrkey_settings::Page::from_name(name))
-            .unwrap_or_default();
-        if let Err(e) = nvrkey_settings::run_at(system::store(), page) {
+    if args.iter().any(|a| a == "--settings") {
+        if let Err(e) = nvrkey_settings::run(system::store()) {
             system::log(&format!("settings window: {e}"));
         }
         return;
@@ -338,15 +277,12 @@ fn main() {
         settings.run_on_startup = true;
         store.save_settings(&settings);
     }
-    let mut driver = Driver::new(settings);
-    store.load_macros(&mut driver);
-    store.load_smart_switch(&mut driver);
+    let driver = Driver::new(settings);
     STATE.with(|state| {
         *state.borrow_mut() = Some(State {
             driver,
             tap: None,
             settings_stamp: store.settings_stamp(),
-            macros_stamp: store.macros_stamp(),
             store,
             secure_input: None,
             settings_window: None,

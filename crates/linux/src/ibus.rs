@@ -11,12 +11,12 @@ use std::collections::HashSet;
 use std::sync::{Arc, Mutex, MutexGuard};
 use std::time::{Duration, SystemTime};
 
-use nvrkey_app::{Driver, Event, Host, Notice, Output, Settings, Store};
+use nvrkey_app::{Driver, Event, Host, Notice, Output, Store};
 use zbus::object_server::ObjectServer;
 use zbus::zvariant::{OwnedObjectPath, Value};
 use zbus::{fdo, interface, Connection};
 
-use crate::menu::{self, Change, Command};
+use crate::menu::{self, Command};
 use crate::output::{self, Mode, Signal, CAP_SURROUNDING_TEXT};
 use crate::{bus_address, ibus_types, keymap, system};
 
@@ -49,10 +49,9 @@ struct App {
     store: Store,
     /// The object path of the engine with the focus.
     focused: Option<String>,
-    /// The focused application, for the per-app memory.
+    /// The focused application, for the driver's [`Host`].
     app: String,
     settings_stamp: Option<SystemTime>,
-    macros_stamp: Option<SystemTime>,
     /// `$NVRKEY_IBUS_MODE`.
     forced_mode: Option<Mode>,
     /// Clients whose mode was logged.
@@ -85,121 +84,51 @@ impl App {
         self.settings_stamp = self.store.settings_stamp();
     }
 
+    /// The settings changed here (the menu, the hotkey): save them and show them in the menu.
+    fn settings_changed(&mut self, signals: &mut Vec<Signal>) {
+        self.save_settings();
+        signals.push(self.props());
+    }
+
     /// Handle the driver's notices; `signals` gets what the focused engine should emit.
     fn notices(&mut self, notices: Vec<Notice>, signals: &mut Vec<Signal>) {
         for notice in notices {
             match notice {
-                Notice::SettingsChanged => {
-                    self.save_settings();
-                    signals.push(self.props());
-                }
-                Notice::SmartSwitchChanged => self.store.save_smart_switch(&self.driver),
-                // no way to beep without a display connection; the indicator changes anyway
-                Notice::Beep => {}
-                Notice::QuickConvert => self.quick_convert(),
+                Notice::SettingsChanged => self.settings_changed(signals),
             }
         }
     }
 
-    /// Convert the clipboard, on another thread: the tools are separate processes.
-    fn quick_convert(&self) {
-        let store = self.store.clone();
-        let settings = self.driver.settings();
-        let options = settings.convert.clone();
-        let alert = settings.convert_alert;
-        std::thread::spawn(move || {
-            system::convert_clipboard(
-                &store,
-                |text| nvrkey_engine::convert::convert(text, &options),
-                alert,
-            );
-        });
-    }
-
-    fn update_settings(&mut self, change: impl FnOnce(&mut Settings)) -> Vec<Notice> {
-        let mut settings = self.driver.settings().clone();
-        change(&mut settings);
-        let mut host = self.host();
-        let mut notices = self.driver.set_settings(settings, &mut host);
-        notices.push(Notice::SettingsChanged);
-        notices
-    }
-
     /// A menu command.
     fn command(&mut self, command: Command, signals: &mut Vec<Signal>) {
-        let notices = match command {
+        match command {
             Command::Language(on) if on != self.driver.settings().vietnamese => {
-                let mut host = self.host();
-                self.driver.toggle_language(&mut host)
+                self.driver.toggle_language();
+                self.settings_changed(signals);
             }
             // the panel already flipped its switch: show the real state again
-            Command::Language(_) => {
-                signals.push(self.props());
-                Vec::new()
+            Command::Language(_) => signals.push(self.props()),
+            Command::InputType(input_type) => {
+                let mut settings = self.driver.settings().clone();
+                settings.engine.input_type = input_type;
+                self.driver.set_settings(settings);
+                self.settings_changed(signals);
             }
-            Command::Set(change) => self.update_settings(|s| menu::apply(change, s)),
-            Command::ConvertClipboard(i) => {
-                let mut notices = self.update_settings(|s| menu::apply(Change::Conversion(i), s));
-                notices.push(Notice::QuickConvert);
-                notices
-            }
-            Command::QuickConvert => vec![Notice::QuickConvert],
-            Command::EditMacros => {
-                self.store.ensure_macros_file(&self.driver);
-                system::open_path(&self.store, &self.store.macros_path());
-                system::notify(
-                    &self.store,
-                    "Sửa gõ tắt",
-                    "Mỗi dòng một gõ tắt, dạng \"gõ tắt:nội dung\" (vd. vn:Việt Nam). \
-                     NVRKey tự tải lại tệp khi được lưu.",
-                );
-                Vec::new()
-            }
-            Command::ReloadMacros => {
-                self.store.load_macros(&mut self.driver);
-                self.macros_stamp = self.store.macros_stamp();
-                let count = self.driver.macros().len();
-                system::notify(
-                    &self.store,
-                    "Đã tải lại gõ tắt",
-                    &format!("{count} gõ tắt."),
-                );
-                Vec::new()
-            }
-            Command::OpenFolder => {
-                system::open_path(&self.store, self.store.dir());
-                Vec::new()
-            }
-            Command::Settings => {
-                system::open_settings(&self.store);
-                Vec::new()
-            }
-        };
-        self.notices(notices, signals);
+            Command::Settings => system::open_settings(&self.store),
+        }
     }
 
-    /// Reload the files the settings window (another process) changed.
+    /// Reload the settings when the settings window (another process) changed them.
     fn reload(&mut self, signals: &mut Vec<Signal>) {
         let stamp = self.store.settings_stamp();
         if stamp != self.settings_stamp {
             self.settings_stamp = stamp;
             let settings = self.store.load_settings();
             if settings != *self.driver.settings() {
-                let mut host = self.host();
-                let notices = self.driver.set_settings(settings, &mut host);
-                self.notices(notices, signals);
+                self.driver.set_settings(settings);
                 signals.push(self.props());
                 self.store.log("settings reloaded");
             }
-        }
-        let stamp = self.store.macros_stamp();
-        if stamp != self.macros_stamp {
-            self.macros_stamp = stamp;
-            self.store.load_macros(&mut self.driver);
-            self.store.log(&format!(
-                "macros reloaded: {} macros",
-                self.driver.macros().len()
-            ));
         }
     }
 
@@ -405,18 +334,9 @@ impl Engine {
         let mut app = lock(&self.shared);
         app.focused = Some(self.path.clone());
         app.driver.new_session();
-        let mut signals = Vec::new();
-        let name = output::app_name(&self.client);
-        if name != app.app {
-            app.app = name;
-            let mut host = app.host();
-            let notices = app.driver.active_app_changed(&mut host);
-            app.notices(notices, &mut signals);
-        }
-        signals.push(app.props());
-        // makes clients check (and send) their surrounding text, see `Mode::choose`
-        signals.push(Signal::RequireSurroundingText);
-        signals
+        app.app = output::app_name(&self.client);
+        // the second makes clients check (and send) their surrounding text, see `Mode::choose`
+        vec![app.props(), Signal::RequireSurroundingText]
     }
 
     fn unfocused(&self) {
@@ -568,16 +488,13 @@ impl Engine {
 /// Run the engine until ibus-daemon goes away.
 pub fn run() -> Result<(), String> {
     let store = system::store();
-    let mut driver = Driver::new(store.load_settings());
-    store.load_macros(&mut driver);
-    store.load_smart_switch(&mut driver);
+    let driver = Driver::new(store.load_settings());
     let forced_mode = std::env::var("NVRKEY_IBUS_MODE")
         .ok()
         .and_then(|m| Mode::parse(&m));
     let app = App {
         driver,
         settings_stamp: store.settings_stamp(),
-        macros_stamp: store.macros_stamp(),
         store: store.clone(),
         focused: None,
         app: "UnknownApp".to_owned(),
@@ -619,7 +536,7 @@ pub fn run() -> Result<(), String> {
         std::process::exit(0);
     });
 
-    // the settings window writes the files: reload them
+    // the settings window writes the settings file: reload it
     loop {
         std::thread::sleep(Duration::from_secs(1));
         let (focused, signals) = {

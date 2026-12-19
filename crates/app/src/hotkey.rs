@@ -1,14 +1,14 @@
 //! Keyboard shortcuts in OpenKey's encoding (`vSwitchKeyStatus`, `convertToolHotKey`).
 
-use nvrkey_engine::keys::{char_for_key, KEY_SPACE};
+use nvrkey_engine::keys::{char_for_key, KEY_SPACE, KEY_Z};
 
 use crate::modifiers;
 
 /// A shortcut: modifiers, plus a key or none (modifiers alone, triggered on release).
 ///
 /// Bits as OpenKey stores them: the key code in the low byte (`0xFE` for none), `0x100`
-/// control, `0x200` option, `0x400` command, `0x800` shift, `0x8000` beep on switching, and the
-/// key's character in the high byte (for display).
+/// control, `0x200` option, `0x400` command, `0x800` shift, and the key's character in the high
+/// byte (for display).
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub struct Hotkey(pub u32);
 
@@ -38,8 +38,19 @@ impl Hotkey {
         Hotkey(bits)
     }
 
+    /// The shortcuts offered in the settings window.
+    pub fn presets() -> [Hotkey; 5] {
+        [
+            Hotkey::new(false, true, false, false, Some(KEY_Z)),
+            Hotkey::new(true, false, false, false, Some(KEY_SPACE)),
+            Hotkey::new(true, false, false, true, None),
+            Hotkey::new(true, true, false, false, None),
+            Hotkey::new(false, false, true, true, None),
+        ]
+    }
+
     pub fn is_none(self) -> bool {
-        self.0 & !0x8000 == Self::NONE.0
+        self == Self::NONE
     }
 
     /// The key code, or `None` for modifiers alone.
@@ -59,17 +70,6 @@ impl Hotkey {
     }
     pub fn shift(self) -> bool {
         self.0 & 0x800 != 0
-    }
-    pub fn beep(self) -> bool {
-        self.0 & 0x8000 != 0
-    }
-
-    pub fn with_beep(self, beep: bool) -> Self {
-        Hotkey(if beep {
-            self.0 | 0x8000
-        } else {
-            self.0 & !0x8000
-        })
     }
 
     /// OpenKey's `checkHotKey`: do the modifiers held (and the key, if `check_key`) match?
@@ -119,7 +119,6 @@ impl Hotkey {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use nvrkey_engine::keys::KEY_Z;
 
     #[test]
     fn encoding() {
@@ -132,6 +131,6 @@ mod tests {
         assert_eq!(ctrl_shift.key(), None);
         assert_eq!(ctrl_shift.label(), "⌃ ⇧");
         assert!(Hotkey::NONE.is_none());
-        assert!(Hotkey::NONE.with_beep(true).is_none());
+        assert_eq!(Hotkey::presets()[0], Hotkey::DEFAULT_SWITCH);
     }
 }

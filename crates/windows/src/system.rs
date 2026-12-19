@@ -1,22 +1,13 @@
-//! Questions to Windows and small services: the front app, the keyboard layout, the clipboard,
-//! the Run key, alerts, files.
+//! Questions to Windows and small services: the front app, the keyboard layout, the Run key,
+//! alerts, the app's folder.
 
 use std::ffi::{OsStr, OsString};
 use std::os::windows::ffi::{OsStrExt, OsStringExt};
-use std::path::{Path, PathBuf};
-use std::ptr::{null, null_mut};
-use std::time::Duration;
+use std::path::PathBuf;
+use std::ptr::null_mut;
 
 use nvrkey_app::{Host, Store};
-use windows_sys::Win32::Foundation::{
-    CloseHandle, GlobalFree, ERROR_FILE_NOT_FOUND, ERROR_SUCCESS, HWND,
-};
-use windows_sys::Win32::System::DataExchange::{
-    CloseClipboard, EmptyClipboard, GetClipboardData, OpenClipboard, SetClipboardData,
-};
-use windows_sys::Win32::System::Diagnostics::Debug::MessageBeep;
-use windows_sys::Win32::System::Memory::{GlobalAlloc, GlobalLock, GlobalUnlock, GMEM_MOVEABLE};
-use windows_sys::Win32::System::Ole::CF_UNICODETEXT;
+use windows_sys::Win32::Foundation::{CloseHandle, ERROR_FILE_NOT_FOUND, ERROR_SUCCESS, HWND};
 use windows_sys::Win32::System::Registry::{
     RegDeleteKeyValueW, RegSetKeyValueW, HKEY_CURRENT_USER, REG_SZ,
 };
@@ -24,10 +15,9 @@ use windows_sys::Win32::System::Threading::{
     OpenProcess, QueryFullProcessImageNameW, PROCESS_NAME_WIN32, PROCESS_QUERY_LIMITED_INFORMATION,
 };
 use windows_sys::Win32::UI::Input::KeyboardAndMouse::{GetKeyboardLayout, HKL};
-use windows_sys::Win32::UI::Shell::ShellExecuteW;
 use windows_sys::Win32::UI::WindowsAndMessaging::{
-    GetForegroundWindow, GetWindowThreadProcessId, MessageBoxW, MB_ICONINFORMATION, MB_ICONWARNING,
-    MB_OK, MB_SETFOREGROUND, MB_TOPMOST, SW_SHOWNORMAL,
+    GetForegroundWindow, GetWindowThreadProcessId, MessageBoxW, MB_ICONWARNING, MB_OK,
+    MB_SETFOREGROUND, MB_TOPMOST,
 };
 
 use crate::names;
@@ -134,7 +124,7 @@ fn window_exe(window: HWND) -> Option<String> {
 }
 
 /// The keyboard layout of the foreground window's thread: layouts are per thread on Windows.
-pub fn foreground_layout() -> HKL {
+fn foreground_layout() -> HKL {
     // SAFETY: plain queries; a null window gives thread 0, the calling thread.
     unsafe {
         let window = GetForegroundWindow();
@@ -147,20 +137,10 @@ pub fn foreground_layout() -> HKL {
     }
 }
 
-pub fn beep() {
-    // SAFETY: no pointers.
-    unsafe { MessageBeep(MB_OK) };
-}
-
-/// A message box with NVRKey's title; `warning` picks the icon.
-pub fn alert(message: &str, info: &str, warning: bool) {
+/// A warning box with NVRKey's title.
+pub fn alert(message: &str, info: &str) {
     let text = wide(format!("{message}\n\n{info}"));
     let title = wide("NVRKey");
-    let icon = if warning {
-        MB_ICONWARNING
-    } else {
-        MB_ICONINFORMATION
-    };
     // SAFETY: both strings are NUL-terminated and outlive the call. Without an owner window,
     // MB_SETFOREGROUND and MB_TOPMOST keep the box from opening behind the front app.
     unsafe {
@@ -168,104 +148,9 @@ pub fn alert(message: &str, info: &str, warning: bool) {
             null_mut(),
             text.as_ptr(),
             title.as_ptr(),
-            MB_OK | icon | MB_SETFOREGROUND | MB_TOPMOST,
+            MB_OK | MB_ICONWARNING | MB_SETFOREGROUND | MB_TOPMOST,
         )
     };
-}
-
-/// Open a file or folder with its default program (Explorer for a folder).
-pub fn open_path(path: &Path) {
-    let verb = wide("open");
-    let file = wide(path);
-    // SAFETY: the strings are NUL-terminated and outlive the call.
-    unsafe {
-        ShellExecuteW(
-            null_mut(),
-            verb.as_ptr(),
-            file.as_ptr(),
-            null(),
-            null(),
-            SW_SHOWNORMAL,
-        )
-    };
-}
-
-/// The clipboard, open until dropped.
-struct Clipboard;
-
-impl Clipboard {
-    /// Open the clipboard; another program may hold it for a moment, so try a few times.
-    fn open(owner: HWND) -> Option<Self> {
-        for _ in 0..10 {
-            // SAFETY: `owner` is our window or null.
-            if unsafe { OpenClipboard(owner) } != 0 {
-                return Some(Self);
-            }
-            std::thread::sleep(Duration::from_millis(20));
-        }
-        None
-    }
-}
-
-impl Drop for Clipboard {
-    fn drop(&mut self) {
-        // SAFETY: we opened it.
-        unsafe { CloseClipboard() };
-    }
-}
-
-/// The clipboard's text, if it has some.
-pub fn clipboard_text(owner: HWND) -> Option<String> {
-    let _clipboard = Clipboard::open(owner)?;
-    // SAFETY: the clipboard is open; CF_UNICODETEXT data is a NUL-terminated UTF-16 string,
-    // read while its memory is locked.
-    unsafe {
-        let data = GetClipboardData(u32::from(CF_UNICODETEXT));
-        if data.is_null() {
-            return None;
-        }
-        let ptr = GlobalLock(data) as *const u16;
-        if ptr.is_null() {
-            return None;
-        }
-        let mut len = 0;
-        while *ptr.add(len) != 0 {
-            len += 1;
-        }
-        let text = String::from_utf16_lossy(std::slice::from_raw_parts(ptr, len));
-        GlobalUnlock(data);
-        Some(text)
-    }
-}
-
-/// Replace the clipboard's contents with `text` (other formats, like HTML, are dropped so that
-/// a paste can't bring back the unconverted text).
-pub fn set_clipboard_text(owner: HWND, text: &str) -> bool {
-    let units: Vec<u16> = text.encode_utf16().chain(Some(0)).collect();
-    let Some(_clipboard) = Clipboard::open(owner) else {
-        return false;
-    };
-    // SAFETY: the clipboard is open; the allocation is large enough for `units` and, once
-    // SetClipboardData succeeds, belongs to the system (we free it only on failure).
-    unsafe {
-        EmptyClipboard();
-        let memory = GlobalAlloc(GMEM_MOVEABLE, units.len() * 2);
-        if memory.is_null() {
-            return false;
-        }
-        let ptr = GlobalLock(memory) as *mut u16;
-        if ptr.is_null() {
-            GlobalFree(memory);
-            return false;
-        }
-        std::ptr::copy_nonoverlapping(units.as_ptr(), ptr, units.len());
-        GlobalUnlock(memory);
-        if SetClipboardData(u32::from(CF_UNICODETEXT), memory).is_null() {
-            GlobalFree(memory);
-            return false;
-        }
-    }
-    true
 }
 
 const RUN_KEY: &str = r"Software\Microsoft\Windows\CurrentVersion\Run";

@@ -33,14 +33,12 @@ Uninstall with `crates/linux/install.sh --uninstall`.
 ## Use
 
 - The panel's input source menu shows NVRKey's menu: **Bật Tiếng Việt** (the indicator shows
-  V or E), Kiểu gõ, Bảng mã, Tuỳ chọn, Phím chuyển Việt/Anh, clipboard conversion, macros and
-  **Cài đặt…** (the settings window, `ibus-engine-nvrkey --settings`).
+  V or E), **Telex** or **VNI**, and **Cài đặt…** (the settings window,
+  `ibus-engine-nvrkey --settings`, for everything else).
 - The Việt/Anh hotkey works as on macOS; Option is Alt and Command is Super.
-- Settings, macros and the per-app memory live in `$XDG_CONFIG_HOME/nvrkey`
-  (`~/.config/nvrkey`), with a log in `nvrkey.log` (state changes and counts, never the
-  keys typed). Changes made by the settings window are picked up within a second.
-- Clipboard conversion uses `wl-paste`/`wl-copy` (wl-clipboard), `xclip` or `xsel`, and
-  `notify-send` for its messages.
+- The settings live in `$XDG_CONFIG_HOME/nvrkey` (`~/.config/nvrkey`), with a log in
+  `nvrkey.log` (state changes and counts, never the keys typed). Changes made by the settings
+  window are picked up within a second.
 - `ibus-engine-nvrkey --diagnose` prints the IBus address it finds and the settings.
 
 ## How text reaches the application
@@ -73,13 +71,6 @@ in ibus-daemon's environment (for example `NVRKEY_IBUS_MODE=forward-keys ibus-da
   break), the `forward-keys` mode in GTK 4 and Wayland compositors other than GNOME, Chromium's
   surrounding text.
 - No preedit (underlined) mode: text is edited in place, like NVRKey on macOS.
-- The per-app memory knows applications by the IBus client name: the program name for GTK
-  (`gtk3-im:firefox` → `firefox`), but a single name for all Qt or XIM applications, and for all
-  Wayland applications under GNOME Shell.
 - "Khởi động cùng máy" (run on startup) doesn't apply: ibus-daemon starts the engine. The
   setting is left as is.
-- Options that only make sense on macOS are not in the menu: the Chromium fix (it matches macOS
-  bundle identifiers), turning off with other keyboard layouts (an IBus engine is the layout),
-  and layout compatibility (keys are always read by their keysym, as if it were on).
-- No beep on switching language (it needs a display connection).
 - Password and PIN fields (as the client declares them) are left alone.

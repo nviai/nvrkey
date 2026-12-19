@@ -11,16 +11,14 @@ use std::ptr::null_mut;
 use std::sync::atomic::{AtomicU32, Ordering};
 
 use nvrkey_app::{modifiers, Action, Event, Output};
-use nvrkey_engine::keys::{char_for_key, key_for_char, CAPS_MASK, CHAR_MASK, KEY_SPACE};
 use windows_sys::Win32::Foundation::{LPARAM, LRESULT, WPARAM};
 use windows_sys::Win32::System::LibraryLoader::GetModuleHandleW;
 use windows_sys::Win32::System::Threading::{
     GetCurrentThread, GetCurrentThreadId, SetThreadPriority, THREAD_PRIORITY_HIGHEST,
 };
 use windows_sys::Win32::UI::Input::KeyboardAndMouse::{
-    GetAsyncKeyState, GetKeyState, MapVirtualKeyExW, MapVirtualKeyW, SendInput, INPUT, INPUT_0,
-    INPUT_KEYBOARD, KEYBDINPUT, KEYEVENTF_EXTENDEDKEY, KEYEVENTF_KEYUP, KEYEVENTF_UNICODE,
-    MAPVK_VK_TO_CHAR, MAPVK_VK_TO_VSC,
+    GetAsyncKeyState, GetKeyState, MapVirtualKeyW, SendInput, INPUT, INPUT_0, INPUT_KEYBOARD,
+    KEYBDINPUT, KEYEVENTF_EXTENDEDKEY, KEYEVENTF_KEYUP, KEYEVENTF_UNICODE, MAPVK_VK_TO_VSC,
 };
 use windows_sys::Win32::UI::WindowsAndMessaging::{
     CallNextHookEx, DispatchMessageW, GetMessageW, PostThreadMessageW, SetWindowsHookExW,
@@ -29,8 +27,8 @@ use windows_sys::Win32::UI::WindowsAndMessaging::{
     WM_MBUTTONDOWN, WM_RBUTTONDOWN, WM_SYSKEYDOWN, WM_XBUTTONDOWN,
 };
 
+use crate::app;
 use crate::keymap::{self, vk, Modifiers};
-use crate::{app, system};
 
 /// `dwExtraInfo` of the events we send, so that the hook lets them through.
 const MAGIC: usize = 0x4F4B_5253; // "OKRS"
@@ -201,17 +199,7 @@ fn on_key(message: u32, info: &KBDLLHOOKSTRUCT) -> bool {
         }
     };
 
-    let Some((output, layout_compat)) = app::with_driver(|driver, host| {
-        let layout_compat = driver.settings().layout_compat;
-        let event = match event {
-            Event::KeyDown { key, modifiers } if layout_compat => Event::KeyDown {
-                key: layout_compatible_key(virtual_key, key),
-                modifiers,
-            },
-            event => event,
-        };
-        (driver.handle(event, host), layout_compat)
-    }) else {
+    let Some(output) = app::with_driver(|driver, host| driver.handle(event, host)) else {
         return false;
     };
     if matches!(event, Event::KeyDown { .. }) {
@@ -235,7 +223,7 @@ fn on_key(message: u32, info: &KBDLLHOOKSTRUCT) -> bool {
         tap(&mut inputs, vk::MASK, false);
     }
     for action in &output.actions {
-        push_action(&mut inputs, action, &mods, layout_compat);
+        push_action(&mut inputs, action, &mods);
     }
     if !output.actions.is_empty() && !swallow {
         // the key must reach the application after the actions, as on macOS: send it again
@@ -258,31 +246,6 @@ fn async_key_down(key: u32) -> bool {
     };
     // SAFETY: no pointers.
     unsafe { GetAsyncKeyState(i32::from(virtual_key)) as u16 & 0x8000 != 0 }
-}
-
-/// With "layout compatibility" on, the key that types the same character on a US keyboard
-/// (`ConvertEventToKeyboadLayoutCompatKeyCode`).
-fn layout_compatible_key(virtual_key: u16, key: u32) -> u32 {
-    // SAFETY: a table lookup; unlike ToUnicodeEx it leaves the dead-key state alone.
-    let value = unsafe {
-        MapVirtualKeyExW(
-            u32::from(virtual_key),
-            MAPVK_VK_TO_CHAR,
-            system::foreground_layout(),
-        )
-    };
-    // 0: no character; the top bit: a dead key
-    if value == 0 || value & 0x8000_0000 != 0 {
-        return key;
-    }
-    let Some(ch) = char::from_u32(value & 0xFFFF) else {
-        return key;
-    };
-    let mut lower = ch.to_lowercase();
-    match (lower.next(), lower.next()) {
-        (Some(ch), None) => key_for_char(ch).map_or(key, |k| k & CHAR_MASK),
-        _ => key,
-    }
 }
 
 /// Count key presses and transformations for the log.
@@ -324,17 +287,9 @@ fn tap(inputs: &mut Vec<INPUT>, virtual_key: u16, extended: bool) {
     key_event(inputs, virtual_key, extended, false);
 }
 
-/// Press and release a key with shift, adding shift only if the user doesn't hold it. A shift
-/// the user holds is left alone even for `shift: false`: releasing it here would leave Windows
-/// out of step with the key.
-fn tap_shifted(
-    inputs: &mut Vec<INPUT>,
-    virtual_key: u16,
-    extended: bool,
-    shift: bool,
-    mods: &Modifiers,
-) {
-    let add_shift = shift && mods.bits() & modifiers::SHIFT == 0;
+/// Press and release a key with shift, adding shift only if the user doesn't hold it.
+fn tap_shifted(inputs: &mut Vec<INPUT>, virtual_key: u16, extended: bool, mods: &Modifiers) {
+    let add_shift = mods.bits() & modifiers::SHIFT == 0;
     if add_shift {
         key_event(inputs, vk::LSHIFT, false, true);
     }
@@ -345,35 +300,18 @@ fn tap_shifted(
 }
 
 fn type_text(inputs: &mut Vec<INPUT>, units: &[u16]) {
-    // one unit per event: Windows pairs surrogates itself, and legacy code tables put one
-    // byte per unit, which the application reads in its own code page
+    // one unit per event: Windows pairs surrogates itself
     for &unit in units {
         inputs.push(key_input(0, unit, KEYEVENTF_UNICODE));
         inputs.push(key_input(0, unit, KEYEVENTF_UNICODE | KEYEVENTF_KEYUP));
     }
 }
 
-fn push_action(inputs: &mut Vec<INPUT>, action: &Action, mods: &Modifiers, layout_compat: bool) {
+fn push_action(inputs: &mut Vec<INPUT>, action: &Action, mods: &Modifiers) {
     match action {
         Action::Backspace => tap(inputs, vk::BACK, false),
-        Action::SelectLeft => tap_shifted(inputs, vk::LEFT, true, true, mods),
+        Action::SelectLeft => tap_shifted(inputs, vk::LEFT, true, mods),
         Action::Text(units) => type_text(inputs, units),
-        Action::Key { key, shift } => {
-            // with layout compatibility, the key came from the character typed: the US
-            // virtual key may type something else in this layout, the character doesn't
-            let ch = char_for_key(key | if *shift { CAPS_MASK } else { 0 });
-            match ch {
-                Some(ch) if layout_compat && *key != KEY_SPACE => {
-                    let mut buffer = [0u16; 2];
-                    type_text(inputs, ch.encode_utf16(&mut buffer));
-                }
-                _ => {
-                    if let Some((virtual_key, extended)) = keymap::vk_for_mac(*key) {
-                        tap_shifted(inputs, virtual_key, extended, *shift, mods);
-                    }
-                }
-            }
-        }
     }
 }
 

@@ -41,10 +41,8 @@ pub const WM_NOTICE: u32 = WM_APP + 2;
 /// Main-thread state.
 #[derive(Default)]
 struct Ui {
-    /// The settings and macro files as last read or written, to notice the settings window's
-    /// changes.
+    /// The settings file as last read or written, to notice the settings window's changes.
     settings_stamp: Option<SystemTime>,
-    macros_stamp: Option<SystemTime>,
     /// The run-on-startup state last written to the registry.
     run_on_startup: Option<bool>,
     /// Counters last logged.
@@ -89,9 +87,6 @@ pub fn post_notices(notices: &[Notice]) {
     for &notice in notices {
         let code = match notice {
             Notice::SettingsChanged => 0,
-            Notice::SmartSwitchChanged => 1,
-            Notice::Beep => 2,
-            Notice::QuickConvert => 3,
         };
         // SAFETY: a message without pointers; a null window (before startup) just fails.
         unsafe { PostMessageW(window(), WM_NOTICE, code, 0) };
@@ -102,9 +97,6 @@ pub fn post_notices(notices: &[Notice]) {
 pub fn notice_posted(code: usize) {
     let notice = match code {
         0 => Notice::SettingsChanged,
-        1 => Notice::SmartSwitchChanged,
-        2 => Notice::Beep,
-        3 => Notice::QuickConvert,
         _ => return,
     };
     handle_notices(vec![notice]);
@@ -114,9 +106,6 @@ pub fn handle_notices(notices: Vec<Notice>) {
     for notice in notices {
         match notice {
             Notice::SettingsChanged => save_settings(),
-            Notice::SmartSwitchChanged => save_smart_switch(),
-            Notice::Beep => system::beep(),
-            Notice::QuickConvert => quick_convert(),
         }
     }
 }
@@ -129,14 +118,6 @@ fn save_settings() {
     let stamp = store().settings_stamp();
     with_ui(|ui| ui.settings_stamp = stamp);
     settings_applied(&settings);
-}
-
-fn save_smart_switch() {
-    if let Some(bytes) = with_driver(|driver, _| driver.smart_switch().to_bytes()) {
-        if let Err(e) = std::fs::write(store().smart_switch_path(), bytes) {
-            log(&format!("could not save the per-app memory: {e}"));
-        }
-    }
 }
 
 /// Show new settings in the tray, and apply what the platform layer owns.
@@ -154,61 +135,23 @@ fn settings_applied(settings: &Settings) {
 }
 
 pub fn toggle_language() {
-    let notices = with_driver(|driver, host| driver.toggle_language(host));
-    handle_notices(notices.unwrap_or_default());
+    with_driver(|driver, _| driver.toggle_language());
+    handle_notices(vec![Notice::SettingsChanged]);
 }
 
 /// Change the settings from the menu.
 pub fn update_settings(change: impl FnOnce(&mut Settings)) {
-    let notices = with_driver(|driver, host| {
+    with_driver(|driver, _| {
         let mut settings = driver.settings().clone();
         change(&mut settings);
-        driver.set_settings(settings, host)
+        driver.set_settings(settings);
     });
-    let mut notices = notices.unwrap_or_default();
-    notices.push(Notice::SettingsChanged);
-    handle_notices(notices);
+    handle_notices(vec![Notice::SettingsChanged]);
 }
 
-/// Convert the clipboard's text with the quick conversion options.
-pub fn quick_convert() {
-    let Some(text) = system::clipboard_text(window()) else {
-        system::alert(
-            "Không có dữ liệu trong clipboard!",
-            "Hãy sao chép một đoạn văn bản để chuyển mã.",
-            true,
-        );
-        return;
-    };
-    let Some(settings) = settings() else {
-        return;
-    };
-    // outside the driver's lock: a long text would hold up the keyboard hook
-    let converted = nvrkey_engine::convert::convert(&text, &settings.convert);
-    let alert = settings.convert_alert;
-    if !system::set_clipboard_text(window(), &converted) {
-        log("could not write the converted text to the clipboard");
-        system::alert(
-            "Không ghi được vào clipboard!",
-            "Một ứng dụng khác đang dùng clipboard, hãy thử lại.",
-            true,
-        );
-    } else if alert {
-        system::alert(
-            "Chuyển mã thành công!",
-            "Kết quả đã được lưu trong clipboard.",
-            false,
-        );
-    }
-}
-
-/// The foreground window changed (`OnActiveAppChanged`): a new word, and the app's language.
+/// The foreground window changed (`OnActiveAppChanged`): a new word.
 fn app_activated() {
-    let notices = with_driver(|driver, host| {
-        driver.new_session();
-        driver.active_app_changed(host)
-    });
-    handle_notices(notices.unwrap_or_default());
+    with_driver(|driver, _| driver.new_session());
 }
 
 unsafe extern "system" fn foreground_changed(
@@ -231,21 +174,8 @@ pub fn open_settings() {
         .and_then(|exe| std::process::Command::new(exe).arg("--settings").spawn());
     if let Err(e) = spawned {
         log(&format!("could not open the settings window: {e}"));
-        system::alert("Không mở được cửa sổ cài đặt", &e.to_string(), true);
+        system::alert("Không mở được cửa sổ cài đặt", &e.to_string());
     }
-}
-
-pub fn open_folder() {
-    system::open_path(store().dir());
-}
-
-pub fn about() {
-    system::alert(
-        &format!("NVRKey {}", env!("CARGO_PKG_VERSION")),
-        "NVIAI Vietnamese Rust Key: bộ gõ tiếng Việt viết bằng Rust, dựa trên OpenKey của Mai Vũ Tuyên.\n\
-         Phát hành theo giấy phép GPL-3.0.",
-        false,
-    );
 }
 
 pub fn quit() {
@@ -257,29 +187,15 @@ pub fn quit() {
 /// The once-a-second timer: reload what the settings window wrote, and log the counters.
 pub fn poll() {
     let settings_stamp = store().settings_stamp();
-    let macros_stamp = store().macros_stamp();
-    let Some((settings_changed, macros_changed)) = with_ui(|ui| {
-        let changed = (
-            ui.settings_stamp != settings_stamp,
-            ui.macros_stamp != macros_stamp,
-        );
+    let Some(settings_changed) = with_ui(|ui| {
+        let changed = ui.settings_stamp != settings_stamp;
         ui.settings_stamp = settings_stamp;
-        ui.macros_stamp = macros_stamp;
         changed
     }) else {
         return;
     };
     if settings_changed && settings_stamp.is_some() {
         reload_settings(store().load_settings());
-    }
-    if macros_changed {
-        if let Some(text) = store().macros_text() {
-            let count = with_driver(|driver, _| {
-                driver.macros_mut().load_text(&text, false);
-                driver.macros().len()
-            });
-            log(&format!("macros reloaded: {}", count.unwrap_or(0)));
-        }
     }
     log_counters();
 }
@@ -290,14 +206,9 @@ fn reload_settings(new: Settings) {
         return;
     }
     let applied = new.clone();
-    let notices = with_driver(|driver, host| driver.set_settings(new, host));
+    with_driver(|driver, _| driver.set_settings(new));
     log("settings reloaded");
-    // they are already saved; only the per-app memory may need saving
-    for notice in notices.unwrap_or_default() {
-        if notice == Notice::SmartSwitchChanged {
-            save_smart_switch();
-        }
-    }
+    // they are already saved
     settings_applied(&applied);
 }
 
@@ -327,7 +238,7 @@ fn log_counters() {
 /// The settings window, as its own process.
 fn run_settings() {
     if let Err(e) = nvrkey_settings::run(system::store()) {
-        system::alert("Không mở được cửa sổ cài đặt", &e, true);
+        system::alert("Không mở được cửa sổ cài đặt", &e);
     }
 }
 
@@ -351,18 +262,13 @@ pub fn main() {
     unsafe { SetProcessDPIAware() };
 
     let store = store();
-    let mut driver = Driver::new(store.load_settings());
-    store.load_macros(&mut driver);
-    store.load_smart_switch(&mut driver);
+    let driver = Driver::new(store.load_settings());
     let settings = driver.settings().clone();
     *STATE.lock().unwrap_or_else(PoisonError::into_inner) = Some(State {
         driver,
         front: FrontApp::new(),
     });
-    with_ui(|ui| {
-        ui.settings_stamp = store.settings_stamp();
-        ui.macros_stamp = store.macros_stamp();
-    });
+    with_ui(|ui| ui.settings_stamp = store.settings_stamp());
 
     let Some(window) = tray::create_window() else {
         log(&format!(
@@ -387,7 +293,7 @@ pub fn main() {
         )
     };
     if foreground.is_null() {
-        log("could not watch the foreground window: per-app switching is off");
+        log("could not watch the foreground window: a word may continue in another window");
     }
     hook::start();
     log(&format!(

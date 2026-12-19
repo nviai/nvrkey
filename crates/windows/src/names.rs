@@ -14,8 +14,7 @@ const APP_IDS: &[(&str, &str)] = &[
 ];
 
 /// The application id for an executable's file name: its macOS bundle id when the driver
-/// knows the app, else the lowercased file name (`notepad.exe`), which the per-app memory
-/// keys on.
+/// knows the app, else the lowercased file name (`notepad.exe`).
 pub fn app_id(exe_name: &str) -> String {
     let exe = exe_name.to_lowercase();
     APP_IDS

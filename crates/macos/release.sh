@@ -10,6 +10,8 @@
 #   xcrun notarytool store-credentials NVRKey --apple-id <apple id> --team-id <team id>
 #
 # (NOTARY_PROFILE names another saved profile). NOTARIZE=0 skips notarizing, for a quick test.
+# TARGETS names the Rust targets to build instead of both, e.g. TARGETS=aarch64-apple-darwin
+# for an app that runs on Apple silicon only.
 set -eu
 cd "$(dirname "$0")/../.."
 
@@ -35,14 +37,16 @@ if [ "$notarize" = 1 ] && ! xcrun notarytool history --keychain-profile "$profil
     exit 1
 fi
 
-# one executable for both kinds of Mac
+# one executable for all the targets: by default, both kinds of Mac
 export MACOSX_DEPLOYMENT_TARGET=11.0
-for target in aarch64-apple-darwin x86_64-apple-darwin; do
+binaries=
+for target in ${TARGETS:-aarch64-apple-darwin x86_64-apple-darwin}; do
     cargo build --release -p nvrkey-macos --target "$target"
+    binaries="$binaries target/$target/release/nvrkey"
 done
 mkdir -p "$dist"
-lipo -create -output "$dist/nvrkey" \
-    target/aarch64-apple-darwin/release/nvrkey target/x86_64-apple-darwin/release/nvrkey
+# shellcheck disable=SC2086 # one path per target
+lipo -create -output "$dist/nvrkey" $binaries
 
 # notarization requires the hardened runtime and a secure timestamp
 BINARY=$dist/nvrkey APP=$app SIGN_IDENTITY=$SIGN_IDENTITY SIGN_OPTIONS="--options runtime --timestamp" \

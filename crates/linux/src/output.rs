@@ -97,8 +97,7 @@ pub fn app_name(client: &str) -> String {
     }
 }
 
-/// The text of a [`Action::Text`]. Legacy code tables put one byte per unit, which becomes the
-/// character with that code, as on macOS.
+/// The text of a [`Action::Text`] (UTF-16).
 pub fn text(units: &[u16]) -> String {
     String::from_utf16_lossy(units)
 }
@@ -146,12 +145,6 @@ pub fn signals(actions: &[Action], mode: Mode, out: &mut Vec<Signal>) {
                     out.push(Signal::CommitText(text));
                 }
             }
-            (Action::Key { key, shift }, _) => {
-                flush(&mut deletes, out);
-                if let Some(press) = keymap::press_for_key(*key, *shift) {
-                    press_and_release(out, press);
-                }
-            }
         }
     }
     flush(&mut deletes, out);
@@ -160,7 +153,6 @@ pub fn signals(actions: &[Action], mode: Mode, out: &mut Vec<Signal>) {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use nvrkey_engine::keys::KEY_SPACE;
 
     fn units(s: &str) -> Vec<u16> {
         s.encode_utf16().collect()
@@ -201,15 +193,11 @@ mod tests {
             Action::Backspace,
             Action::Backspace,
             Action::Text(units("ệt")),
-            Action::Key {
-                key: KEY_SPACE,
-                shift: false,
-            },
         ];
         let mut out = Vec::new();
         signals(&actions, Mode::Surrounding, &mut out);
         assert_eq!(
-            out[..2],
+            out,
             [
                 Signal::DeleteSurroundingText {
                     offset: -2,
@@ -218,7 +206,6 @@ mod tests {
                 Signal::CommitText("ệt".into()),
             ]
         );
-        assert_eq!(keys(&out[2..]), [(0x20, false), (0x20, true)]);
     }
 
     #[test]
@@ -254,9 +241,9 @@ mod tests {
     }
 
     #[test]
-    fn legacy_bytes() {
-        // VNI Windows "ệ" is two bytes, each sent as one unit
-        assert_eq!(text(&[0x65, 0xE4]), "e\u{E4}");
+    fn utf16_text() {
+        assert_eq!(text(&units("ệt")), "ệt");
+        // a lone surrogate can't be sent
         assert_eq!(text(&[0xD800]), "\u{FFFD}");
     }
 }

@@ -1,13 +1,14 @@
-//! The typing engine: a line-by-line port of OpenKey's `Engine.cpp`.
+//! The typing engine: OpenKey's `Engine.cpp` ported to Rust, cut down to plain Telex and VNI.
 //!
-//! It deliberately keeps the original's structure and quirks, including its shared loop
-//! variables (`i`, `j`, `k`…, which some functions leave behind for others to read), byte-sized
-//! counters that wrap, and word buffers that are never cleared, so that it reacts to every key
-//! exactly as OpenKey does. It was checked event by event against the C++ engine; the golden
+//! The parts that remain keep the original's structure and quirks, including its shared loop
+//! variables (`i`, `j`, `k`…, which some functions leave behind for others to read) and
+//! byte-sized counters, so that Vietnamese syllables come out exactly as in OpenKey; the golden
 //! tests (`tests/golden.rs`) keep it that way.
 //!
-//! On top of that port, OpenKey's bugs are fixed; the comments marked "Fix:" say where, and the
-//! README lists them.
+//! What OpenKey does beyond typing is gone: macros, legacy code tables, restoring misspelled
+//! words, quick Telex and quick consonants, `[` and `]` as letters, capitalizing sentences, and
+//! going back into the previous word with backspace. A word ends at a space, a punctuation key
+//! or a click, and the engine never touches it again.
 
 // Conditions are kept in OpenKey's form, so they can be compared with the original line by line.
 #![allow(
@@ -18,9 +19,8 @@
 
 use std::cell::Cell;
 
-use crate::codes::{get_character_code, CodeTable};
+use crate::codes::get_character_code;
 use crate::keys::*;
-use crate::macros::Macros;
 use crate::tables::*;
 
 /// The typing method ("kiểu gõ").
@@ -29,68 +29,28 @@ pub enum InputType {
     #[default]
     Telex = 0,
     Vni = 1,
-    /// Telex without `[`, `]` and standalone `w`.
-    SimpleTelex1 = 2,
-    /// Telex without `[` and `]`.
-    SimpleTelex2 = 3,
 }
 
 impl InputType {
-    pub const ALL: [InputType; 4] = [
-        InputType::Telex,
-        InputType::Vni,
-        InputType::SimpleTelex1,
-        InputType::SimpleTelex2,
-    ];
+    pub const ALL: [InputType; 2] = [InputType::Telex, InputType::Vni];
 }
 
-/// Engine settings, named after OpenKey's `v…` globals.
+/// Engine settings.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Config {
     pub input_type: InputType,
-    pub code_table: CodeTable,
-    /// `vFreeMark`: don't move tone marks to their correct vowel.
-    pub free_mark: bool,
-    /// `vCheckSpelling`: stop transforming a word once it can't be Vietnamese.
+    /// Stop transforming a word once it can't be Vietnamese.
     pub check_spelling: bool,
-    /// `vUseModernOrthography`: `hoà`, `thuý` instead of `hòa`, `thúy`.
+    /// `hoà`, `thuý` instead of `hòa`, `thúy`.
     pub modern_orthography: bool,
-    /// `vQuickTelex`: `cc` → `ch`, `gg` → `gi`, `kk` → `kh`, `nn` → `ng`, `qq` → `qu`, `pp` → `ph`,
-    /// `tt` → `th`, `uu` → `ươ`.
-    pub quick_telex: bool,
-    /// `vRestoreIfWrongSpelling`: put the typed keys back when a word ends misspelled.
-    pub restore_if_wrong_spelling: bool,
-    /// `vUseMacro`.
-    pub use_macro: bool,
-    /// `vAutoCapsMacro`: `Btw` → `By the way`, `BTW` → `BY THE WAY`.
-    pub auto_caps_macro: bool,
-    /// `vUpperCaseFirstChar`: capitalize the first letter of a sentence.
-    pub upper_case_first_char: bool,
-    /// `vAllowConsonantZFWJ`.
-    pub allow_consonant_zfwj: bool,
-    /// `vQuickStartConsonant`: `f` → `ph`, `j` → `gi`, `w` → `qu` at the start of a word.
-    pub quick_start_consonant: bool,
-    /// `vQuickEndConsonant`: `g` → `ng`, `h` → `nh`, `k` → `ch` at the end of a word.
-    pub quick_end_consonant: bool,
 }
 
 impl Default for Config {
-    /// OpenKey's defaults.
     fn default() -> Self {
         Self {
             input_type: InputType::Telex,
-            code_table: CodeTable::Unicode,
-            free_mark: false,
             check_spelling: true,
             modern_orthography: true,
-            quick_telex: false,
-            restore_if_wrong_spelling: true,
-            use_macro: true,
-            auto_caps_macro: false,
-            upper_case_first_char: false,
-            allow_consonant_zfwj: false,
-            quick_start_consonant: false,
-            quick_end_consonant: false,
         }
     }
 }
@@ -101,13 +61,9 @@ pub mod code {
     pub const DO_NOTHING: u8 = 0;
     /// Swallow the key, send `backspace_count` backspaces, then `char_data`.
     pub const WILL_PROCESS: u8 = 1;
-    pub const BREAK_WORD: u8 = 2;
-    /// Like [`WILL_PROCESS`], then also send the key itself.
+    /// Like [`WILL_PROCESS`], then also send the key itself: a doubled key undid its own
+    /// transformation (`ass` → `as`).
     pub const RESTORE: u8 = 3;
-    /// Swallow the key, send `backspace_count` backspaces, `macro_data`, then the key itself.
-    pub const REPLACE_MACRO: u8 = 4;
-    /// Like [`RESTORE`], then start a new word.
-    pub const RESTORE_AND_START_NEW_SESSION: u8 = 5;
 }
 
 /// The engine's answer to an event (OpenKey's `vKeyHookState`).
@@ -120,12 +76,8 @@ pub struct HookState {
     /// 1: word break, 2: delete key, 3: normal key, 4: should not send an empty character.
     pub ext_code: u8,
     /// Characters to send, **last first**: `char_data[new_char_count - 1]` is sent first.
-    /// Entries are keys (with [`CAPS_MASK`]) or, with [`CHAR_CODE_MASK`], code-table characters.
+    /// Entries are keys (with [`CAPS_MASK`]) or, with [`CHAR_CODE_MASK`], Unicode characters.
     pub char_data: [u32; MAX_BUFF],
-    /// The keys of the current macro candidate.
-    pub macro_key: Vec<u32>,
-    /// The expansion to send for [`code::REPLACE_MACRO`].
-    pub macro_data: Vec<u32>,
 }
 
 impl Default for HookState {
@@ -136,25 +88,12 @@ impl Default for HookState {
             new_char_count: 0,
             ext_code: 0,
             char_data: [0; MAX_BUFF],
-            macro_key: Vec::new(),
-            macro_data: Vec::new(),
         }
     }
 }
 
-/// Internal counters, exposed so tests can compare them with the C++ engine.
-#[derive(Clone, Debug, PartialEq, Eq)]
-pub struct Internals {
-    pub index: u8,
-    pub state_index: u8,
-    pub temp_disable_key: bool,
-    pub space_count: i32,
-    pub typing_states: usize,
-    pub special_chars: usize,
-    pub check_spelling: bool,
-}
-
-const BREAK_CODE: [u32; 18] = [
+/// Keys that end the word.
+const BREAK_CODE: [u32; 20] = [
     KEY_ESC,
     KEY_TAB,
     KEY_ENTER,
@@ -173,58 +112,17 @@ const BREAK_CODE: [u32; 18] = [
     KEY_EQUALS,
     KEY_BACKQUOTE,
     KEY_TAB,
-];
-
-/// Punctuation keys typed as part of the line ("special characters").
-const CHAR_KEY_CODE: [u32; 21] = [
-    KEY_BACKQUOTE,
-    KEY_1,
-    KEY_2,
-    KEY_3,
-    KEY_4,
-    KEY_5,
-    KEY_6,
-    KEY_7,
-    KEY_8,
-    KEY_9,
-    KEY_0,
-    KEY_MINUS,
-    KEY_EQUALS,
     KEY_LEFT_BRACKET,
     KEY_RIGHT_BRACKET,
-    KEY_BACK_SLASH,
-    KEY_SEMICOLON,
-    KEY_QUOTE,
-    KEY_COMMA,
-    KEY_DOT,
-    KEY_SLASH,
 ];
 
-const MACRO_BREAK_CODE: [u32; 9] = [
-    KEY_RETURN,
-    KEY_COMMA,
-    KEY_DOT,
-    KEY_SLASH,
-    KEY_SEMICOLON,
-    KEY_QUOTE,
-    KEY_BACK_SLASH,
-    KEY_MINUS,
-    KEY_EQUALS,
-];
-
-/// Keys for: sắc, huyền, hỏi, ngã, nặng, â, ô, ê, w, đ, remove mark.
-const PROCESSING_CHAR: [[u32; 11]; 4] = [
+/// Keys for: sắc, huyền, hỏi, ngã, nặng, â, ô, ê, w, đ, remove mark; Telex, then VNI.
+const PROCESSING_CHAR: [[u32; 11]; 2] = [
     [
         KEY_S, KEY_F, KEY_R, KEY_X, KEY_J, KEY_A, KEY_O, KEY_E, KEY_W, KEY_D, KEY_Z,
     ],
     [
         KEY_1, KEY_2, KEY_3, KEY_4, KEY_5, KEY_6, KEY_6, KEY_7, KEY_8, KEY_9, KEY_0,
-    ],
-    [
-        KEY_S, KEY_F, KEY_R, KEY_X, KEY_J, KEY_A, KEY_O, KEY_E, KEY_W, KEY_D, KEY_Z,
-    ],
-    [
-        KEY_S, KEY_F, KEY_R, KEY_X, KEY_J, KEY_A, KEY_O, KEY_E, KEY_W, KEY_D, KEY_Z,
     ],
 ];
 
@@ -236,20 +134,18 @@ const OUT_OF_RANGE: u32 = 0xFFFF;
 #[derive(Clone, Debug)]
 pub struct Engine {
     config: Config,
-    macros: Macros,
-    /// `vCheckSpelling` as it currently is: the user can turn it off temporarily.
-    check_spelling: bool,
     hook: HookState,
 
     typing_word: [u32; MAX_BUFF],
     index: u8,
+    /// The keys pushed out of `typing_word` by a word longer than the buffer.
     long_word_helper: Vec<u32>,
-    typing_states: Vec<Vec<u32>>,
-    typing_states_data: Vec<u32>,
-    key_states: [u32; MAX_BUFF],
-    state_index: u8,
 
+    /// The word can't be Vietnamese, or a doubled key undid a transformation: the rest of the
+    /// word is typed as it is.
     temp_disable_key: bool,
+    /// A space ended the word; the next key starts a new one.
+    word_ended: bool,
     is_corect: bool,
     is_changed: bool,
     vowel_count: u8,
@@ -267,30 +163,11 @@ pub struct Engine {
     key_for_aeo: u16,
     is_checked_grammar: bool,
     is_caps: bool,
-    space_count: i32,
-    has_handled_macro: bool,
-    upper_case_status: u8,
-    is_char_key_code: bool,
-    special_char: Vec<u32>,
-    use_spell_checking_before: bool,
-    has_handle_quick_consonant: bool,
-    will_temp_off_engine: bool,
     spelling_ok: bool,
     spelling_flag: bool,
     spelling_vowel_ok: bool,
     spelling_end_index: u8,
     out_of_range_reads: Cell<u32>,
-
-    /// Fix: every key typed for the current word, including those a double key undid
-    /// (OpenKey's `KeyStates` drops them).
-    raw_keys: Vec<u32>,
-    /// Fix: `raw_keys` holds the whole word: it was typed from its first key, without
-    /// backspace or coming back to it from the history.
-    raw_complete: bool,
-    /// Fix: a key undid a transformation by accident in this word: it was typed earlier in
-    /// the word, not right before ("tests"). Doubling a key ("ss") is Telex's way to undo,
-    /// so it is deliberate: "tesst" types "test", not "tesst".
-    accidental_undo: bool,
 }
 
 impl Default for Engine {
@@ -300,21 +177,15 @@ impl Default for Engine {
 }
 
 impl Engine {
-    /// A fresh engine (OpenKey's state at startup, after `vKeyInit`).
     pub fn new(config: Config) -> Self {
-        let mut engine = Self {
-            macros: Macros::new(config.code_table),
-            check_spelling: config.check_spelling,
+        Self {
             config,
             hook: HookState::default(),
             typing_word: [0; MAX_BUFF],
             index: 0,
             long_word_helper: Vec::new(),
-            typing_states: Vec::new(),
-            typing_states_data: Vec::new(),
-            key_states: [0; MAX_BUFF],
-            state_index: 0,
             temp_disable_key: false,
+            word_ended: false,
             is_corect: false,
             is_changed: false,
             vowel_count: 0,
@@ -332,45 +203,21 @@ impl Engine {
             key_for_aeo: 0,
             is_checked_grammar: false,
             is_caps: false,
-            space_count: 0,
-            has_handled_macro: false,
-            upper_case_status: 0,
-            is_char_key_code: false,
-            special_char: Vec::new(),
-            use_spell_checking_before: false,
-            has_handle_quick_consonant: false,
-            will_temp_off_engine: false,
             spelling_ok: false,
             spelling_flag: false,
             spelling_vowel_ok: false,
             spelling_end_index: 0,
             out_of_range_reads: Cell::new(0),
-            raw_keys: Vec::new(),
-            raw_complete: false,
-            accidental_undo: false,
-        };
-        engine.init();
-        engine
+        }
     }
 
     pub fn config(&self) -> &Config {
         &self.config
     }
 
-    /// Change the settings (OpenKey sets its globals, then calls `vSetCheckSpelling`).
+    /// Change the settings.
     pub fn set_config(&mut self, config: Config) {
-        self.macros.set_code_table(config.code_table);
-        self.check_spelling = config.check_spelling;
         self.config = config;
-        self.use_spell_checking_before = self.check_spelling;
-    }
-
-    pub fn macros(&self) -> &Macros {
-        &self.macros
-    }
-
-    pub fn macros_mut(&mut self) -> &mut Macros {
-        &mut self.macros
     }
 
     /// The answer to the last event.
@@ -379,69 +226,31 @@ impl Engine {
     }
 
     /// How many times the engine read outside its word buffer. OpenKey has undefined behaviour
-    /// at those points, so its answers can differ from this engine's afterwards.
+    /// at those points; the tests check that it never happens.
     pub fn out_of_range_reads(&self) -> u32 {
         self.out_of_range_reads.get()
     }
 
-    pub fn internals(&self) -> Internals {
-        Internals {
-            index: self.index,
-            state_index: self.state_index,
-            temp_disable_key: self.temp_disable_key,
-            space_count: self.space_count,
-            typing_states: self.typing_states.len(),
-            special_chars: self.special_char.len(),
-            check_spelling: self.check_spelling,
-        }
-    }
-
-    /// A key was pressed (`vKeyHandleEvent(Keyboard, KeyDown, …)`). `caps_status`: 0 none,
-    /// 1 shift, 2 caps lock. `other_control_key`: command, control, option… is held.
+    /// A key was pressed. `caps_status`: 0 none, 1 shift, 2 caps lock. `other_control_key`:
+    /// command, control, option… is held.
     pub fn key_down(&mut self, key: u32, caps_status: u8, other_control_key: bool) -> &HookState {
         self.handle_event(false, key & CHAR_MASK, caps_status, other_control_key);
         &self.hook
     }
 
-    /// The mouse was clicked (`vKeyHandleEvent(Mouse, MouseDown, 0)`).
+    /// The mouse was clicked: the cursor may have moved, so the next key starts a new word.
     pub fn mouse_down(&mut self) -> &HookState {
         self.handle_event(true, 0, 0, false);
         &self.hook
     }
 
-    /// A key was pressed in English mode, when macros work there too (`vEnglishMode`).
-    pub fn english_mode_key_down(
-        &mut self,
-        key: u32,
-        is_caps: bool,
-        other_control_key: bool,
-    ) -> &HookState {
-        self.english_mode(false, key & CHAR_MASK, is_caps, other_control_key);
-        &self.hook
-    }
-
-    /// Toggle spell checking until the word ends (`vTempOffSpellChecking`, on Control).
-    pub fn temp_off_spell_checking(&mut self) {
-        if self.use_spell_checking_before {
-            self.check_spelling = !self.check_spelling;
-        }
-    }
-
-    /// Stop transforming until the word ends (`vTempOffEngine`, on Command/Alt).
-    pub fn temp_off_engine(&mut self, off: bool) {
-        self.will_temp_off_engine = off;
-    }
-
-    /// Start a new word without touching the word history (`startNewSession`).
+    /// Start a new word (`startNewSession`).
     pub fn start_new_session(&mut self) {
-        self.clear_raw_word();
         self.set_index(0);
         self.hook.backspace_count = 0;
         self.hook.new_char_count = 0;
         self.temp_disable_key = false;
-        self.state_index = 0;
-        self.has_handled_macro = false;
-        self.has_handle_quick_consonant = false;
+        self.word_ended = false;
         self.long_word_helper.clear();
     }
 
@@ -467,9 +276,6 @@ impl Engine {
     }
     fn set_bpc(&mut self, v: i32) {
         self.hook.backspace_count = v as u8;
-    }
-    fn ncc(&self) -> i32 {
-        i32::from(self.hook.new_char_count)
     }
     fn set_ncc(&mut self, v: i32) {
         self.hook.new_char_count = v as u8;
@@ -520,7 +326,7 @@ impl Engine {
     }
     /// `GET(data)`.
     fn get(&self, data: u32) -> u32 {
-        get_character_code(data, self.config.code_table)
+        get_character_code(data)
     }
 
     fn input_type(&self) -> usize {
@@ -576,64 +382,19 @@ impl Engine {
     fn is_special_key(&self, key: u32) -> bool {
         match self.config.input_type {
             InputType::Telex => [
-                KEY_W,
-                KEY_E,
-                KEY_R,
-                KEY_O,
-                KEY_LEFT_BRACKET,
-                KEY_RIGHT_BRACKET,
-                KEY_A,
-                KEY_S,
-                KEY_D,
-                KEY_F,
-                KEY_J,
-                KEY_Z,
-                KEY_X,
-            ]
-            .contains(&key),
-            InputType::Vni => is_number_key(key),
-            InputType::SimpleTelex1 | InputType::SimpleTelex2 => [
                 KEY_W, KEY_E, KEY_R, KEY_O, KEY_A, KEY_S, KEY_D, KEY_F, KEY_J, KEY_Z, KEY_X,
             ]
             .contains(&key),
+            InputType::Vni => is_number_key(key),
         }
-    }
-    fn is_quick_telex_key(&self, key: u32) -> bool {
-        self.idx() > 0
-            && [KEY_C, KEY_G, KEY_K, KEY_N, KEY_Q, KEY_P, KEY_T].contains(&key)
-            && self.tw(self.idx() - 1) & 0xFFFF == key
     }
 
     // ---- Engine.cpp ----------------------------------------------------------------------
 
-    /// `vKeyInit`.
-    fn init(&mut self) {
-        self.index = 0;
-        self.state_index = 0;
-        self.use_spell_checking_before = self.check_spelling;
-        self.typing_states_data.clear();
-        self.typing_states.clear();
-        self.long_word_helper.clear();
-    }
-
-    fn is_word_break(&mut self, mouse: bool, data: u32) -> bool {
-        if mouse {
-            return true;
-        }
+    fn is_word_break(&mut self, data: u32) -> bool {
         self.i = 0;
         while (self.i as usize) < BREAK_CODE.len() {
             if BREAK_CODE[self.i as usize] == data {
-                return true;
-            }
-            self.i += 1;
-        }
-        false
-    }
-
-    fn is_macro_break_code(&mut self, data: u32) -> bool {
-        self.i = 0;
-        while (self.i as usize) < MACRO_BREAK_CODE.len() {
-            if MACRO_BREAK_CODE[self.i as usize] == data {
                 return true;
             }
             self.i += 1;
@@ -648,14 +409,11 @@ impl Engine {
         self.set_tw(index, key_code | if is_caps { CAPS_MASK } else { 0 });
     }
 
-    fn check_spelling(&mut self, force_check_vowel: bool) {
+    /// Can the word still be Vietnamese? If not, the rest of it is typed as it is.
+    fn check_spelling(&mut self) {
         self.spelling_ok = false;
         self.spelling_vowel_ok = true;
         self.spelling_end_index = self.index;
-
-        if self.idx() > 0 && self.chr(self.idx() - 1) == KEY_RIGHT_BRACKET {
-            self.spelling_end_index = (self.idx() - 1) as u8;
-        }
         let end = i32::from(self.spelling_end_index);
 
         if end > 0 {
@@ -671,21 +429,7 @@ impl Engine {
                     }
                     self.j = 0;
                     while (self.j as usize) < entry.len() {
-                        let c = entry[self.j as usize];
-                        let quick = if self.config.quick_start_consonant {
-                            END_CONSONANT_MASK
-                        } else {
-                            0
-                        };
-                        let allow = if self.config.allow_consonant_zfwj {
-                            CONSONANT_ALLOW_MASK
-                        } else {
-                            0
-                        };
-                        if end > self.j
-                            && (c & !quick) != self.chr(self.j)
-                            && (c & !allow) != self.chr(self.j)
-                        {
+                        if end > self.j && entry[self.j as usize] != self.chr(self.j) {
                             self.spelling_flag = true;
                             break;
                         }
@@ -736,38 +480,7 @@ impl Engine {
             }
             if self.k > self.j {
                 self.spelling_vowel_ok = false;
-                if self.k - self.j > 1 && force_check_vowel {
-                    let vowel_set = vowel_combine(self.chr(self.j));
-                    self.l = 0;
-                    while (self.l as usize) < vowel_set.len() {
-                        let entry = vowel_set[self.l as usize];
-                        self.spelling_flag = false;
-                        self.ii = 1;
-                        while (self.ii as usize) < entry.len() {
-                            let at = self.j + self.ii - 1;
-                            if at < end
-                                && entry[self.ii as usize]
-                                    != (self.chr(at)
-                                        | (self.tw(at) & TONEW_MASK)
-                                        | (self.tw(at) & TONE_MASK))
-                            {
-                                self.spelling_flag = true;
-                                break;
-                            }
-                            self.ii += 1;
-                        }
-                        let at = self.j + self.ii - 1;
-                        if self.spelling_flag
-                            || (self.k < end && entry[0] == 0)
-                            || (at < end && !is_consonant(self.chr(at)))
-                        {
-                            self.l += 1;
-                            continue;
-                        }
-                        self.spelling_vowel_ok = true;
-                        break;
-                    }
-                } else if !is_consonant(self.chr(self.j)) {
+                if !is_consonant(self.chr(self.j)) {
                     self.spelling_vowel_ok = true;
                 }
 
@@ -778,13 +491,8 @@ impl Engine {
                     self.spelling_flag = false;
                     self.j = 0;
                     while (self.j as usize) < entry.len() {
-                        let quick = if self.config.quick_end_consonant {
-                            END_CONSONANT_MASK
-                        } else {
-                            0
-                        };
                         if end > self.k + self.j
-                            && (entry[self.j as usize] & !quick) != self.chr(self.k + self.j)
+                            && entry[self.j as usize] != self.chr(self.k + self.j)
                         {
                             self.spelling_flag = true;
                             break;
@@ -911,115 +619,13 @@ impl Engine {
             self.set_key_data(at, key_code, is_caps);
         }
 
-        if self.check_spelling && check_spelling {
-            self.check_spelling(false);
+        if self.config.check_spelling && check_spelling {
+            self.check_spelling();
         }
 
         // allow d after a consonant
         if key_code == KEY_D && self.idx() - 2 >= 0 && is_consonant(self.chr(self.idx() - 2)) {
             self.temp_disable_key = false;
-        }
-    }
-
-    fn insert_state(&mut self, key_code: u32, is_caps: bool) {
-        let value = key_code | if is_caps { CAPS_MASK } else { 0 };
-        if usize::from(self.state_index) >= MAX_BUFF {
-            self.iii = 0;
-            while self.iii < MAX_BUFF as i32 - 1 {
-                self.key_states[self.iii as usize] = self.key_states[self.iii as usize + 1];
-                self.iii += 1;
-            }
-            self.key_states[usize::from(self.state_index) - 1] = value;
-        } else {
-            self.key_states[usize::from(self.state_index)] = value;
-            self.state_index += 1;
-        }
-    }
-
-    /// Save the current word to the history, so backspace can come back to it.
-    fn save_word(&mut self) {
-        if self.hook.code != code::REPLACE_MACRO {
-            if self.index > 0 {
-                if !self.long_word_helper.is_empty() {
-                    self.typing_states_data.clear();
-                    self.i = 0;
-                    while (self.i as usize) < self.long_word_helper.len() {
-                        if self.i != 0 && (self.i as usize).is_multiple_of(MAX_BUFF) {
-                            self.typing_states.push(self.typing_states_data.clone());
-                            self.typing_states_data.clear();
-                        }
-                        self.typing_states_data
-                            .push(self.long_word_helper[self.i as usize]);
-                        self.i += 1;
-                    }
-                    self.typing_states.push(self.typing_states_data.clone());
-                    self.long_word_helper.clear();
-                }
-                self.typing_states_data.clear();
-                self.i = 0;
-                while self.i < self.idx() {
-                    self.typing_states_data.push(self.tw(self.i));
-                    self.i += 1;
-                }
-                self.typing_states.push(self.typing_states_data.clone());
-            }
-        } else {
-            self.typing_states_data.clear();
-            self.i = 0;
-            while (self.i as usize) < self.hook.macro_data.len() {
-                if self.i != 0 && (self.i as usize).is_multiple_of(MAX_BUFF) {
-                    self.typing_states.push(self.typing_states_data.clone());
-                    self.typing_states_data.clear();
-                }
-                self.typing_states_data
-                    .push(self.hook.macro_data[self.i as usize]);
-                self.i += 1;
-            }
-            self.typing_states.push(self.typing_states_data.clone());
-        }
-    }
-
-    fn save_word_repeat(&mut self, key_code: u32, count: i32) {
-        self.typing_states_data.clear();
-        self.i = 0;
-        while self.i < count {
-            self.typing_states_data.push(key_code);
-            self.i += 1;
-        }
-        self.typing_states.push(self.typing_states_data.clone());
-    }
-
-    fn save_special_char(&mut self) {
-        self.typing_states_data = self.special_char.clone();
-        self.i = self.special_char.len() as i32;
-        self.typing_states.push(self.typing_states_data.clone());
-        self.special_char.clear();
-    }
-
-    fn restore_last_typing_state(&mut self) {
-        self.clear_raw_word();
-        let Some(data) = self.typing_states.pop() else {
-            return;
-        };
-        self.typing_states_data = data;
-        let Some(&first) = self.typing_states_data.first() else {
-            return;
-        };
-        if first == KEY_SPACE {
-            self.space_count = self.typing_states_data.len() as i32;
-            self.index = 0;
-        } else if CHAR_KEY_CODE.contains(&(first & 0xFFFF)) {
-            self.index = 0;
-            self.special_char = self.typing_states_data.clone();
-            self.check_spelling(false);
-        } else {
-            self.i = 0;
-            while (self.i as usize) < self.typing_states_data.len() {
-                let v = self.typing_states_data[self.i as usize];
-                self.set_tw(self.i, v);
-                self.i += 1;
-            }
-            self.index = self.typing_states_data.len() as u8;
         }
     }
 
@@ -1035,13 +641,8 @@ impl Engine {
         let entry = charset[at as usize];
         self.k = self.idx() - 1;
         self.j = entry.len() as i32 - 1;
-        let quick = if self.config.quick_end_consonant {
-            END_CONSONANT_MASK
-        } else {
-            0
-        };
         while self.j >= 0 {
-            if (entry[self.j as usize] & !quick) != self.chr(self.k) {
+            if entry[self.j as usize] != self.chr(self.k) {
                 self.is_corect = false;
                 return;
             }
@@ -1559,7 +1160,10 @@ impl Engine {
         self.set_data(0, v);
     }
 
-    fn check_for_standalone_char(&mut self, data: u32, is_caps: bool, key_will_reverse: u32) {
+    /// `w` that changes no vowel: `ư` at the start of a word or after a consonant that takes
+    /// it, and back to `w` when typed again.
+    fn check_for_standalone_char(&mut self, data: u32, is_caps: bool) {
+        let key_will_reverse = KEY_U;
         let last = self.idx() - 1;
         // OpenKey reads `TypingWord[-1]` here when the word is empty.
         if self.idx() > 0 && self.chr(last) == key_will_reverse && self.tw(last) & TONEW_MASK != 0 {
@@ -1569,13 +1173,6 @@ impl Engine {
             self.set_tw(last, data | if is_caps { CAPS_MASK } else { 0 });
             let v = self.get(self.tw(last));
             self.set_data(0, v);
-            return;
-        }
-
-        // standalone w → ư
-        if self.idx() > 0 && self.chr(last) == KEY_U && key_will_reverse == KEY_O {
-            self.insert_key(key_will_reverse, is_caps, true);
-            self.reverse_last_standalone_char(key_will_reverse, is_caps);
             return;
         }
 
@@ -1613,23 +1210,6 @@ impl Engine {
         self.insert_key(data, is_caps, true);
     }
 
-    fn upper_case_first_character(&mut self) {
-        if self.typing_word[0] & CAPS_MASK == 0 {
-            self.hook.code = code::WILL_PROCESS;
-            self.set_bpc(0);
-            self.set_ncc(1);
-            self.typing_word[0] |= CAPS_MASK;
-            let v = self.get(self.typing_word[0]);
-            self.set_data(0, v);
-            self.upper_case_status = 0;
-            if self.config.use_macro {
-                if let Some(first) = self.hook.macro_key.first_mut() {
-                    *first |= CAPS_MASK;
-                }
-            }
-        }
-    }
-
     fn handle_main_key(&mut self, data: u32, is_caps: bool) {
         // z: remove the mark
         if self.is_key_z(data) {
@@ -1637,15 +1217,6 @@ impl Engine {
             if !self.is_changed {
                 self.insert_key(data, is_caps, true);
             }
-            return;
-        }
-
-        if data == KEY_LEFT_BRACKET {
-            self.check_for_standalone_char(data, is_caps, KEY_O);
-            return;
-        }
-        if data == KEY_RIGHT_BRACKET {
-            self.check_for_standalone_char(data, is_caps, KEY_U);
             return;
         }
 
@@ -1787,6 +1358,10 @@ impl Engine {
                             && (vei - 1 < 0 || self.chr(vei - 1) != KEY_U))
                             || (data == KEY_8 && (self.chr(vei) == KEY_O || self.chr(vei) == KEY_U))
                         {
+                            // Fix: OpenKey lets the digit through to the screen without
+                            // keeping it in the word, so the next mark or backspace lands
+                            // one character off ("a73" → "aả").
+                            self.is_changed = false;
                             break;
                         }
                     }
@@ -1798,366 +1373,74 @@ impl Engine {
         }
 
         if !self.is_changed {
-            if data == KEY_W && self.config.input_type != InputType::SimpleTelex1 {
-                self.check_for_standalone_char(data, is_caps, KEY_U);
+            if data == KEY_W {
+                self.check_for_standalone_char(data, is_caps);
             } else {
                 self.insert_key(data, is_caps, true);
             }
         }
     }
 
-    fn handle_quick_telex(&mut self, data: u32, is_caps: bool) {
-        let [first, second] = quick_telex(data);
-        let caps = if is_caps { CAPS_MASK } else { 0 };
-        self.hook.code = code::WILL_PROCESS;
-        self.set_bpc(1);
-        self.set_ncc(2);
-        self.set_data(1, first | caps);
-        self.set_data(0, second | caps);
-        self.insert_key(second, is_caps, false);
-    }
-
-    fn check_restore_if_wrong_spelling(&mut self, handle_code: u8) -> bool {
-        self.ii = 0;
-        while self.ii < self.idx() {
-            let w = self.tw(self.ii);
-            if !is_consonant(self.chr(self.ii))
-                && (w & MARK_MASK != 0 || w & TONE_MASK != 0 || w & TONEW_MASK != 0)
-            {
-                self.hook.code = handle_code;
-                self.set_bpc(self.idx());
-                self.set_ncc(i32::from(self.state_index));
-                self.i = 0;
-                while self.i < i32::from(self.state_index) {
-                    let v = self.key_states[self.i as usize];
-                    self.set_tw(self.i, v);
-                    self.set_data(i32::from(self.state_index) - 1 - self.i, v);
-                    self.i += 1;
-                }
-                self.index = self.state_index;
-                return true;
-            }
-            self.ii += 1;
-        }
-        false
-    }
-
-    fn check_quick_consonant(&mut self) -> bool {
-        if self.idx() <= 1 {
-            return false;
-        }
-        self.l = 0;
-        if self.idx() > 0 {
-            if self.config.quick_start_consonant {
-                if let Some([first, second]) = quick_start_consonant(self.chr(0)) {
-                    self.hook.code = code::RESTORE;
-                    self.set_bpc(self.idx());
-                    self.set_ncc(self.idx() + 1);
-                    if self.idx() < MAX_BUFF as i32 - 1 {
-                        self.set_index(self.idx() + 1);
-                    }
-                    self.i = self.idx() - 1;
-                    while self.i >= 2 {
-                        let v = self.tw(self.i - 1);
-                        self.set_tw(self.i, v);
-                        self.i -= 1;
-                    }
-                    let caps0 = self.tw(0) & CAPS_MASK != 0;
-                    let caps2 = self.tw(2) & CAPS_MASK != 0;
-                    self.set_tw(1, second | if caps0 && caps2 { CAPS_MASK } else { 0 });
-                    self.set_tw(0, first | if caps0 { CAPS_MASK } else { 0 });
-                    self.l = 1;
-                }
-            }
-            let last = self.idx() - 1;
-            if self.config.quick_end_consonant && last - 1 >= 0 && !is_consonant(self.chr(last - 1))
-            {
-                if let Some([first, second]) = quick_end_consonant(self.chr(last)) {
-                    self.hook.code = code::RESTORE;
-                    if self.l == 1 {
-                        self.set_ncc(self.ncc() + 1);
-                    } else {
-                        self.set_bpc(1);
-                        self.set_ncc(2);
-                    }
-                    if self.idx() < MAX_BUFF as i32 - 1 {
-                        self.set_index(self.idx() + 1);
-                    }
-                    let idx = self.idx();
-                    let caps = if self.tw(idx - 2) & CAPS_MASK != 0 {
-                        CAPS_MASK
-                    } else {
-                        0
-                    };
-                    self.set_tw(idx - 1, second | caps);
-                    self.set_tw(idx - 2, first | caps);
-                    self.l = 1;
-                }
-            }
-            if self.l == 1 {
-                self.has_handle_quick_consonant = true;
-                self.i = self.idx() - 1;
-                while self.i >= 0 {
-                    let v = self.get(self.tw(self.i));
-                    self.set_data(self.idx() - 1 - self.i, v);
-                    self.i -= 1;
-                }
-                return true;
-            }
-        }
-        false
-    }
-
-    fn find_macro_into_hook(&mut self) -> bool {
-        let mut key = std::mem::take(&mut self.hook.macro_key);
-        let found = self.macros.find(&mut key, self.config.auto_caps_macro);
-        self.hook.macro_key = key;
-        match found {
-            Some(data) => {
-                self.hook.macro_data = data;
-                true
-            }
-            None => false,
-        }
-    }
-
-    fn english_mode(&mut self, mouse: bool, data: u32, is_caps: bool, other_control_key: bool) {
-        self.hook.code = code::DO_NOTHING;
-        if mouse || (other_control_key && !is_caps) {
-            self.hook.macro_key.clear();
-            self.will_temp_off_engine = false;
-        } else if data == KEY_SPACE {
-            if !self.has_handled_macro && self.find_macro_into_hook() {
-                self.hook.code = code::REPLACE_MACRO;
-                self.set_bpc(self.hook.macro_key.len() as i32);
-            }
-            self.hook.macro_key.clear();
-            self.will_temp_off_engine = false;
-        } else if data == KEY_DELETE {
-            if self.hook.macro_key.pop().is_none() {
-                self.will_temp_off_engine = false;
-            }
-        } else if self.is_word_break(false, data) && !CHAR_KEY_CODE.contains(&data) {
-            self.hook.macro_key.clear();
-            self.will_temp_off_engine = false;
-        } else if !self.will_temp_off_engine {
-            self.hook
-                .macro_key
-                .push(data | if is_caps { CAPS_MASK } else { 0 });
-        }
-    }
-
     /// `vKeyHandleEvent`.
     fn handle_event(&mut self, mouse: bool, data: u32, caps_status: u8, other_control_key: bool) {
         if mouse {
-            // Fix: OpenKey ends the word and may answer with a restore, which the app cannot
-            // apply (the cursor moved) and ignores; the engine then keeps the old word and
-            // attaches the next key to it.
-            self.mouse_new_word();
+            self.is_caps = false;
+            self.hook.code = code::DO_NOTHING;
+            self.hook.ext_code = 1;
+            self.start_new_session();
             return;
         }
         self.is_caps = caps_status == 1 || caps_status == 2;
-        let caps = |s: &Self| if s.is_caps { CAPS_MASK } else { 0 };
         if (is_number_key(data) && caps_status == 1)
             || other_control_key
-            || self.is_word_break(mouse, data)
+            || self.is_word_break(data)
             || (self.index == 0 && is_number_key(data))
         {
+            // a symbol, a shortcut or a key that moves the cursor: the word is over
             self.hook.code = code::DO_NOTHING;
-            self.set_bpc(0);
-            self.set_ncc(0);
             self.hook.ext_code = 1;
-
-            if self.config.use_macro
-                && self.is_macro_break_code(data)
-                && !self.has_handled_macro
-                && self.find_macro_into_hook()
-            {
-                self.hook.code = code::REPLACE_MACRO;
-                self.set_bpc(self.hook.macro_key.len() as i32);
-                self.has_handled_macro = true;
-            } else if (self.config.quick_start_consonant || self.config.quick_end_consonant)
-                && !self.temp_disable_key
-                && self.is_macro_break_code(data)
-            {
-                self.check_quick_consonant();
-            } else if self.config.restore_if_wrong_spelling && self.is_word_break(mouse, data) {
-                if !self.temp_disable_key && self.check_spelling {
-                    self.check_spelling(true);
-                }
-                if self.temp_disable_key
-                    && !self.check_restore_if_wrong_spelling(code::RESTORE_AND_START_NEW_SESSION)
-                    && !self.restore_raw_word(code::RESTORE_AND_START_NEW_SESSION)
-                {
-                    self.hook.code = code::DO_NOTHING;
-                }
-            }
-
-            self.is_char_key_code = !mouse && CHAR_KEY_CODE.contains(&data);
-            if !self.is_char_key_code {
-                self.special_char.clear();
-                self.typing_states.clear();
-            } else {
-                if self.space_count > 0 {
-                    self.save_word_repeat(KEY_SPACE, self.space_count);
-                    self.space_count = 0;
-                } else {
-                    self.save_word();
-                }
-                self.special_char.push(data | caps(self));
-                self.hook.ext_code = 3;
-            }
-
-            if self.hook.code == code::DO_NOTHING {
-                self.start_new_session();
-                self.check_spelling = self.use_spell_checking_before;
-                self.will_temp_off_engine = false;
-            } else if self.hook.code == code::REPLACE_MACRO || self.has_handle_quick_consonant {
-                self.index = 0;
-            }
-
-            if self.config.use_macro {
-                if self.is_char_key_code {
-                    self.hook.macro_key.push(data | caps(self));
-                } else {
-                    self.hook.macro_key.clear();
-                }
-            }
-
-            if self.config.upper_case_first_char {
-                self.upper_case_status = if data == KEY_DOT {
-                    1
-                } else if data == KEY_ENTER || data == KEY_RETURN {
-                    2
-                } else {
-                    0
-                };
-            }
+            self.start_new_session();
         } else if data == KEY_SPACE {
-            if !self.temp_disable_key && self.check_spelling {
-                self.check_spelling(true);
-            }
-            if self.config.use_macro && !self.has_handled_macro && self.find_macro_into_hook() {
-                self.hook.code = code::REPLACE_MACRO;
-                self.set_bpc(self.hook.macro_key.len() as i32);
-                self.space_count += 1;
-                self.has_handled_macro = true;
-            } else if (self.config.quick_start_consonant || self.config.quick_end_consonant)
-                && !self.temp_disable_key
-                && self.check_quick_consonant()
-            {
-                self.space_count += 1;
-            } else if self.config.restore_if_wrong_spelling
-                && self.temp_disable_key
-                && !self.has_handled_macro
-            {
-                if !self.check_restore_if_wrong_spelling(code::RESTORE)
-                    && !self.restore_raw_word(code::RESTORE)
-                {
-                    self.hook.code = code::DO_NOTHING;
-                }
-                self.space_count += 1;
-            } else {
-                self.hook.code = code::DO_NOTHING;
-                self.space_count += 1;
-            }
-            if self.config.use_macro {
-                self.hook.macro_key.clear();
-            }
-            if self.config.upper_case_first_char && self.upper_case_status == 1 {
-                self.upper_case_status = 2;
-            }
-            if self.space_count == 1 {
-                if !self.special_char.is_empty() {
-                    self.save_special_char();
-                } else {
-                    self.save_word();
-                }
-            }
-            self.check_spelling = self.use_spell_checking_before;
-            self.will_temp_off_engine = false;
+            self.hook.code = code::DO_NOTHING;
+            self.word_ended = true;
         } else if data == KEY_DELETE {
             self.hook.code = code::DO_NOTHING;
             self.hook.ext_code = 2;
-            if !self.special_char.is_empty() {
-                self.special_char.pop();
-                if self.special_char.is_empty() {
-                    self.restore_last_typing_state();
-                }
-            } else if self.space_count > 0 {
-                self.space_count -= 1;
-                if self.space_count == 0 {
-                    self.restore_last_typing_state();
-                }
-            } else {
-                self.clear_raw_word();
-                if self.state_index > 0 {
-                    self.state_index -= 1;
-                }
-                if self.index > 0 {
-                    self.index -= 1;
-                    if let Some(first) = self.long_word_helper.pop() {
-                        self.i = MAX_BUFF as i32 - 1;
-                        while self.i > 0 {
-                            self.typing_word[self.i as usize] =
-                                self.typing_word[self.i as usize - 1];
-                            self.i -= 1;
-                        }
-                        self.typing_word[0] = first;
-                        self.index += 1;
-                    }
-                    if self.check_spelling {
-                        self.check_spelling(false);
-                    }
-                }
-                if self.config.use_macro {
-                    self.hook.macro_key.pop();
-                }
-
-                self.set_bpc(0);
-                self.set_ncc(0);
-                self.hook.ext_code = 2;
-                if self.index == 0 {
-                    self.start_new_session();
-                    self.special_char.clear();
-                    self.restore_last_typing_state();
-                } else {
-                    self.check_grammar(1);
-                    // Fix: OpenKey leaves the macro key behind when marks move here.
-                    if self.config.use_macro && self.hook.code == code::WILL_PROCESS {
-                        self.replace_macro_key_tail(self.bpc() - 1, self.ncc());
-                    }
-                }
-            }
-        } else {
-            if self.will_temp_off_engine {
-                self.hook.code = code::DO_NOTHING;
-                self.hook.ext_code = 3;
+            if self.word_ended {
+                // back before the space: the word there is not ours any more
+                self.start_new_session();
                 return;
             }
-            if self.space_count > 0 {
-                self.set_bpc(0);
-                self.set_ncc(0);
+            if self.index > 0 {
+                self.index -= 1;
+                if let Some(first) = self.long_word_helper.pop() {
+                    self.i = MAX_BUFF as i32 - 1;
+                    while self.i > 0 {
+                        self.typing_word[self.i as usize] = self.typing_word[self.i as usize - 1];
+                        self.i -= 1;
+                    }
+                    self.typing_word[0] = first;
+                    self.index += 1;
+                }
+                if self.config.check_spelling {
+                    self.check_spelling();
+                }
+            }
+            self.set_bpc(0);
+            self.set_ncc(0);
+            if self.index == 0 {
+                self.start_new_session();
+            } else {
+                // the marks may have to move
+                self.check_grammar(1);
+            }
+        } else {
+            if self.word_ended {
                 self.hook.ext_code = 0;
                 self.start_new_session();
-                self.save_word_repeat(KEY_SPACE, self.space_count);
-                self.space_count = 0;
-            } else if !self.special_char.is_empty() {
-                self.save_special_char();
             }
 
-            self.insert_state(data, self.is_caps);
-            self.track_raw_key(data, self.is_caps);
-
             if !self.is_special_key(data) || self.temp_disable_key {
-                if self.config.quick_telex && self.is_quick_telex_key(data) {
-                    self.handle_quick_telex(data, self.is_caps);
-                    // Fix: OpenKey leaves the macro key without the new letters.
-                    if self.config.use_macro {
-                        self.replace_macro_key_tail(self.bpc(), self.ncc());
-                    }
-                    return;
-                }
                 self.hook.code = code::DO_NOTHING;
                 self.set_bpc(0);
                 self.set_ncc(0);
@@ -2169,7 +1452,7 @@ impl Engine {
                 self.handle_main_key(data, self.is_caps);
             }
 
-            if !self.config.free_mark && !self.is_key_d(data) {
+            if !self.is_key_d(data) {
                 if self.hook.code == code::DO_NOTHING {
                     self.check_grammar(-1);
                 } else {
@@ -2179,179 +1462,7 @@ impl Engine {
 
             if self.hook.code == code::RESTORE {
                 self.insert_key(data, self.is_caps, true);
-                self.state_index = self.state_index.wrapping_sub(1);
-                self.note_undo(data);
             }
-
-            if self.config.use_macro {
-                if self.hook.code == code::DO_NOTHING {
-                    self.hook.macro_key.push(data | caps(self));
-                } else if self.hook.code == code::WILL_PROCESS {
-                    // Fix: OpenKey reads from `_index - backspaceCount`, one past the new
-                    // letters (and past the buffer for a 32-key word).
-                    self.replace_macro_key_tail(self.bpc(), self.ncc());
-                } else if self.hook.code == code::RESTORE {
-                    // the restored letters, then the key itself
-                    self.replace_macro_key_tail(self.bpc(), self.ncc() + 1);
-                }
-            }
-
-            if self.config.upper_case_first_char {
-                if self.index == 1 && self.upper_case_status == 2 {
-                    self.upper_case_first_character();
-                }
-                self.upper_case_status = 0;
-            }
-
-            // [ and ]
-            let is_bracket = |k: u32| k == KEY_LEFT_BRACKET || k == KEY_RIGHT_BRACKET;
-            if is_bracket(data)
-                && (is_bracket(self.hook.char_data[0] & 0xFFFF)
-                    || self.config.input_type == InputType::SimpleTelex1
-                    || self.config.input_type == InputType::SimpleTelex2)
-            {
-                let processed = if self.hook.code == code::WILL_PROCESS {
-                    self.bpc()
-                } else {
-                    0
-                };
-                if self.idx() - processed > 0 {
-                    self.index -= 1;
-                    self.save_word();
-                }
-                self.index = 0;
-                self.temp_disable_key = false;
-                self.state_index = 0;
-                self.clear_raw_word();
-                self.hook.ext_code = 3;
-                self.special_char.push(data | caps(self));
-            }
-        }
-    }
-}
-
-// ---- fixes ------------------------------------------------------------------------------------
-
-impl Engine {
-    /// What OpenKey does for a mouse click when there is nothing to restore.
-    fn mouse_new_word(&mut self) {
-        self.is_caps = false;
-        self.hook.code = code::DO_NOTHING;
-        self.set_bpc(0);
-        self.set_ncc(0);
-        self.hook.ext_code = 1;
-        self.is_char_key_code = false;
-        self.special_char.clear();
-        self.typing_states.clear();
-        self.start_new_session();
-        self.check_spelling = self.use_spell_checking_before;
-        self.will_temp_off_engine = false;
-        if self.config.use_macro {
-            self.hook.macro_key.clear();
-        }
-        if self.config.upper_case_first_char {
-            self.upper_case_status = 0;
-        }
-    }
-
-    /// Stop tracking the raw keys until the next word.
-    fn clear_raw_word(&mut self) {
-        self.raw_keys.clear();
-        self.raw_complete = false;
-        self.accidental_undo = false;
-    }
-
-    /// Record a key of the current word.
-    fn track_raw_key(&mut self, data: u32, is_caps: bool) {
-        if self.index == 0 {
-            // a new word
-            self.clear_raw_word();
-            self.raw_complete = true;
-        }
-        if !self.raw_complete {
-            return;
-        }
-        self.raw_keys
-            .push(data | if is_caps { CAPS_MASK } else { 0 });
-    }
-
-    /// `data` just undid a transformation ("ss" → "s").
-    fn note_undo(&mut self, data: u32) {
-        if !self.raw_complete {
-            return;
-        }
-        let len = self.raw_keys.len();
-        let previous = len.checked_sub(2).map(|i| self.raw_keys[i] & CHAR_MASK);
-        // a doubled key ("ss", "rr") is a deliberate undo, even inside the word: the user saw
-        // the word come out right ("server" typed "serrver") and must not get the raw keys back
-        if previous != Some(data) {
-            // the same key earlier in the word, not right before: "tests"
-            self.accidental_undo = true;
-        }
-    }
-
-    /// Fix: at the end of a word that an accidental undo left misspelled, type back every key
-    /// ("tets" → "tests"). OpenKey restores from `KeyStates`, which lost the undone key.
-    fn restore_raw_word(&mut self, handle_code: u8) -> bool {
-        if !self.raw_complete
-            || !self.accidental_undo
-            || self.index == 0
-            || self.raw_keys.len() < usize::from(self.index)
-            || !self.long_word_helper.is_empty()
-            || self.raw_keys.len() > MAX_BUFF
-            || self.raw_keys.len() == usize::from(self.index)
-                && self.raw_keys[..] == self.typing_word[..self.raw_keys.len()]
-            || self.current_word_is_valid()
-        {
-            return false;
-        }
-        let raw = std::mem::take(&mut self.raw_keys);
-        self.hook.code = handle_code;
-        self.set_bpc(self.idx());
-        self.set_ncc(raw.len() as i32);
-        for (n, &key) in raw.iter().enumerate() {
-            self.typing_word[n] = key;
-            self.hook.char_data[raw.len() - 1 - n] = key;
-        }
-        self.index = raw.len() as u8;
-        self.accidental_undo = false;
-        true
-    }
-
-    /// Spell-check the current word without disturbing the engine's state.
-    fn current_word_is_valid(&mut self) -> bool {
-        let saved = (
-            self.spelling_ok,
-            self.spelling_vowel_ok,
-            self.spelling_flag,
-            self.spelling_end_index,
-            (self.i, self.ii, self.j, self.k, self.l),
-            (self.vsi, self.vei),
-            self.temp_disable_key,
-        );
-        self.check_spelling(true);
-        let valid = !self.temp_disable_key;
-        (
-            self.spelling_ok,
-            self.spelling_vowel_ok,
-            self.spelling_flag,
-            self.spelling_end_index,
-            (self.i, self.ii, self.j, self.k, self.l),
-            (self.vsi, self.vei),
-            self.temp_disable_key,
-        ) = saved;
-        valid
-    }
-
-    /// Replace the last `removed` entries of the macro key with the word's last `added` letters.
-    fn replace_macro_key_tail(&mut self, removed: i32, added: i32) {
-        for _ in 0..removed.max(0) {
-            self.hook.macro_key.pop();
-        }
-        let start = (self.idx() - added).max(0);
-        for n in start..self.idx() {
-            let v = self.tw(n);
-            self.hook.macro_key.push(v);
         }
     }
 }
@@ -2368,25 +1479,4 @@ fn vowel_combine(key: u32) -> &'static [&'static [u32]] {
         .iter()
         .find(|(k, _)| *k == key)
         .map_or(&[], |(_, v)| *v)
-}
-
-fn quick_telex(key: u32) -> [u32; 2] {
-    QUICK_TELEX
-        .iter()
-        .find(|(k, _)| *k == key)
-        .map_or([0, 0], |(_, v)| *v)
-}
-
-fn quick_start_consonant(key: u32) -> Option<[u32; 2]> {
-    QUICK_START_CONSONANT
-        .iter()
-        .find(|(k, _)| *k == key)
-        .map(|(_, v)| *v)
-}
-
-fn quick_end_consonant(key: u32) -> Option<[u32; 2]> {
-    QUICK_END_CONSONANT
-        .iter()
-        .find(|(k, _)| *k == key)
-        .map(|(_, v)| *v)
 }

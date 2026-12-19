@@ -1,5 +1,5 @@
 //! Questions to macOS and small services: the front app, Spotlight, the keyboard layout,
-//! permissions, the clipboard, alerts, files.
+//! permissions, alerts, files.
 
 use std::cell::RefCell;
 use std::ffi::c_void;
@@ -9,10 +9,7 @@ use nvrkey_app::{Host, Store};
 use objc2::rc::Retained;
 use objc2::runtime::AnyObject;
 use objc2::MainThreadMarker;
-use objc2_app_kit::{
-    NSAlert, NSPasteboard, NSPasteboardTypeHTML, NSPasteboardTypeString, NSRunningApplication,
-    NSWorkspace,
-};
+use objc2_app_kit::{NSAlert, NSRunningApplication, NSWorkspace};
 use objc2_core_graphics::{kCGNullWindowID, CGWindowListCopyWindowInfo, CGWindowListOption};
 use objc2_foundation::{NSArray, NSDictionary, NSNumber, NSString, NSURL};
 
@@ -196,11 +193,6 @@ pub fn open_url(url: &str) {
     }
 }
 
-pub fn open_path(path: &std::path::Path) {
-    let url = NSURL::fileURLWithPath(&NSString::from_str(&path.to_string_lossy()));
-    NSWorkspace::sharedWorkspace().openURL(&url);
-}
-
 pub fn alert(message: &str, info: &str) {
     let mtm = MainThreadMarker::new().expect("main thread");
     let alert = NSAlert::new(mtm);
@@ -209,30 +201,6 @@ pub fn alert(message: &str, info: &str) {
     alert.addButtonWithTitle(&NSString::from_str("OK"));
     objc2_app_kit::NSApplication::sharedApplication(mtm).activate();
     alert.runModal();
-}
-
-/// Convert the text in the clipboard (`quickConvert`); false if there was none.
-pub fn convert_clipboard(convert: impl Fn(&str) -> String) -> bool {
-    let pasteboard = NSPasteboard::generalPasteboard();
-    // SAFETY: the type names are AppKit constants.
-    let (html_type, string_type) = unsafe { (NSPasteboardTypeHTML, NSPasteboardTypeString) };
-    let html = pasteboard
-        .stringForType(html_type)
-        .map(|s| convert(&s.to_string()));
-    let text = pasteboard
-        .stringForType(string_type)
-        .map(|s| convert(&s.to_string()));
-    if html.is_none() && text.is_none() {
-        return false;
-    }
-    pasteboard.clearContents();
-    if let Some(html) = html {
-        pasteboard.setString_forType(&NSString::from_str(&html), html_type);
-    }
-    if let Some(text) = text {
-        pasteboard.setString_forType(&NSString::from_str(&text), string_type);
-    }
-    true
 }
 
 /// The app's folder: `~/Library/Application Support/NVRKey` (moved from the folder the app used

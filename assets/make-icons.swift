@@ -1,16 +1,14 @@
 // Draws NVRKey's logo and icons. Run `swift assets/make-icons.swift` from the repository root;
 // it writes:
 //   assets/icon-{16,32,48,64,128,256,512}.png   the app icon (Linux, the settings window)
-//   assets/logo-light.png, assets/logo-dark.png  the logo with the name, for light/dark pages
+//   assets/logo.png                              the logo with the name, for light and dark pages
 //   assets/macos/AppIcon.icns                    the macOS app icon (needs `iconutil`)
 //   assets/macos/status-{vi,en}{,@2x}.png        menu bar template images
 //   assets/windows/nvrkey.ico                    the Windows exe icon
 //
-// The logo: a white key cap on a red-orange tile, with an "N" carrying an acute accent, for
-// NVRKey and for Vietnamese diacritics.
+// The logo: a white "V" with a yellow acute accent on a red tile, for Vietnamese and its
+// diacritics.
 import AppKit
-
-let red = NSColor(red: 0.80, green: 0.11, blue: 0.18, alpha: 1)
 
 func bitmap(_ width: Int, _ height: Int, _ draw: (CGContext) -> Void) -> Data {
     let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: width, pixelsHigh: height,
@@ -43,37 +41,32 @@ func text(_ text: String, size: CGFloat, weight: NSFont.Weight, color: NSColor, 
     string.draw(at: CGPoint(x: x, y: baseline + font.descender))
 }
 
+/// The red of the tile and of the name.
+let red = NSColor(red: 0.84, green: 0.15, blue: 0.12, alpha: 1)
+
 /// The app icon in the square `rect`.
 func icon(_ c: CGContext, _ rect: CGRect) {
     let s = rect.width
     // the tile, inset like macOS app icons
     let tile = rect.insetBy(dx: s * 0.1, dy: s * 0.1)
-    c.saveGState()
     c.addPath(CGPath(roundedRect: tile, cornerWidth: s * 0.18, cornerHeight: s * 0.18, transform: nil))
-    c.clip()
-    let colors = [NSColor(red: 0.85, green: 0.13, blue: 0.20, alpha: 1).cgColor,
-                  NSColor(red: 0.97, green: 0.45, blue: 0.20, alpha: 1).cgColor] as CFArray
-    let gradient = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: [0, 1])!
-    c.drawLinearGradient(gradient, start: CGPoint(x: tile.minX, y: tile.maxY),
-                         end: CGPoint(x: tile.maxX, y: tile.minY), options: [])
-    c.restoreGState()
-    // the key cap
-    let cap = tile.insetBy(dx: s * 0.12, dy: s * 0.12).offsetBy(dx: 0, dy: s * 0.012)
-    c.saveGState()
-    c.setShadow(offset: CGSize(width: 0, height: -s * 0.025), blur: s * 0.05,
-                color: NSColor(white: 0, alpha: 0.35).cgColor)
-    c.addPath(CGPath(roundedRect: cap, cornerWidth: s * 0.1, cornerHeight: s * 0.1, transform: nil))
-    c.setFillColor(NSColor(white: 0.985, alpha: 1).cgColor)
+    c.setFillColor(red.cgColor)
     c.fillPath()
-    c.restoreGState()
-    // Ń
-    text("N", size: s * 0.36, weight: .heavy, color: red,
-         center: CGPoint(x: cap.midX, y: cap.midY - s * 0.035))
+    // V
     c.setLineCap(.round)
-    c.setLineWidth(s * 0.045)
-    c.setStrokeColor(red.cgColor)
-    c.move(to: CGPoint(x: cap.midX - s * 0.015, y: cap.midY + s * 0.125))
-    c.addLine(to: CGPoint(x: cap.midX + s * 0.07, y: cap.midY + s * 0.175))
+    c.setLineJoin(.round)
+    c.setLineWidth(s * 0.095)
+    c.setStrokeColor(NSColor.white.cgColor)
+    let top = tile.midY + s * 0.10
+    c.move(to: CGPoint(x: tile.midX - s * 0.185, y: top))
+    c.addLine(to: CGPoint(x: tile.midX, y: tile.midY - s * 0.20))
+    c.addLine(to: CGPoint(x: tile.midX + s * 0.185, y: top))
+    c.strokePath()
+    // the acute accent
+    c.setLineWidth(s * 0.07)
+    c.setStrokeColor(NSColor(red: 1, green: 0.82, blue: 0.25, alpha: 1).cgColor)
+    c.move(to: CGPoint(x: tile.midX - s * 0.035, y: tile.midY + s * 0.215))
+    c.addLine(to: CGPoint(x: tile.midX + s * 0.075, y: tile.midY + s * 0.295))
     c.strokePath()
 }
 
@@ -81,14 +74,13 @@ func iconPNG(_ size: Int) -> Data {
     bitmap(size, size) { icon($0, CGRect(x: 0, y: 0, width: size, height: size)) }
 }
 
-/// The logo with the name, `textColor` for the page it goes on.
-func logo(textColor: NSColor, subtitleColor: NSColor) -> Data {
+/// The logo with the name. The name is in the tile's red, which shows on white and on dark
+/// pages alike: one image, whatever the theme of the page.
+func logo() -> Data {
     let height: CGFloat = 280
-    return bitmap(1040, Int(height)) { c in
+    return bitmap(820, Int(height)) { c in
         icon(c, CGRect(x: 0, y: 0, width: height, height: height))
-        text("NVRKey", size: 128, weight: .heavy, color: textColor, x: height + 10, baseline: 128)
-        text("NVIAI Vietnamese Rust Key", size: 46, weight: .medium, color: subtitleColor,
-             x: height + 16, baseline: 52)
+        text("NVRKey", size: 128, weight: .heavy, color: red, x: height + 10, baseline: 94)
     }
 }
 
@@ -133,10 +125,7 @@ for dir in ["assets/macos", "assets/windows"] {
 for size in [16, 32, 48, 64, 128, 256, 512] {
     write(iconPNG(size), "assets/icon-\(size).png")
 }
-write(logo(textColor: NSColor(white: 0.12, alpha: 1), subtitleColor: NSColor(white: 0.42, alpha: 1)),
-      "assets/logo-light.png")
-write(logo(textColor: NSColor(white: 0.96, alpha: 1), subtitleColor: NSColor(white: 0.70, alpha: 1)),
-      "assets/logo-dark.png")
+write(logo(), "assets/logo.png")
 
 let iconset = NSTemporaryDirectory() + "AppIcon.iconset"
 try? fm.removeItem(atPath: iconset)

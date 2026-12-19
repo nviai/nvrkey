@@ -73,7 +73,7 @@ pub fn property(p: &Prop) -> Value<'static> {
             .add_field(true) // sensitive
             .add_field(true) // visible
             .add_field(u32::from(p.checked))
-            .append_field(variant(prop_list(&p.sub)))
+            .append_field(variant(prop_list(&[]))) // no sub-properties
             .append_field(variant(text(&p.symbol))),
     )
 }

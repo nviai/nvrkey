@@ -5,7 +5,7 @@ use std::ffi::c_void;
 use std::ptr::{null_mut, NonNull};
 
 use nvrkey_app::{Action, Event};
-use nvrkey_engine::keys::{key_for_char, CHAR_MASK, KEY_DELETE, KEY_LEFT};
+use nvrkey_engine::keys::{KEY_DELETE, KEY_LEFT};
 use objc2_core_foundation::{kCFRunLoopCommonModes, CFMachPort, CFRetained, CFRunLoop};
 use objc2_core_graphics::{
     CGEvent, CGEventField, CGEventFlags, CGEventSource, CGEventSourceStateID, CGEventTapLocation,
@@ -101,10 +101,7 @@ unsafe extern "C-unwind" fn callback(
     let modifiers = ((flags >> 16) & 0xFF) as u32;
     let key = CGEvent::integer_value_field(Some(event), CGEventField::KeyboardEventKeycode) as u32;
     let input = match event_type {
-        CGEventType::KeyDown => Event::KeyDown {
-            key: layout_compatible_key(event, key),
-            modifiers,
-        },
+        CGEventType::KeyDown => Event::KeyDown { key, modifiers },
         CGEventType::KeyUp => Event::KeyUp { key, modifiers },
         CGEventType::FlagsChanged => Event::FlagsChanged { key, modifiers },
         CGEventType::LeftMouseDown
@@ -130,27 +127,6 @@ unsafe extern "C-unwind" fn callback(
         null_mut()
     } else {
         pass
-    }
-}
-
-/// With "layout compatibility" on, the key that types the same character on a US keyboard
-/// (`ConvertEventToKeyboadLayoutCompatKeyCode`).
-fn layout_compatible_key(event: &CGEvent, key: u32) -> u32 {
-    let on = crate::with_state(|s| s.driver.settings().layout_compat).unwrap_or(false);
-    if !on {
-        return key;
-    }
-    let Some(ns_event) = objc2_app_kit::NSEvent::eventWithCGEvent(event) else {
-        return key;
-    };
-    let Some(chars) = ns_event.charactersIgnoringModifiers() else {
-        return key;
-    };
-    let chars = chars.to_string().to_lowercase();
-    let mut it = chars.chars();
-    match (it.next(), it.next()) {
-        (Some(ch), None) => key_for_char(ch).map_or(key, |k| k & CHAR_MASK),
-        _ => key,
     }
 }
 
@@ -234,6 +210,5 @@ fn perform(proxy: CGEventTapProxy, action: &Action) {
         Action::Backspace => press(proxy, KEY_DELETE, None),
         Action::SelectLeft => press(proxy, KEY_LEFT, Some(true)),
         Action::Text(units) => type_text(proxy, units),
-        Action::Key { key, shift } => press(proxy, *key, Some(*shift)),
     }
 }

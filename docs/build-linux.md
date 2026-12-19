@@ -12,25 +12,22 @@ Easiest: Ubuntu 22.04/24.04 or Fedora 40+ with GNOME, which use IBus out of the 
 
 ```sh
 sudo apt update
-sudo apt install build-essential pkg-config curl libfontconfig1-dev \
-    ibus wl-clipboard xclip libnotify-bin
+sudo apt install build-essential pkg-config curl libfontconfig1-dev ibus
 ```
 
 **Fedora:**
 
 ```sh
-sudo dnf install gcc pkgconf-pkg-config curl fontconfig-devel \
-    ibus wl-clipboard xclip libnotify
+sudo dnf install gcc pkgconf-pkg-config curl fontconfig-devel ibus
 ```
 
 **Arch, Manjaro:**
 
 ```sh
-sudo pacman -S --needed base-devel curl fontconfig ibus wl-clipboard xclip libnotify
+sudo pacman -S --needed base-devel curl fontconfig ibus
 ```
 
-`fontconfig` is needed by the settings window (Slint). `wl-clipboard`/`xclip` and `notify-send`
-are used by clipboard conversion; without them only that feature is missing.
+`fontconfig` is needed by the settings window (Slint).
 
 ## 2. Install Rust
 
@@ -102,7 +99,7 @@ Common problems:
    A machine running **fcitx5** must switch to IBus; there is no fcitx5 version yet.
 
 With NVRKey selected, the panel indicator shows **V** or **E**; click it for the menu (Bật Tiếng
-Việt, Kiểu gõ, Bảng mã, Tuỳ chọn, **Cài đặt…**).
+Việt, Telex, VNI, **Cài đặt…**).
 
 ## 6. What to try
 
@@ -119,8 +116,6 @@ kind of application needs its own test. Note which items work and which don't:
 - [ ] The Vietnamese/English switch, **Alt + Z** by default
 - [ ] Click elsewhere in the middle of a word, then type: the old word must not be changed
 - [ ] **Cài đặt…** opens the settings window; a changed option takes effect within a second
-- [ ] Macros: add `vn` → `Việt Nam`, then type `vn `
-- [ ] Clipboard conversion
 
 Note whether each application ran on **X11** or **Wayland** (`echo $XDG_SESSION_TYPE`).
 

@@ -1,398 +1,83 @@
 // NVRKey's settings window. Every control reports a change through a callback; the Rust side
 // applies it to the settings file and sends back fresh values (`epoch` rebuilds the controls).
 
-import { Button, CheckBox, ComboBox, LineEdit, TabWidget, StandardTableView, GroupBox, ScrollView, VerticalBox, HorizontalBox } from "std-widgets.slint";
+import { CheckBox, ComboBox, VerticalBox } from "std-widgets.slint";
 
 export struct ToggleItem {
     label: string,
     checked: bool,
-    // its index in the Rust side's list
-    index: int,
-}
-
-export struct HotkeyData {
-    control: bool,
-    option: bool,
-    command: bool,
-    shift: bool,
-    key: string,
-    beep: bool,
-}
-
-component Hotkey inherits HorizontalLayout {
-    in property <[string]> modifier-labels;
-    in property <HotkeyData> value;
-    in property <bool> show-beep;
-    callback edited(HotkeyData);
-    property <HotkeyData> current: value;
-
-    spacing: 10px;
-    alignment: start;
-    CheckBox {
-        text: root.modifier-labels[0];
-        checked: root.value.control;
-        toggled => {
-            root.current.control = self.checked;
-            root.edited(root.current);
-        }
-    }
-    CheckBox {
-        text: root.modifier-labels[1];
-        checked: root.value.option;
-        toggled => {
-            root.current.option = self.checked;
-            root.edited(root.current);
-        }
-    }
-    CheckBox {
-        text: root.modifier-labels[2];
-        checked: root.value.command;
-        toggled => {
-            root.current.command = self.checked;
-            root.edited(root.current);
-        }
-    }
-    CheckBox {
-        text: root.modifier-labels[3];
-        checked: root.value.shift;
-        toggled => {
-            root.current.shift = self.checked;
-            root.edited(root.current);
-        }
-    }
-    LineEdit {
-        width: 70px;
-        placeholder-text: "phím";
-        text: root.value.key;
-        edited(text) => {
-            root.current.key = text;
-            root.edited(root.current);
-        }
-    }
-    if root.show-beep: CheckBox {
-        text: "Kêu bíp";
-        checked: root.value.beep;
-        toggled => {
-            root.current.beep = self.checked;
-            root.edited(root.current);
-        }
-    }
-}
-
-component Options inherits VerticalLayout {
-    in property <[ToggleItem]> toggles;
-    callback toggle(int, bool);
-    spacing: 4px;
-    for t in root.toggles: CheckBox {
-        text: t.label;
-        checked: t.checked;
-        toggled => {
-            root.toggle(t.index, self.checked);
-        }
-    }
 }
 
 component Row inherits HorizontalLayout {
     in property <string> label;
     spacing: 10px;
-    alignment: start;
     Text {
         text: root.label;
-        width: 160px;
+        width: 150px;
         vertical-alignment: center;
     }
+
     @children
 }
 
 export component SettingsWindow inherits Window {
-    title: "NVRKey – Cài đặt";
+    title: "NVRKey";
     icon: @image-url("../../../assets/icon-256.png");
-    preferred-width: 620px;
-    preferred-height: 560px;
-    min-width: 560px;
-    min-height: 480px;
+    min-width: 360px;
 
-    in-out property <int> page;
     // replaced on every outside change, to rebuild the controls with fresh values
     in property <[int]> epoch: [0];
-    in property <[string]> modifier-labels: ["Control", "Option", "Command", "Shift"];
     in property <[string]> input-types;
-    in property <[string]> code-tables;
-    // the options of each page
-    in property <[ToggleItem]> typing-toggles;
-    in property <[ToggleItem]> macro-toggles;
-    in property <[ToggleItem]> convert-toggles;
-    in property <[ToggleItem]> system-toggles;
     in property <int> input-type;
-    in property <int> code-table;
-    in property <HotkeyData> switch-key;
-    in property <HotkeyData> convert-key;
-    in property <int> convert-from;
-    in property <int> convert-to;
-    in property <string> hotkey-error;
-    in property <string> hotkey-hint;
-    in property <[[StandardListViewItem]]> macros;
-    in-out property <string> macro-name;
-    in-out property <string> macro-content;
-    in property <string> macro-status;
+    in property <[string]> switch-keys;
+    in property <int> switch-key;
+    in property <[ToggleItem]> toggles;
     in property <string> version;
-    in property <string> folder;
 
-    callback toggle(int, bool);
     callback select-input-type(int);
-    callback select-code-table(int);
-    callback switch-key-edited(HotkeyData);
-    callback convert-key-edited(HotkeyData);
-    callback select-convert-from(int);
-    callback select-convert-to(int);
-    callback macro-selected(int);
-    callback save-macro();
-    callback delete-macro();
-    callback open-folder();
-    callback open-website();
+    callback select-switch-key(int);
+    callback toggle(int, bool);
 
-    for e in root.epoch: TabWidget {
-        // one way, so that a rebuild opens the page the user was on
-        current-index: root.page;
-        changed current-index => {
-            root.page = self.current-index;
-        }
+    // a layout around the repeater, so that the window takes the controls' size
+    VerticalLayout {
+        for e in root.epoch: VerticalBox {
+            alignment: start;
+            spacing: 10px;
 
-        Tab {
-            title: "Bộ gõ";
-            VerticalBox {
-                    alignment: start;
-                    Row {
-                        label: "Kiểu gõ";
-                        ComboBox {
-                            width: 240px;
-                            model: root.input-types;
-                            current-index: root.input-type;
-                            selected => {
-                                root.select-input-type(self.current-index);
-                            }
-                        }
-                    }
-
-                    Row {
-                        label: "Bảng mã";
-                        ComboBox {
-                            width: 240px;
-                            model: root.code-tables;
-                            current-index: root.code-table;
-                            selected => {
-                                root.select-code-table(self.current-index);
-                            }
-                        }
-                    }
-
-                    Row {
-                        label: "Phím chuyển Việt/Anh";
-                        Hotkey {
-                            modifier-labels: root.modifier-labels;
-                            value: root.switch-key;
-                            show-beep: true;
-                            edited(value) => {
-                                root.switch-key-edited(value);
-                            }
-                        }
-                    }
-
-                    Text {
-                        text: root.hotkey-error != "" ? root.hotkey-error : root.hotkey-hint;
-                        color: root.hotkey-error != "" ? #c0392b : #808080;
-                        wrap: word-wrap;
-                    }
-                    GroupBox {
-                        title: "Tuỳ chọn";
-                        Options {
-                            toggles: root.typing-toggles;
-                            toggle(i, on) => {
-                                root.toggle(i, on);
-                            }
-                        }
-                    }
-            }
-        }
-
-        Tab {
-            title: "Gõ tắt";
-            VerticalBox {
-                Options {
-                    toggles: root.macro-toggles;
-                    toggle(i, on) => {
-                        root.toggle(i, on);
-                    }
-                }
-
-                StandardTableView {
-                    vertical-stretch: 1;
-                    columns: [{ title: "Gõ tắt", min-width: 120px }, { title: "Nội dung", horizontal-stretch: 1 }];
-                    rows: root.macros;
-                    current-row-changed(row) => {
-                        root.macro-selected(row);
-                    }
-                }
-
-                HorizontalBox {
-                    padding: 0;
-                    LineEdit {
-                        width: 140px;
-                        placeholder-text: "Gõ tắt (vd. vn)";
-                        text <=> root.macro-name;
-                    }
-
-                    LineEdit {
-                        placeholder-text: "Nội dung (vd. Việt Nam)";
-                        text <=> root.macro-content;
-                        accepted => {
-                            root.save-macro();
-                        }
-                    }
-                }
-
-                HorizontalBox {
-                    padding: 0;
-                    alignment: start;
-                    Button {
-                        text: "Thêm / Sửa";
-                        primary: true;
-                        clicked => {
-                            root.save-macro();
-                        }
-                    }
-
-                    Button {
-                        text: "Xoá";
-                        clicked => {
-                            root.delete-macro();
-                        }
-                    }
-
-                    Text {
-                        text: root.macro-status;
-                        vertical-alignment: center;
-                        color: #808080;
+            Row {
+                label: "Kiểu gõ";
+                ComboBox {
+                    model: root.input-types;
+                    current-index: root.input-type;
+                    selected => {
+                        root.select-input-type(self.current-index);
                     }
                 }
             }
-        }
 
-        Tab {
-            title: "Chuyển mã";
-            VerticalBox {
-                alignment: start;
-                Text {
-                    text: "Chuyển mã văn bản trong clipboard bằng menu hoặc phím tắt.";
-                    wrap: word-wrap;
-                }
-
-                Row {
-                    label: "Từ bảng mã";
-                    ComboBox {
-                        width: 240px;
-                        model: root.code-tables;
-                        current-index: root.convert-from;
-                        selected => {
-                            root.select-convert-from(self.current-index);
-                        }
-                    }
-                }
-
-                Row {
-                    label: "Sang bảng mã";
-                    ComboBox {
-                        width: 240px;
-                        model: root.code-tables;
-                        current-index: root.convert-to;
-                        selected => {
-                            root.select-convert-to(self.current-index);
-                        }
-                    }
-                }
-
-                Row {
-                    label: "Phím chuyển mã nhanh";
-                    Hotkey {
-                        modifier-labels: root.modifier-labels;
-                        value: root.convert-key;
-                        show-beep: false;
-                        edited(value) => {
-                            root.convert-key-edited(value);
-                        }
-                    }
-                }
-
-                Options {
-                    toggles: root.convert-toggles;
-                    toggle(i, on) => {
-                        root.toggle(i, on);
+            Row {
+                label: "Phím chuyển Việt/Anh";
+                ComboBox {
+                    model: root.switch-keys;
+                    current-index: root.switch-key;
+                    selected => {
+                        root.select-switch-key(self.current-index);
                     }
                 }
             }
-        }
 
-        Tab {
-            title: "Hệ thống";
-            VerticalBox {
-                alignment: start;
-                Options {
-                    toggles: root.system-toggles;
-                    toggle(i, on) => {
-                        root.toggle(i, on);
-                    }
-                }
-
-                HorizontalBox {
-                    padding: 0;
-                    alignment: start;
-                    Button {
-                        text: "Mở thư mục cài đặt";
-                        clicked => {
-                            root.open-folder();
-                        }
-                    }
-                }
-
-                Text {
-                    text: root.folder;
-                    color: #808080;
-                    wrap: word-wrap;
+            for t[i] in root.toggles: CheckBox {
+                text: t.label;
+                checked: t.checked;
+                toggled => {
+                    root.toggle(i, self.checked);
                 }
             }
-        }
 
-        Tab {
-            title: "Giới thiệu";
-            VerticalBox {
-                alignment: start;
-                Image {
-                    source: @image-url("../../../assets/icon-256.png");
-                    width: 96px;
-                    height: 96px;
-                }
-
-                Text {
-                    text: "NVRKey " + root.version;
-                    font-size: 20px;
-                    font-weight: 700;
-                }
-
-                Text {
-                    text: "NVIAI Vietnamese Rust Key: bộ gõ tiếng Việt viết bằng Rust, dựa trên OpenKey của Mai Vũ Tuyên.\nPhát hành theo giấy phép GPL-3.0.";
-                    wrap: word-wrap;
-                }
-
-                HorizontalBox {
-                    padding: 0;
-                    alignment: start;
-                    Button {
-                        text: "OpenKey gốc trên GitHub";
-                        clicked => {
-                            root.open-website();
-                        }
-                    }
-                }
+            Text {
+                text: "NVRKey " + root.version;
+                color: #808080;
+                horizontal-alignment: right;
             }
         }
     }

@@ -89,17 +89,10 @@ pub const MARK4_MASK: u32 = 0x400000;
 pub const MARK5_MASK: u32 = 0x800000;
 pub const MARK_MASK: u32 = 0xF80000;
 pub const CHAR_MASK: u32 = 0xFFFF;
-/// The key was typed alone to produce a letter: `w` → ư, `[` → ơ, `]` → ư.
+/// The key was typed alone to produce a letter: `w` → ư.
 pub const STANDALONE_MASK: u32 = 0x1000000;
-/// The value is a character in the current code table, not a key code.
+/// The value is a Unicode character, not a key code.
 pub const CHAR_CODE_MASK: u32 = 0x2000000;
-/// A macro character that is neither a key nor in the code table: the value is its code point.
-pub const PURE_CHARACTER_MASK: u32 = 0x8000_0000;
-
-/// Table-only flag: the consonant is a quick consonant shortcut (`g` for `ng`…).
-pub const END_CONSONANT_MASK: u32 = 0x4000;
-/// Table-only flag: the consonant needs "allow z, f, w, j".
-pub const CONSONANT_ALLOW_MASK: u32 = 0x8000;
 
 pub(crate) fn is_consonant(key: u32) -> bool {
     !(key == KEY_A || key == KEY_E || key == KEY_U || key == KEY_Y || key == KEY_I || key == KEY_O)
